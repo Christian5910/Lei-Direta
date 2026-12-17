@@ -1,0 +1,26 @@
+Faixa penal e cálculo em dias-multa
+A faixa penal publicada na lei indica limites da hipótese. Dias-multa são uma forma de calcular multa penal, distinta da indenização e da multa administrativa.
+Exemplo: Em um exercício que fornece 20 dias e R$ 50 por dia, a conta simples dá R$ 1.000. A ferramenta não afirma que a quantidade ou o valor unitário são adequados a um caso real.
+
+Termos: Dias-multa: Unidades usadas no cálculo da multa penal. Multiplique a quantidade pelo valor de cada unidade depois de definidos segundo a lei.
+
+O art. 68 do Código Penal descreve as etapas da dosimetria da pena, que levam em conta o art. 59, agravantes e atenuantes e causas de aumento ou diminuição. Uma calculadora oficial pode ajudar a conferir uma conta penal com dados já definidos. Ela não decide se houve crime, escolhe a hipótese do art. 184 ou estima uma pena com base numa descrição de usuário.
+
+Na regra geral do art. 49, a multa tem de dez a 360 dias-multa; o dispositivo trata também dos limites do valor unitário. O art. 60 leva em conta a situação econômica e prevê hipótese de aumento. Multiplicar a quantidade já informada pelo valor unitário fornecido é só uma etapa numérica.
+
+O limite geral para a quantidade é de dez a 360 dias-multa. Para o valor unitário, a regra geral toma o maior salário mínimo mensal vigente ao tempo do fato: de um trigésimo a cinco vezes esse valor. O art. 60 admite elevar a multa até o triplo se o máximo for ineficaz diante da situação econômica do réu. A lei também trata da atualização monetária na execução. Sem os valores fixados e o marco do fato, uma multiplicação serve apenas para entender a estrutura; não é previsão da sentença ou do valor exigível.
+
+Referências cadastradas (não confirmam vigência):
+Decreto-lei 2.848/1940 · Código Penal | art. 49  | https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm
+Decreto-lei 2.848/1940 · Código Penal | art. 59  | https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm
+Decreto-lei 2.848/1940 · Código Penal | art. 60  | https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm
+Decreto-lei 2.848/1940 · Código Penal | art. 68  | https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm
+Decreto-lei 2.848/1940 · Código Penal | art. 184  | https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm
+TJPR · Calculadora de dosimetria penal | art.   | https://portal.tjpr.jus.br/e-mandado/calculadora/calculadora_dosimetria_penal/calculadora_dosimetria_penal.html
+Código Penal · Edição do Senado Federal | art.   | https://www2.senado.leg.br/bdsf/bitstream/handle/id/608973/Codigo_penal_6ed.pdf?isAllowed=y&sequence=1#page=26
+Decreto-lei 2.848/1940 · Código Penal | art. 49 caput e §§ 1º e 2º | https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm
+Decreto-lei 2.848/1940 · Código Penal | art. 59 I a IV | https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm
+Decreto-lei 2.848/1940 · Código Penal | art. 60 caput e § 1º | https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm
+Decreto-lei 2.848/1940 · Código Penal | art. 68 etapas | https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm
+Código Penal · Edição do Senado Federal | art.  Código Penal, art. 49, seção III | https://www2.senado.leg.br/bdsf/bitstream/handle/id/608973/Codigo_penal_6ed.pdf?isAllowed=y&sequence=1#page=26
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

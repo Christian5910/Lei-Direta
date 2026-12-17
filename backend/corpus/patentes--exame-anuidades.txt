@@ -1,0 +1,26 @@
+Pedido de exame e anuidades
+O exame verifica se o pedido pode ser concedido. A anuidade mantém o pedido ou título. Cada ato tem sua data e sua retribuição.
+Exemplo: Num pedido nacional depositado em 10/04/2024, a equipe começa a conferir a primeira anuidade no início do terceiro ano, em abril de 2026, e marca o requerimento de exame separadamente.
+
+Termos: Anuidade: Retribuição periódica para manter um pedido de patente ou uma patente. Começa no terceiro ano do depósito; não prolonga o prazo máximo da patente.
+
+O art. 33 dá até 36 meses do depósito para requerer o exame. A falta do requerimento leva a arquivamento. Pelo parágrafo único do art. 33, o depositante pode pedir desarquivamento em até 60 dias do arquivamento, pagando retribuição específica; depois, o arquivamento se torna definitivo.
+
+A retribuição anual começa no terceiro ano contado do depósito. O art. 84 prevê o pagamento nos primeiros três meses do período anual e admite os seis meses seguintes com retribuição adicional. Confira as demais regras para pedidos internacionais e a tabela oficial, que diferencia pedido e patente concedida. O INPI orienta a não pagar anuidades antecipadamente.
+
+O pedido de exame tem como referência o depósito: a lei prevê 36 meses. Já a retribuição anual se inicia no terceiro ano a contar do depósito, e nas condições do art. 84 pode haver janela adicional com valor diferente. Um pedido ainda sem concessão pode estar sujeito a anuidade. Faça duas checagens na RPI e no processo: quando vence o exame e qual período e código da anuidade se aplicam à fase do seu pedido.
+
+Referências cadastradas (não confirmam vigência):
+Lei 9.279/1996 · Propriedade industrial | art. 33  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 40  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 84  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 85  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 86  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+INPI · Faça o requerimento de exame | art.   | https://www.gov.br/inpi/pt-br/servicos/patentes/tutorial-de-deposito/faca-o-requerimento-de-exame
+INPI · Guia rápido de anuidades | art.   | https://www.gov.br/inpi/pt-br/servicos/patentes/novos-guias-rapidos/guia-rapido-de-anuidades
+Câmara · Lei nº 9.279/1996 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1996/lei-9279-14-maio-1996-374644-normaatualizada-pl.html
+Lei 9.279/1996 · Propriedade industrial | art. 33 caput e parágrafo único | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 84 caput e §§ 1º e 2º | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 86 arquivamento do pedido ou extinção da patente por falta de pagamento | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+INPI · Guia rápido de anuidades | art.  Guia rápido de anuidades | https://www.gov.br/inpi/pt-br/servicos/patentes/novos-guias-rapidos/guia-rapido-de-anuidades
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

@@ -1,0 +1,92 @@
+{
+  "dosi": {
+    "title": "Como a ANPD define uma sanção",
+    "text": "A dosimetria é o procedimento de avaliação da infração e da sanção administrativa. A resolução disciplina critérios e formas de aplicação das penalidades da LGPD. Para estudar uma multa, separe o teto legal do valor efetivamente decidido em processo administrativo.",
+    "topic": "lgpd/sancoes",
+    "related": "lgpd"
+  },
+  "anpd_rcis": {
+    "title": "Quando comunicar um incidente",
+    "text": "Quando um incidente com dados pessoais pode causar risco ou dano relevante, o controlador deve avaliar a comunicação à ANPD e aos titulares. A regra geral da resolução prevê três dias úteis, ressalvadas regras específicas e disposições para agentes de pequeno porte. Registre a descoberta, os dados afetados e as medidas adotadas.",
+    "topic": "lgpd/seguranca",
+    "related": "lgpd"
+  },
+  "anpd_menores": {
+    "title": "O melhor interesse vem primeiro",
+    "text": "O enunciado esclarece que as hipóteses legais dos arts. 7º e 11 da LGPD podem fundamentar o tratamento de dados de crianças e adolescentes, desde que prevaleça o melhor interesse. Analise idade, finalidade, necessidade e riscos antes de escolher a base legal.",
+    "topic": "lgpd/criancas",
+    "related": "lgpd"
+  },
+  "anpd_rtid": {
+    "title": "Transferir dados para outro país",
+    "text": "A resolução disciplina mecanismos de transferência internacional, inclusive cláusulas-padrão contratuais. Um serviço hospedado fora do país exige avaliar o fluxo, os destinatários e as garantias aplicáveis, além da base legal do tratamento. Consulte o regulamento e suas retificações.",
+    "topic": "lgpd/transferencia",
+    "related": "lgpd"
+  },
+  "pat_stf": {
+    "title": "Prazo de patente e decisão do STF",
+    "text": "A ADI 5529 trata do antigo prazo mínimo previsto no parágrafo único do art. 40 da LPI. Para estudar a vigência, diferencie a regra geral contada do depósito dos efeitos da decisão e de sua modulação. Consulte o processo e os atos do INPI para títulos específicos.",
+    "topic": "patentes/vigencia",
+    "related": "pi"
+  },
+  "eca_decreto": {
+    "title": "Como o ECA Digital é regulamentado",
+    "text": "O Decreto 12.880/2026 regulamenta a Lei 15.211/2025 e estabelece diretrizes da política nacional de proteção de crianças e adolescentes no ambiente digital. Confira quais deveres se aplicam ao serviço, seu público e os atos complementares da ANPD.",
+    "topic": "internet/infancia",
+    "related": "ecad"
+  },
+  "mci_stf": {
+    "title": "Responsabilidade por conteúdo de terceiros",
+    "text": "O Tema 987 discute a responsabilidade de provedores por conteúdos publicados por terceiros em relação ao art. 19 do Marco Civil. A aplicação depende da tese, das circunstâncias e dos efeitos temporais fixados pelo tribunal. Leia o julgamento oficial antes de aplicar uma regra ao caso.",
+    "topic": "internet/marco",
+    "related": "mci"
+  },
+  "anpd_porte": {
+    "title": "Regras para organizações de pequeno porte",
+    "text": "O regulamento estabelece condições diferenciadas para agentes de pequeno porte. O porte, por si só, não elimina a LGPD nem as obrigações de segurança e atendimento aos titulares. Verifique os critérios de enquadramento, o risco do tratamento e as alterações do regulamento.",
+    "topic": "lgpd/agentes",
+    "related": "lgpd"
+  },
+  "anpd_encarregado": {
+    "title": "Quem atende questões de privacidade",
+    "text": "O regulamento detalha a atuação do encarregado de tratamento de dados. O encarregado funciona como canal de comunicação e orienta atividades de proteção de dados; o controlador continua responsável pelas decisões de tratamento. Confira a obrigação de indicação e as exceções.",
+    "topic": "lgpd/encarregado",
+    "related": "lgpd"
+  },
+  "anpd_ue": {
+    "title": "Adequação e transferências internacionais",
+    "text": "Esta decisão trata do reconhecimento da adequação da União Europeia para transferências de dados. A aplicação exige conferir o âmbito da decisão, os destinatários e as condições do fluxo. A existência de decisão de adequação não dispensa as demais obrigações da LGPD.",
+    "topic": "lgpd/transferencia",
+    "related": "lgpd"
+  },
+  "loja": {
+    "title": "O que uma loja online deve informar",
+    "text": "O decreto regulamenta o Código de Defesa do Consumidor para contratações eletrônicas. A loja deve apresentar informações claras sobre o fornecedor, a oferta e as condições de contratação, além de facilitar o atendimento e o exercício do arrependimento nos termos aplicáveis.",
+    "topic": "procedimentos/consumo-online",
+    "related": "cdc"
+  },
+  "mci_decreto": {
+    "title": "Deveres dos provedores de internet",
+    "text": "Este decreto trata de provedores de conexão e de aplicações no âmbito do Marco Civil. Identifique primeiro qual é o tipo de serviço e consulte o dispositivo e os prazos aplicáveis. Não confunda deveres relativos a conteúdo com a resposta a pedidos de dados pessoais.",
+    "topic": "internet/decretos-marco",
+    "related": "mci"
+  },
+  "mci_mulher": {
+    "title": "Proteção de mulheres no ambiente digital",
+    "text": "O decreto aborda proteção de mulheres na internet. Para compreender as medidas aplicáveis, confira o texto oficial e identifique a natureza do serviço e da situação. Documente ocorrências sem republicar material íntimo ou informações que exponham vítimas.",
+    "topic": "internet/decretos-marco",
+    "related": "mci"
+  },
+  "mci_stf_tema533": {
+    "title": "Conteúdo publicado por outras pessoas",
+    "text": "O Tema 533 integra o debate judicial sobre responsabilidade de provedores por conteúdo de terceiros. Consulte a tese, a decisão e eventuais embargos no STF. O andamento de um tema de repercussão geral não substitui a análise dos fatos de uma situação individual.",
+    "topic": "internet/marco",
+    "related": "mci"
+  },
+  "eca_des_age": {
+    "title": "Aferição de idade e cronograma",
+    "text": "O ato administrativo trata do cronograma de aferição de idade no contexto do ECA Digital. Para planejar um serviço, confira o documento original e os prazos e destinatários que ele estabelece; não presuma que um único prazo vale para todos os serviços.",
+    "topic": "internet/infancia",
+    "related": "ecad"
+  }
+}

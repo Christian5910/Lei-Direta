@@ -1,0 +1,25 @@
+Decreto-lei 2.848/1940 · Código Penal
+O Código Penal define crimes e penas. Para o estudo de projetos digitais, é útil distinguir crimes contra direitos autorais, sigilo e outros bens jurídicos de consequências administrativas ou civis.
+Sigilo: A divulgação de documento ou correspondência confidencial sem justa causa pode constituir crime quando preenchidos os requisitos da lei.
+Pena e reparação são diferentes: As consequências penais dependem do tipo legal e da decisão competente; indenização e sanção administrativa seguem regras próprias.
+Diferencie crime de infração administrativa: Uma violação de direitos pode ter consequências em esferas distintas. O Código Penal descreve condutas e penas específicas; uma sanção administrativa da ANPD ou uma indenização civil segue outros requisitos. O enquadramento depende dos fatos e da legislação aplicável.
+Exemplo de estudo: Uma reclamação sobre o uso de uma obra não demonstra por si só que houve crime; é necessário conferir os elementos da norma penal.
+Limites: Não use um simulador para prever condenação. Tipificação, autoria, circunstâncias e legislação aplicável precisam de avaliação específica.
+Conferência documental do recorte indicado; revisão jurídica independente e integral pendente. Data do recorte: 2026-12-17
+
+referência oficial; revisão integral pendente
+Possível violação e preservação de evidências: Diante de possível cópia, identifique a obra, quem detém o direito e o que foi feito. Preserve os elementos do caso antes de pedir remoção ou discutir reparação.
+Multa, pena e indenização: Uma multa administrativa, uma pena criminal e uma indenização têm finalidades e regras diferentes. Identifique qual regime está em discussão antes de calcular valores.
+Edição sem autorização, responsabilidade civil e pena: O art. 103 da Lei de Direitos Autorais trata de edição sem autorização. A referência a 3.000 exemplares tem uma hipótese específica.
+Faixa penal e cálculo em dias-multa: A faixa penal publicada na lei indica limites da hipótese. Dias-multa são uma forma de calcular multa penal, distinta da indenização e da multa administrativa.
+Norma relacionada: Lei 8.069/1990 · ECA — Proteção de crianças e adolescentes e regras penais específicas | /legislacao/eca/index.html
+Norma relacionada: Lei 12.965/2014 · Marco Civil — Direitos e responsabilidades no ambiente digital | /legislacao/mci/index.html
+
+Referências cadastradas (não confirmam vigência):
+Decreto-lei 2.848/1940 · Código Penal | art.   | https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm
+Decreto-lei 2.848/1940 · Código Penal | art. 153  | https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm
+Decreto-lei 2.848/1940 · Código Penal | art. 154  | https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm
+Decreto-lei 2.848/1940 · Código Penal | art. 184  | https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm
+Lei 8.069/1990 · ECA | art.   | https://www.planalto.gov.br/ccivil_03/leis/l8069.htm
+Lei 12.965/2014 · Marco Civil | art.   | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

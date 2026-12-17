@@ -1,0 +1,27 @@
+Lei 15.211/2025 · Texto atualizado na Câmara
+O ECA Digital estabelece regras de proteção de crianças e adolescentes em ambientes digitais. A norma trata de serviços destinados a esse público ou de acesso provável por ele, com deveres relacionados à prevenção de riscos, proteção de dados, adequação etária e supervisão. Ela complementa o ECA e precisa ser interpretada com a LGPD e os regulamentos pertinentes. Entrou em vigor em 17 de março de 2026; consulte também o Decreto 12.880/2026 e os atos posteriores da ANPD.
+Proteção prioritária: Serviços abrangidos devem considerar o melhor interesse e adotar medidas proporcionais de privacidade, proteção de dados e segurança.
+Aferição de idade: Informações coletadas para verificar a idade não podem ser reaproveitadas para outros propósitos. A lei prevê deveres técnicos específicos para serviços abrangidos.
+Supervisão e informação: Serviços abrangidos devem oferecer informações acessíveis sobre riscos e medidas de segurança e recursos para apoiar a supervisão parental, conforme o tipo de serviço.
+Vigência e regulamentação: A Lei 15.352/2026 fixou a entrada em vigor em 17 de março de 2026. O Decreto 12.880, de 18 de março de 2026, regulamenta o ECA Digital. Confira os atos da ANPD e os requisitos aplicáveis ao tipo de serviço.
+Serviços usados por crianças e adolescentes: Avalie a finalidade do produto e a probabilidade de acesso por menores, além das regras específicas do ECA Digital. Um ambiente educacional deve considerar a proteção da privacidade e a adequação de recursos à idade. A lei possui obrigações próprias, que precisam ser lidas junto ao regulamento.
+Exemplo de estudo: Em um serviço educacional que pode ser utilizado por menores, examine os riscos, as configurações de privacidade e as informações fornecidas aos responsáveis antes de publicar.
+Limites: Não é uma obrigação uniforme para todo site. O enquadramento, a regulamentação e os deveres por tipo de serviço precisam ser conferidos, inclusive em conjunto com a LGPD.
+Conferência documental dos dispositivos indicados; revisão jurídica independente pendente. Data do recorte: 2026-12-17
+
+lei consolidada
+Não há explicação específica no acervo. Consulte a fonte oficial.
+Norma relacionada: Lei 8.069/1990 · ECA — Proteção integral e direitos fundamentais | /legislacao/eca/index.html
+Norma relacionada: Lei 13.709/2018 · LGPD — Privacidade e tratamento de dados | /legislacao/lgpd/index.html
+Norma relacionada: Decreto 12.880/2026 · Regulamentação do ECA Digital — Regulamentação de 18/03/2026 | /legislacao/eca_decreto/index.html
+Norma relacionada: Lei 15.352/2026 · Agência Nacional de Proteção de Dados — Vigência a partir de 17/03/2026 | /legislacao/lgpd_15352/index.html
+Norma relacionada: Lei 8.078/1990 · Código de Defesa do Consumidor — Proteção nas relações de consumo | /legislacao/cdc/index.html
+17/09/2025 — Publicação do ECA Digital, Lei 15.211/2025 (Lei Felca). https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm
+25/02/2026 — Lei 15.352/2026 fixa a vigência do ECA Digital. https://legis.senado.gov.br/norma/42835651/publicacao/42841343
+17/03/2026 — Entrada em vigor do ECA Digital. https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm
+18/03/2026 — Decreto 12.880 regulamenta o ECA Digital. https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12880.htm
+15/09/2026 — Lei 15.504/2026 acrescenta o art. 36-A: destinação das multas por cinco anos ao Fundo Nacional para a Criança e o Adolescente, para políticas e projetos de proteção. Publicada em 15/09/2026. https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15504.htm
+
+Referências cadastradas (não confirmam vigência):
+Lei 15.211/2025 · Texto atualizado na Câmara | art.   | https://www2.camara.leg.br/legin/fed/lei/2025/lei-15211-17-setembro-2025-797997-normaatualizada-pl.html
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

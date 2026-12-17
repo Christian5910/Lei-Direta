@@ -1,0 +1,26 @@
+Acesso à informação, dados próprios e habeas data
+Use a Lei de Acesso à Informação para pedir informação pública. Para corrigir dados seus, identifique quem mantém o cadastro e veja qual procedimento cabe.
+Exemplo: Para consultar despesas públicas, use o canal de acesso à informação. Para corrigir um dado em cadastro, identifique quem o mantém e guarde o protocolo do pedido de correção.
+
+
+A LAI prevê acesso imediato se a informação estiver disponível. Se não estiver, o art. 11 dá até 20 dias, com possibilidade de mais dez mediante justificativa. O art. 15 trata do recurso contra negativa, com prazo de dez dias da ciência. Cada órgão pode ter procedimento próprio em seu ente ou Poder.
+
+Para dados pessoais, comece pelo controlador e verifique os direitos do art. 18 da LGPD. Habeas data é um procedimento judicial para conhecer ou retificar informações pessoais em registros governamentais ou de caráter público, nas hipóteses legais. A lei também disciplina a anotação e a comprovação de recusa ou demora para instruir a petição inicial.
+
+Um relatório público da prefeitura pode ser pedido pelos canais da LAI. Uma correção no cadastro pessoal de uma empresa começa com o controlador nos termos da LGPD. Habeas data tem hipóteses específicas de conhecimento, retificação ou anotação de dados da própria pessoa em registros governamentais ou de caráter público. Seu pedido judicial exige observar a prova de recusa ou de decurso do prazo prevista no art. 8º da Lei 9.507/1997. Defina de quem é o dado e a natureza do banco antes de escolher.
+
+Referências cadastradas (não confirmam vigência):
+Lei 12.527/2011 · Acesso à informação | art. 10  | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
+Lei 12.527/2011 · Acesso à informação | art. 11  | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
+Lei 12.527/2011 · Acesso à informação | art. 15  | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
+Lei 9.507/1997 · Habeas data | art. 7  | https://www.planalto.gov.br/ccivil_03/leis/l9507.htm
+Lei 13.709/2018 · LGPD | art. 18  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Governo federal · Prazos para recursos e reclamação na LAI | art.   | https://www.gov.br/acessoainformacao/pt-br/assuntos/recursos/prazos/prazos
+Lei 9.507/1997 · Habeas data | art. 8  | https://www.planalto.gov.br/ccivil_03/leis/l9507.htm
+CGU: recurso ou reclamação de acesso à informação | art.   | https://www.gov.br/acessoainformacao/pt-br/assuntos/recursos
+Câmara dos Deputados: Lei 13.709/2018 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
+Lei 12.527/2011 · Acesso à informação | art. 10 pedido de acesso a informação | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
+Lei 13.709/2018 · LGPD | art. 18 direitos do titular | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 9.507/1997 · Habeas data | art. 7 conhecimento, retificação e anotação | https://www.planalto.gov.br/ccivil_03/leis/l9507.htm
+Lei 9.507/1997 · Habeas data | art. 8 prova de recusa ou silêncio nos prazos legais | https://www.planalto.gov.br/ccivil_03/leis/l9507.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

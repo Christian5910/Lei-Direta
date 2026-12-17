@@ -1,0 +1,14 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), geolocation=(), microphone=()
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'; worker-src 'self'
+/manifest.json
+  Cache-Control: no-cache
+/service-worker.js
+  Cache-Control: no-cache
+/sw-version.txt
+  Cache-Control: no-cache
+/sw.js
+  Cache-Control: no-cache

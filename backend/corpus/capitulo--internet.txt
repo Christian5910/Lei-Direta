@@ -1,0 +1,56 @@
+Internet, cidadania e direitos digitais
+Escolha o caminho para pedir informação, discutir conteúdo de terceiros ou entender os deveres de um site. Veja também os cuidados com crianças e adolescentes.
+Marco Civil: uso da internet e conteúdo de terceiros: O Marco Civil reúne direitos dos usuários e deveres de quem presta serviços na internet. Para conteúdo de terceiros, identifique o provedor, o tipo de publicação e a regra aplicável.
+Acesso à informação, dados próprios e habeas data: Use a Lei de Acesso à Informação para pedir informação pública. Para corrigir dados seus, identifique quem mantém o cadastro e veja qual procedimento cabe.
+Proteção de crianças e adolescentes na internet: O ECA Digital tem deveres próprios para serviços dirigidos a crianças e adolescentes ou de acesso provável por esse público. Verifique se seu produto tem essas características.
+Recursos de terceiros e privacidade no site: Um site estático também pode enviar dados para fora. Confira se ele carrega fontes, imagens, métricas ou players de empresas externas.
+Registros de conexão e de acesso a aplicações: O Marco Civil distingue registros da conexão à internet dos registros de acesso a uma aplicação. Identifique o serviço e o tipo de registro antes de aplicar um prazo.
+Decretos de 2026 e canais do Marco Civil: Antes de denunciar uma falha de plataforma, identifique o dever previsto e o canal responsável. Uma denúncia do Marco Civil não é o mesmo pedido de acesso aos próprios dados.
+Pedido de informação e prazo na LAI: A informação pública disponível deve ser entregue de imediato. Quando isso não for possível, a regra é resposta em até 20 dias, prorrogável por dez com justificativa.
+
+Referências cadastradas (não confirmam vigência):
+Lei 12.965/2014 · Marco Civil | art. 7  | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm
+Lei 12.965/2014 · Marco Civil | art. 19  | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm
+Lei 12.965/2014 · Marco Civil | art. 21  | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm
+STF · Tema 987, responsabilidade por conteúdo de terceiros | art.   | https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=5160549&numeroTema=987
+STF · Andamento do Tema 533 de repercussão geral | art.   | https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=5217273&numeroTema=533
+Lei 12.527/2011 · Acesso à informação | art. 10  | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
+Lei 12.527/2011 · Acesso à informação | art. 11  | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
+Lei 12.527/2011 · Acesso à informação | art. 15  | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
+Lei 9.507/1997 · Habeas data | art. 7  | https://www.planalto.gov.br/ccivil_03/leis/l9507.htm
+Lei 13.709/2018 · LGPD | art. 18  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Governo federal · Prazos para recursos e reclamação na LAI | art.   | https://www.gov.br/acessoainformacao/pt-br/assuntos/recursos/prazos/prazos
+Lei 9.507/1997 · Habeas data | art. 8  | https://www.planalto.gov.br/ccivil_03/leis/l9507.htm
+CGU: recurso ou reclamação de acesso à informação | art.   | https://www.gov.br/acessoainformacao/pt-br/assuntos/recursos
+Câmara dos Deputados: Lei 13.709/2018 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
+Lei 8.069/1990 · ECA | art. 4  | https://www.planalto.gov.br/ccivil_03/leis/l8069.htm
+Lei 15.211/2025 · ECA Digital | art. 1  | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm
+Decreto 12.880/2026 · Regulamentação do ECA Digital | art.   | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12880.htm
+ANPD · Escopo e obrigações gerais do ECA Digital | art.   | https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-que-esclarece-quem-deve-cumprir-e-quais-sao-as-responsabilidades-das-plataformas-na-protecao-de-criancas-e-adolescentes
+ANPD · Aferição de idade e cronograma de adaptação | art.   | https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-sobre-mecanismos-de-afericao-de-idade-e-estende-prazo-para-plataformas-se-adaptarem-a-implantacao-dessas-solucoes
+Lei 13.709/2018 · LGPD | art. 14  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+ANPD · Deliberação do Conselho Diretor (aferição de idade) | art.   | https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=143&data=11/12/2026&captchafield=firstAccess
+Lei 13.709/2018 · LGPD | art. 6  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 9  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 33  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+ANPD · Guia de cookies e proteção de dados | art.   | https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia_orientativo_cookies_e_protecao_de_dados_pessoais
+Lei 9.610/1998 · Direitos autorais | art. 29  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Câmara · Lei nº 9.610/1998 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1998/lei-9610-19-fevereiro-1998-365399-normaatualizada-pl.html
+Lei 12.965/2014 · Marco Civil | art. 5  | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm
+Lei 12.965/2014 · Marco Civil | art. 10  | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm
+Lei 12.965/2014 · Marco Civil | art. 13  | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm
+Lei 12.965/2014 · Marco Civil | art. 15  | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm
+Lei 12.965/2014 · Marco Civil | art. 16  | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm
+Lei 13.709/2018 · LGPD | art. 16  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 12.965/2014 · Marco Civil | art. 22  | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm
+Lei 12.965/2014 · Texto atualizado na Câmara | art.   | https://www2.camara.leg.br/legin/fed/lei/2014/lei-12965-23-abril-2014-778630-normaatualizada-pl.html
+Decreto 12.975/2026 · Provedores de conexão e de aplicações | art.   | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12975.htm
+ANPD · Denúncias sobre o Marco Civil e decretos de 2026 | art.   | https://www.gov.br/anpd/pt-br/assuntos/marco-civil-da-internet/denuncias-marco-civil-da-internet
+ANPD · Denúncia ou petição de titular | art.   | https://www.gov.br/anpd/pt-br/canais_atendimento/cidadao-titular-de-dados/denuncia-peticao-de-titular-referente-lgpd
+Decreto 12.976/2026: proteção de mulheres na internet | art.   | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12976.htm
+Decreto 12.975/2026 · Provedores de conexão e de aplicações | art. 16-b  | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12975.htm
+Decreto 12.976/2026: proteção de mulheres na internet | art. 7  | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12976.htm
+MDIC · Prazos do Serviço de Informação ao Cidadão | art.   | https://www.gov.br/mdic/pt-br/canais_atendimento/ouvidoria/servico-de-informacao-ao-cidadao-sic/prazos
+Lei 12.527/2011 · Texto atualizado na Câmara | art.   | https://www2.camara.leg.br/legin/fed/lei/2011/lei-12527-18-novembro-2011-611802-normaatualizada-pl.html
+Lei 12.527/2011 · Acesso à informação | art. 16  | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

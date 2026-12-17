@@ -1,0 +1,114 @@
+[
+  {
+    "test": "tests/case_flow.test.js",
+    "cp05": 0
+  },
+  {
+    "test": "tests/dossier-simulations.test.js",
+    "cp05": 0
+  },
+  {
+    "test": "tests/dossier-v24.test.js",
+    "cp05": 0
+  },
+  {
+    "test": "tests/dossier-v25.test.js",
+    "cp05": 0
+  },
+  {
+    "test": "tests/dossier-v26.test.js",
+    "cp05": 0
+  },
+  {
+    "test": "tests/editorial_search.test.js",
+    "cp05": 0
+  },
+  {
+    "test": "tests/expanded_search.test.js",
+    "cp05": 0
+  },
+  {
+    "test": "tests/inventory.test.js",
+    "cp05": 0
+  },
+  {
+    "test": "tests/lgpd.test.js",
+    "cp05": 0
+  },
+  {
+    "test": "tests/mpa_search.test.js",
+    "cp05": 0
+  },
+  {
+    "test": "tests/offline.test.js",
+    "cp05": 0
+  },
+  {
+    "test": "tests/release_search.test.js",
+    "cp05": 0
+  },
+  {
+    "test": "tests/revisao-v24.test.js",
+    "cp05": 0
+  },
+  {
+    "test": "tests/search.test.js",
+    "cp05": 0
+  },
+  {
+    "test": "tests/search_intent_v25.test.js",
+    "cp05": 0
+  },
+  {
+    "test": "tests/search_plan_v25.test.js",
+    "cp05": 1
+  },
+  {
+    "test": "tests/search_scope_v24.test.js",
+    "cp05": 0
+  },
+  {
+    "test": "tests/workspace.test.js",
+    "cp05": 0
+  },
+  {
+    "test": "tests/wqf_numero_dispositivo.test.js",
+    "cp05": 0
+  },
+  {
+    "test": "tests/checkpoint02/guided.test.cjs",
+    "cp05": 0
+  },
+  {
+    "test": "tests/checkpoint02/security.test.cjs",
+    "cp05": 0
+  },
+  {
+    "test": "tests/search26/stages.cjs",
+    "cp05": 0
+  },
+  {
+    "test": "tests/editorial_test.py",
+    "cp05": 1
+  },
+  {
+    "test": "tests/editorial_v26_test.py",
+    "cp05": 0
+  },
+  {
+    "test": "tests/public_test.py",
+    "cp05": 0
+  },
+  {
+    "test": "tests/quality/refs_parity.py",
+    "cp05": 0
+  },
+  {
+    "test": "tests/quality/server_privacy_m0.py",
+    "cp05": 0
+  },
+  {
+    "test": "tests/checkpoint02/compact_contract.py",
+    "cp05": 0
+  }
+]

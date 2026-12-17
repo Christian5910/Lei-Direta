@@ -1,0 +1,29 @@
+# Conjunto de ajuste congelado junto ao reservado. Não usar o reservado para alterar o motor.
+A01|paráfrase|Autorizei edição em papel. Posso comercializar o livro eletrônico no meu site?|direitos-autorais/contratos=3;direitos-autorais/licencas=3;direitos-autorais/uso=2;glossario/11=2;glossario/12=1;procedimentos/consumo-online=0|Modalidade, autorização e distribuição.
+A02|paráfrase|Publicamos apostila com permissão só para impressão; posso oferecer EPUB?|direitos-autorais/licencas=3;direitos-autorais/contratos=3;direitos-autorais/uso=2;glossario/11=2;glossario/12=1;software/licenca-contrato=0|Autorização por modalidade.
+A03|fora|Quais taxas para passaporte e agendamento na Polícia Federal?|−|Serviço de viagem.
+A04|fora|Contestação da multa de radar do DETRAN|−|Trânsito.
+A05|fora|Paguei multa agrícola por descarte de material tóxico?|−|Sanção ambiental não abordada.
+A06|composta|Posso receber lista de contratos da Câmara e pedir correção dos meus dados na mesma solicitação?|internet/acesso=3;internet/prazo-lai=2;lgpd/direitos=3;lgpd/peticao=1;marcas/registro=0|LAI e direitos do titular são assuntos distintos.
+A07|pergunta|Uma agência pública se negou a dar cópia de licitação, como reclamar?|internet/prazo-lai=3;internet/acesso=3;lgpd/peticao=0;lgpd/direitos=0|Informação pública, não LGPD.
+A08|pergunta|Quero que a empresa pare de guardar meus dados depois que acabou o contrato|lgpd/retencao=3;lgpd/direitos=3;lgpd/base-legal=2;glossario/38=1;software/licenca-contrato=0|Finalidade e conservação.
+A09|pergunta|Dados separados por um código, mas a escola conserva o vínculo com nomes. São anônimos?|lgpd/anonimizacao=3;lgpd/conceitos=3;glossario/51=2;glossario/24=2;glossario/5=2;software/registro=0|Reidentificação.
+A10|sem acento|base legal para dado sensivel|lgpd/base-legal=3;glossario/4=3;lgpd/principios=2;lgpd/conceitos=2;glossario/6=2;lgpd/ripd=1|Hipóteses adequadas para sensíveis.
+A11|exata|Artigo 46 da Lei Geral de Proteção de Dados|lgpd/seguranca=3;lgpd/publicar-projeto=2;lgpd/principios=2;glossario/40=1;direitos-autorais/citacao=0|Medidas de segurança da LGPD, não art. 46 da LDA.
+A12|exata|Artigo 46 da LDA citação para pesquisa|direitos-autorais/citacao=3;direitos-autorais/uso=3;glossario/45=3;direitos-autorais/licencas=1;lgpd/seguranca=0|Limitação autoral, não sigilo e segurança.
+A13|fora|Artigo 993 da LGPD|−|Sem dispositivo.
+A14|prefixo|portab|glossario/39=3;lgpd/direitos=2;lgpd/transferencia=0|Direito do titular, não transferência internacional.
+A15|erro|licenssa de codigo gihub instalador|software/licencas=3;software/versoes=2;procedimentos/antes-de-publicar=2;software/interoperabilidade=2;direitos-autorais/licencas=1|Permissão de distribuir a dependência.
+A16|paráfrase|Descobri que publicaram sem querer os e-mails de clientes. Em que prazo avisar?|lgpd/seguranca=3;glossario/40=2;lgpd/sancoes=1;lgpd/conceitos=1;internet/prazo-lai=0|Incidente e comunicação.
+A17|pergunta|A folha arrasta logs de acesso e temporários ao navegar; por quanto tempo guardar?|internet/registros=3;lgpd/retencao=3;internet/integracoes=2;lgpd/registro-operacoes=1;marcas/registro=0|Guarda obrigatória distinta de arquivo temporário.
+A18|paráfrase|Comprei pela internet, inseriram frete só após fechar o pagamento|procedimentos/consumo-online=3;glossario/33=1;procedimentos/custos=0;direitos-autorais/licencas=0|Oferta e custo total.
+A19|ambígua|registrar obra ou código|procedimentos/preparar=3;direitos-autorais/registro=3;software/registro=3;ferramentas/comparar=2;procedimentos/custos=2;marcas/registro=1|Titularidade, natureza do ativo e canais específicos.
+A20|pergunta|Há direitos de imagem e de som se o player só aparece depois de clicar?|direitos-autorais/uso=3;direitos-autorais/musica=2;lgpd/cookies=2;internet/integracoes=2;direitos-autorais/catalogo=1|Questão separa autorização de uso e incorporação.
+A21|paráfrase|Caducou o registro do nome por falta de uso ou é só o prazo que passou?|marcas/vigencia=3;glossario/17=3;marcas/nulidade=2;marcas/registro=1;patentes/vigencia=0|Caducidade distinta de prazo e validade.
+A22|pergunta|Qual procedimento antes de usar o layout de embalagem funcional?|marcas/desenho=3;patentes/requisitos=2;glossario/48=2;ferramentas/comparar=2;marcas/marca=1|Ornamento e função.
+A23|paráfrase|Quero pedir para a plataforma que fez perfil automático mostrar os critérios|lgpd/decisoes-automatizadas=3;glossario/42=3;lgpd/direitos=2;lgpd/peticao=1;internet/marco=0|Transparência sobre decisão automatizada.
+A24|fora|Garantia de aluguel residencial e despejo|−|Locação imobiliária não descrita pelo portal.
+A25|fora|Qual vacina para viagem no começo do ano?|−|Orientação médica e viagem.
+A26|pergunta|Quem calcula as parcelas de prejuízo real se alguém faturou copiando minha patente?|responsabilidade/industrial=3;glossario/21=2;responsabilidade/dano-civil=2;patentes/licenca=2;procedimentos/defesa=1;responsabilidade/pena-multa=0|Lucros cessantes e critérios.
+A27|paráfrase|Em organização pequena, inventário de dados é igual ao relatório de risco?|lgpd/ripd=3;lgpd/registro-operacoes=3;glossario/23=3;ferramentas/mapa-dados=2;glossario/29=2;lgpd/encarregado=1|Relatório não é inventário.
+A28|termo|traducao divulgada com cotejo de obra em dominio publico|direitos-autorais/vigencia=3;direitos-autorais/uso=2;glossario/10=2;direitos-autorais/citacao=1;software/interoperabilidade=0|Obra original e tradução têm proteções específicas.

@@ -1,0 +1,2 @@
+# Build e servidor de publicação usam apenas a biblioteca padrão do Python.
+# Para reconstruir índices, imagens e executar QA: requirements-dev.txt.

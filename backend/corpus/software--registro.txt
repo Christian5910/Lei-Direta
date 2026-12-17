@@ -1,0 +1,26 @@
+Registro no INPI: e-Software e resumo digital
+O INPI oferece registro eletrônico de programa de computador. A documentação fica sob guarda do titular; o pedido usa um resumo digital da versão.
+Exemplo: A equipe registra a versão 1.0 e arquiva o ZIP exato usado no cálculo. As correções da 1.1 ficam em outro arquivo. Refazer o ZIP da 1.0 pode mudar o hash mesmo com os mesmos arquivos dentro.
+
+Termos: Resumo digital (hash): Código calculado a partir de um arquivo. Ajuda a verificar se outra cópia corresponde à original, mas não identifica quem a criou.
+Identifique autores e titulares e fixe a versão.
+Gere o hash conforme o guia e preserve os bytes usados no cálculo.
+Protocole no serviço oficial se decidir registrar.
+Prepare a documentação, gere o hash e guarde os arquivos exatos com a informação de qual cálculo foi usado. O serviço e-Software orienta sobre retribuição, preenchimento e Declaração de Veracidade com assinatura qualificada ICP-Brasil. Confira no serviço quais assinaturas e documentos aceita antes de iniciar.
+
+O hash permite conferir com alta confiança se a cópia corresponde ao arquivo de referência. Ele muda quando o arquivo muda, mas não informa sozinho quem programou ou quem tem os direitos. Mantenha os registros de contribuição, contratos, protocolo e certificado junto da versão documentada.
+
+Gere o hash da versão a registrar e guarde o arquivo exato, o algoritmo e a data. O serviço 730 informa que o pedido eletrônico usa um resumo digital, a Declaração de Veracidade e assinatura digital qualificada; confira o procedimento antes de preencher. O hash do ZIP pode mudar quando você o compacta de novo, mesmo com os mesmos arquivos. Ele serve para comparar cópias, não para resolver autoria ou provar quem tinha direitos sobre as dependências.
+
+Referências cadastradas (não confirmam vigência):
+Lei 9.609/1998 · Software | art. 2  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 3  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+INPI · Guia de software | art.   | https://www.gov.br/inpi/pt-br/servicos/programas-de-computador/guia-basico
+INPI · Solicitar o registro de programa de computador | art.   | https://www.gov.br/pt-br/servicos/solicitar-o-registro-de-programa-de-computador
+INPI · Perguntas frequentes sobre programas de computador | art.   | https://www.gov.br/inpi/pt-br/acesso-a-informacao/perguntas-frequentes/programas-de-computador
+Câmara · Lei nº 9.609/1998 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1998/lei-9609-19-fevereiro-1998-364738-normaatualizada-pl.html
+Lei 9.609/1998 · Software | art. 2 § 3º | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 3 caput e § 1º | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+INPI · Solicitar o registro de programa de computador | art.  Documentação, assinatura qualificada e serviço 730 | https://www.gov.br/pt-br/servicos/solicitar-o-registro-de-programa-de-computador
+INPI · Perguntas frequentes sobre programas de computador | art.  Perguntas sobre o hash e os anexos aceitos | https://www.gov.br/inpi/pt-br/acesso-a-informacao/perguntas-frequentes/programas-de-computador
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

@@ -1,0 +1,19 @@
+Software no trabalho, por encomenda e em equipe
+Para saber quem tem direitos sobre um programa, examine o vínculo, a tarefa contratada e os recursos que foram usados. Leia também o que as partes combinaram.
+Exemplo: Quem entrega um sistema por encomenda guarda a descrição da tarefa, o que já era seu e o termo de entrega. Um projeto pessoal separado não deve ser tratado automaticamente como parte do contrato.
+
+
+O art. 4º atribui os direitos patrimoniais ao empregador, contratante ou órgão nas hipóteses legais de desenvolvimento ligado ao vínculo ou ao encargo, salvo estipulação em contrário. O § 2º prevê titularidade do empregado, contratado ou servidor quando o programa é desenvolvido sem relação com o vínculo e sem os recursos, informações, materiais ou equipamentos da outra parte descritos na lei.
+
+Em equipe, documente contribuições, código que já existia, dependências e regras de entrega. A análise de autoria, titularidade e permissão para reutilizar código em outros projetos pode levar a respostas diferentes. A lei também prevê aplicação aos bolsistas, estagiários e assemelhados, nos termos do § 3º.
+
+Para programa criado durante um vínculo, leia o objetivo da contratação e os encargos incluídos. Na hipótese do art. 4º, caput, os direitos pertencem ao empregador, contratante ou órgão, salvo ajuste em contrário. Para um programa pessoal, a regra do § 2º exige ausência de relação com o vínculo e que não tenham sido empregados os recursos ou informações da outra parte ali descritos. Um componente escrito antes da encomenda pode ser outra peça da análise. Na derivação autorizada a lei também permite ajuste contratual; não trate a permissão de derivar como cessão automática.
+
+Referências cadastradas (não confirmam vigência):
+Lei 9.609/1998 · Software | art. 2  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 4  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 5  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Câmara · Lei nº 9.609/1998 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1998/lei-9609-19-fevereiro-1998-364738-normaatualizada-pl.html
+Lei 9.609/1998 · Software | art. 4 caput e §§ 1º a 3º | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 5 derivação autorizada | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

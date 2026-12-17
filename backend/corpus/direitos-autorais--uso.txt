@@ -1,0 +1,30 @@
+Uso de imagens, textos, vídeos e músicas
+Identifique o que você quer fazer com a obra: apontar um link, incorporar um player, copiar um arquivo ou fazer uma adaptação. Cada uso pede uma verificação diferente.
+Exemplo: Em uma análise de livro, a turma pode precisar de duas linhas para comentar um trecho. Disponibilizar o capítulo inteiro para download é outra prática e exige exame separado.
+
+Identifique quem pode autorizar o uso.
+Confira se o site aponta um endereço, carrega um player ou envia uma cópia.
+Guarde a permissão e cumpra suas condições antes de distribuir.
+O art. 29 lista usos que dependem de autorização quando não há exceção ou outra base aplicável. O art. 31 separa modalidades: permissão para uma não se estende automaticamente às demais. Procure quem pode autorizar e guarde a licença ou o acordo que cubra aquele uso. Gratuidade, crédito e finalidade escolar não tornam lícita qualquer reprodução integral.
+
+A citação para estudo, crítica ou discussão deve ter extensão justificada e indicar autor e origem. Outras limitações nos arts. 46 a 48 têm condições próprias; o trecho sobre uso didático não é uma autorização geral para subir arquivos na internet. Para um player, confira a fonte, os termos de incorporação e os dados que passam ao fornecedor.
+
+Apontar para uma fonte por link, incorporar um player e hospedar uma cópia são operações diferentes. Se a sua página envia a imagem ao navegador ou guarda uma cópia no pacote offline, verifique a permissão para reproduzir e distribuir aquele arquivo. Se apenas incorpora o player, procure as condições oficiais de incorporação e observe quais dados o recurso envia. Um vídeo disponível em outro site não é autorização para copiar seu arquivo.
+
+Referências cadastradas (não confirmam vigência):
+Lei 9.610/1998 · Direitos autorais | art. 24  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.610/1998 · Direitos autorais | art. 29  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.610/1998 · Direitos autorais | art. 31  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.610/1998 · Direitos autorais | art. 46  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Ministério da Cultura · Perguntas frequentes | art.   | https://www.gov.br/cultura/pt-br/assuntos/direitos-autorais/perguntas-frequentes/perguntas-frequentes
+Lei 9.610/1998 · Direitos autorais | art. 47  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.610/1998 · Direitos autorais | art. 48  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.610/1998 · Direitos autorais | art. 5  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Câmara · Lei nº 9.610/1998 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1998/lei-9610-19-fevereiro-1998-365399-normaatualizada-pl.html
+Lei 13.709/2018 · LGPD | art. 6  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Câmara dos Deputados: Lei 13.709/2018 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
+Lei 9.610/1998 · Direitos autorais | art. 5 VI, reprodução | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.610/1998 · Direitos autorais | art. 29 I, V, VI e VII | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.610/1998 · Direitos autorais | art. 31 uso por modalidade | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 13.709/2018 · LGPD | art. 6 finalidade, necessidade e transparência | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

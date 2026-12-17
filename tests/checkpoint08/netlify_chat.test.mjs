@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';import {handler,select,config} from '../../netlify/functions/chat.mjs';
+const settings={LEI_CHAT_ENABLED:'1',GROQ_API_KEY:'synthetic'};
+const req=(d,origin='https://test.invalid')=>new Request('https://test.invalid/api/chat',{method:'POST',headers:{origin,'content-type':'application/json'},body:JSON.stringify(d)});
+const data={consent:true,question:'Qual o prazo de proteção do software?',history:Array.from({length:5},(_,i)=>({question:'Pergunta '+i,answer:'Resposta '+i}))};
+let calls=0;const mock=async(url,opts)=>{calls++;assert.equal(url,'https://api.groq.com/openai/v1/chat/completions');const b=JSON.parse(opts.body);assert.equal(b.model,'openai/gpt-oss-120b');assert.equal(b.max_completion_tokens,2048);assert.equal(JSON.parse(b.messages[1].content).previous_pairs.length,5);return new Response(JSON.stringify({choices:[{message:{content:'Resposta simulada'}}]}));};
+assert.equal((await handler(req(data),{},settings,mock)).status,200);assert.equal(calls,1);
+assert.equal((await handler(req({...data,consent:false}),{},settings,mock)).status,400);
+assert.equal((await handler(req(data,'https://evil.invalid'),{},settings,mock)).status,403);
+assert.equal((await handler(req(data),{},{},mock)).status,503);
+assert.equal((await handler(req({...data,history:[...data.history,data.history[0]]}),{},settings,mock)).status,400);
+const fact=await handler(req({...data,question:'Qual o resultado do meu processo?'}),{},settings,mock);assert.equal((await fact.json()).mode,'local-limit');assert.equal(calls,1);
+const unknown=await handler(req({...data,question:'Como assar uma pizza?'}),{},settings,mock);assert.equal((await unknown.json()).mode,'local-limit');assert.equal(calls,1);
+assert.equal((await handler(req(data),{},settings,async()=>new Response('',{status:429}))).status,429);
+assert.equal(config.rateLimit.windowLimit,5);assert.ok(select(data.question).some(r=>r.id==='software/protecao'));console.log('10 verificações Netlify/contrato: OK (transporte simulado)');

@@ -1,0 +1,46 @@
+Lei 8.069/1990 · ECA
+O Estatuto da Criança e do Adolescente reúne regras para proteger crianças e adolescentes e assegurar seus direitos. A proteção integral abrange saúde, educação, dignidade, convivência familiar e comunitária, além da prevenção de violência e outras formas de violação. Família, sociedade e poder público têm responsabilidades na garantia desses direitos. Em ambientes digitais, o ECA deve ser lido em conjunto com o ECA Digital e a LGPD, especialmente quando serviços coletam dados, exibem imagens ou são acessados por menores.
+Quem está protegido e o que significa prioridade: Crianças e adolescentes são titulares de direitos; a proteção integral e a prioridade exigem atuação da família, sociedade e Estado, inclusive no acesso a políticas públicas.
+Respeito e dignidade: A proteção da integridade física, psíquica e moral inclui a preservação da imagem e da identidade.
+Saúde, educação e convivência: O estatuto assegura proteção à vida e à saúde, convivência familiar e comunitária e acesso à educação. A escola deve respeitar a dignidade do aluno; esses direitos não desaparecem quando a atividade é digital.
+Prevenir riscos e buscar proteção: Prevenir ameaça ou violação de direitos é dever de todos. Quando direitos são ameaçados ou violados, a rede de proteção pode adotar medidas nos termos da lei; o Conselho Tutelar integra essa rede.
+Proteção no ambiente digital: O ECA estabelece direitos gerais de crianças e adolescentes. Em serviços digitais, leia também a Lei 15.211/2025, que detalha obrigações específicas. Ao planejar um site para menores, avalie a exposição de dados, imagens e conteúdos, considerando o melhor interesse.
+Exemplo de estudo: Uma plataforma educacional com fotos, contas e mensagens de alunos deve avaliar dignidade, imagem, finalidade dos dados, segurança e melhor interesse. O ECA orienta a proteção integral; a LGPD disciplina o tratamento de dados; o ECA Digital acrescenta deveres próprios para serviços abrangidos.
+Limites: A aplicação conjunta do ECA, da LGPD e do ECA Digital depende da situação. Não basta uma autorização genérica.
+Conferência documental do recorte indicado; revisão jurídica independente e integral pendente. Data do recorte: 2026-12-17
+
+extração local preliminar
+Proteção de crianças e adolescentes na internet: O ECA Digital tem deveres próprios para serviços dirigidos a crianças e adolescentes ou de acesso provável por esse público. Verifique se seu produto tem essas características.
+Norma relacionada: Lei 15.211/2025 · ECA Digital — Proteção específica em ambientes digitais | /legislacao/ecad/index.html
+Norma relacionada: Lei 13.709/2018 · LGPD — Tratamento de dados de crianças e adolescentes, art. 14 | /legislacao/lgpd/index.html
+Norma relacionada: Decreto 12.880/2026 · Regulamentação do ECA Digital — Regulamentação do ECA Digital em 18/03/2026 | /legislacao/eca_decreto/index.html
+Norma relacionada: Lei 15.352/2026 · Agência Nacional de Proteção de Dados — Vigência do ECA Digital e estrutura da ANPD | /legislacao/lgpd_15352/index.html
+Norma relacionada: Lei 8.078/1990 · Código de Defesa do Consumidor — Relações de consumo e publicidade | /legislacao/cdc/index.html
+13/07/1990 — Instituição do ECA (Lei 8.069/1990). https://www.planalto.gov.br/ccivil_03/leis/l8069.htm
+17/09/2025 — Publicação do ECA Digital, Lei 15.211/2025 (Lei Felca). https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm
+25/02/2026 — Lei 15.352/2026 fixa a vigência do ECA Digital. https://legis.senado.gov.br/norma/42835651/publicacao/42841343
+17/03/2026 — Entrada em vigor do ECA Digital. https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm
+18/03/2026 — Decreto 12.880 regulamenta o ECA Digital. https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12880.htm
+26/11/2026 — Lei 15.555/2026 altera os arts. 54, 56 e 57 do ECA: educação básica obrigatória e gratuita dos 4 aos 17 anos, programas suplementares e deveres de acompanhamento. Publicada e vigente em 27/11/2026. https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15555.htm
+
+Referências cadastradas (não confirmam vigência):
+Lei 8.069/1990 · ECA | art.   | https://www.planalto.gov.br/ccivil_03/leis/l8069.htm
+Lei 8.069/1990 · ECA | art. 1  | https://www.planalto.gov.br/ccivil_03/leis/l8069.htm
+Lei 8.069/1990 · ECA | art. 2  | https://www.planalto.gov.br/ccivil_03/leis/l8069.htm
+Lei 8.069/1990 · ECA | art. 3  | https://www.planalto.gov.br/ccivil_03/leis/l8069.htm
+Lei 8.069/1990 · ECA | art. 4  | https://www.planalto.gov.br/ccivil_03/leis/l8069.htm
+Lei 8.069/1990 · ECA | art. 17  | https://www.planalto.gov.br/ccivil_03/leis/l8069.htm
+Lei 8.069/1990 · ECA | art. 18  | https://www.planalto.gov.br/ccivil_03/leis/l8069.htm
+Lei 8.069/1990 · ECA | art. 7  | https://www.planalto.gov.br/ccivil_03/leis/l8069.htm
+Lei 8.069/1990 · ECA | art. 19  | https://www.planalto.gov.br/ccivil_03/leis/l8069.htm
+Lei 8.069/1990 · ECA | art. 53  | https://www.planalto.gov.br/ccivil_03/leis/l8069.htm
+Lei 8.069/1990 · ECA | art. 70  | https://www.planalto.gov.br/ccivil_03/leis/l8069.htm
+Lei 8.069/1990 · ECA | art. 98  | https://www.planalto.gov.br/ccivil_03/leis/l8069.htm
+Lei 8.069/1990 · ECA | art. 101  | https://www.planalto.gov.br/ccivil_03/leis/l8069.htm
+Lei 8.069/1990 · ECA | art. 131  | https://www.planalto.gov.br/ccivil_03/leis/l8069.htm
+Lei 15.211/2025 · ECA Digital | art.   | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm
+Lei 13.709/2018 · LGPD | art.   | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Decreto 12.880/2026 · Regulamentação do ECA Digital | art.   | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12880.htm
+Lei 15.352/2026 · Agência Nacional de Proteção de Dados | art.   | https://legis.senado.gov.br/norma/42835651/publicacao/42841343
+Lei 8.078/1990 · Código de Defesa do Consumidor | art.   | https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

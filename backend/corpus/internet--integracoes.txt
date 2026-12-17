@@ -1,0 +1,25 @@
+Recursos de terceiros e privacidade no site
+Um site estático também pode enviar dados para fora. Confira se ele carrega fontes, imagens, métricas ou players de empresas externas.
+Exemplo: Numa biblioteca de estudo, um vídeo pode aparecer como botão que abre o site de origem. Trocar esse botão por um player embutido muda quais servidores são contatados e quando.
+
+
+Faça o teste com um navegador limpo e registre quem recebe as conexões na primeira visita. Depois, clique para carregar um player ou aceitar uma opção e observe o que muda. Distinga preferências e anotações que ficam no aparelho de serviços que recebem endereços IP, identificadores ou informações da visita.
+
+Além da LGPD, examine os termos que regem a incorporação. Separar o carregamento automático de um clique do visitante facilita explicar o fluxo, mas ainda é preciso verificar a finalidade, a base e eventual transferência. Ao substituir um fornecedor, teste de novo.
+
+Abra uma página limpa e compare as conexões feitas antes e depois de clicar no player. Um link simples para conferir uma capa no site de origem e uma cópia da capa servida pelo próprio portal exigem verificações distintas. Um player incorporado pode iniciar conexões antes de tocar, e deixar o acionamento sob escolha do leitor não resolve as outras obrigações. Para cada recurso, anote destinatário, finalidade e o que sai do dispositivo; verifique a licença de exibição separadamente do fluxo de dados e da eventual transferência internacional.
+
+Referências cadastradas (não confirmam vigência):
+Lei 13.709/2018 · LGPD | art. 6  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 9  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 33  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+ANPD · Guia de cookies e proteção de dados | art.   | https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia_orientativo_cookies_e_protecao_de_dados_pessoais
+Câmara dos Deputados: Lei 13.709/2018 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
+Lei 9.610/1998 · Direitos autorais | art. 29  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Câmara · Lei nº 9.610/1998 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1998/lei-9610-19-fevereiro-1998-365399-normaatualizada-pl.html
+Lei 13.709/2018 · LGPD | art. 6 I a III e X | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 9 I a V | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 33 hipóteses de transferência internacional | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 9.610/1998 · Direitos autorais | art. 29 I, VIII e IX | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+ANPD · Guia de cookies e proteção de dados | art.  orientações para agentes de tratamento e transparência | https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia_orientativo_cookies_e_protecao_de_dados_pessoais
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

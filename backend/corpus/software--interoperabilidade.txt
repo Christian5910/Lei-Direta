@@ -1,0 +1,24 @@
+Cópias de segurança, citação e integração de software
+O art. 6º da Lei do Software admite usos limitados, como uma cópia de salvaguarda de um exemplar adquirido legitimamente. Leia as condições de cada caso antes de usar o programa de outra pessoa.
+Exemplo: Uma oficina quer entregar um instalador com um programa de terceiros já integrado. A necessidade técnica da integração não resolve a distribuição. Antes de levar o instalador aos participantes, a equipe verifica se tem permissão para distribuir aquele componente.
+
+Identifique se vai citar uma parte, guardar uma cópia ou integrar um componente.
+Compare as condições dessa hipótese com o que será entregue a terceiros.
+Você pode fazer uma cópia de segurança ou de armazenamento eletrônico nos termos do art. 6º, I: um só exemplar, a partir de cópia obtida legitimamente. O inciso II permite citação parcial para ensino quando o programa e o titular dos direitos são identificados. Essa regra não autoriza entregar o programa inteiro aos alunos.
+
+O inciso III trata de semelhanças que decorrem da função, de regras técnicas ou normativas ou de poucas formas de expressar a solução. Uma semelhança dessas não é, por si só, ofensa aos direitos do titular. Isso não responde se houve cópia de uma implementação em particular.
+
+A exceção de integração do inciso IV exige que o programa mantenha suas características essenciais, que a integração a um sistema aplicativo ou operacional seja tecnicamente indispensável às necessidades do usuário e que seja para uso exclusivo de quem a promoveu. Antes de incluir um componente em um instalador distribuído a terceiros, confira quais permissões você tem. Além de examinar a distribuição, lembre que o art. 9º prevê contrato de licença para o uso do programa no País.
+
+Uma escola pode citar parte de um programa para ensinar um conceito, identificando programa e titular, sem que isso autorize colocar o programa inteiro no repositório da turma. Para integração tecnicamente indispensável, a exceção exige preservar características essenciais e reservar o uso a quem a promoveu. Se a escola vai entregar um instalador, inventarie os componentes empacotados e as permissões de redistribuição aplicáveis às versões escolhidas. Guardar uma cópia de segurança obtida legitimamente, usar o programa e distribuir cópias são ações diferentes.
+
+Referências cadastradas (não confirmam vigência):
+Lei 9.609/1998 · Software | art. 6  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 9  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Câmara · Lei nº 9.609/1998 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1998/lei-9609-19-fevereiro-1998-364738-normaatualizada-pl.html
+Lei 9.610/1998 · Direitos autorais | art. 31  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Câmara · Lei nº 9.610/1998 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1998/lei-9610-19-fevereiro-1998-365399-normaatualizada-pl.html
+Lei 9.609/1998 · Software | art. 6 I a IV | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 9 caput | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.610/1998 · Direitos autorais | art. 31 modalidades independentes | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

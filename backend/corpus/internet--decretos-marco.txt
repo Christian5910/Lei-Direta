@@ -1,0 +1,23 @@
+Decretos de 2026 e canais do Marco Civil
+Antes de denunciar uma falha de plataforma, identifique o dever previsto e o canal responsável. Uma denúncia do Marco Civil não é o mesmo pedido de acesso aos próprios dados.
+Exemplo: Uma plataforma não oferece o canal obrigatório que se aplica a ela. Esse fato pode ter um caminho diferente de um pedido de correção de cadastro feito à mesma empresa.
+
+
+O Decreto 12.975/2026 trata de obrigações de provedores de conexão e aplicações. O 12.976/2026 aborda proteção de mulheres no ambiente digital. A ANPD publica orientações para denúncias sobre descumprimento dos decretos. Consulte ali qual obrigação e qual tipo de provedor se enquadram.
+
+Para certos pedidos de indisponibilização, a orientação manda procurar antes o fornecedor da aplicação. Preserve o protocolo e use o canal indicado sem redistribuir o conteúdo. A tese do STF sobre responsabilidade civil tem escopo próprio, assim como a petição de titular sobre dados pessoais.
+
+A ANPD orienta a encaminhar primeiro à plataforma pedidos de indisponibilização de conteúdo abrangido pelos incisos I a VII do art. 16-B e de exibição não autorizada de conteúdo íntimo na hipótese do art. 7º do outro decreto. Anote o canal, o protocolo e a resposta sem repostar nem compartilhar a mídia. Ao chegar ao canal da ANPD, descreva o dever do provedor que pode ter sido descumprido. Se a dúvida é acesso ou correção de dados pessoais seus, volte ao canal correspondente a direitos do titular.
+
+Referências cadastradas (não confirmam vigência):
+Decreto 12.975/2026 · Provedores de conexão e de aplicações | art.   | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12975.htm
+ANPD · Denúncias sobre o Marco Civil e decretos de 2026 | art.   | https://www.gov.br/anpd/pt-br/assuntos/marco-civil-da-internet/denuncias-marco-civil-da-internet
+STF · Tema 987, responsabilidade por conteúdo de terceiros | art.   | https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=5160549&numeroTema=987
+ANPD · Denúncia ou petição de titular | art.   | https://www.gov.br/anpd/pt-br/canais_atendimento/cidadao-titular-de-dados/denuncia-peticao-de-titular-referente-lgpd
+Decreto 12.976/2026: proteção de mulheres na internet | art.   | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12976.htm
+Decreto 12.975/2026 · Provedores de conexão e de aplicações | art. 16-b  | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12975.htm
+Decreto 12.976/2026: proteção de mulheres na internet | art. 7  | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12976.htm
+ANPD · Denúncias sobre o Marco Civil e decretos de 2026 | art.  primeiro contato e protocolo, art. 16-B do Decreto 12.975/2026 e art. 7º do Decreto 12.976/2026 | https://www.gov.br/anpd/pt-br/assuntos/marco-civil-da-internet/denuncias-marco-civil-da-internet
+Decreto 12.975/2026 · Provedores de conexão e de aplicações | art. 16-b caput e incisos I a VII | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12975.htm
+Decreto 12.976/2026: proteção de mulheres na internet | art. 7 exibição não autorizada de conteúdo íntimo | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12976.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

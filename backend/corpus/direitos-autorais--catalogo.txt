@@ -1,0 +1,25 @@
+Como conferir as permissões de um catálogo
+Mantenha uma ficha para a obra e outra para cada arquivo que pretende exibir ou distribuir. A fonte da ficha não comprova a permissão da capa ou do trailer.
+Exemplo: Em um catálogo de mangás, a ficha usa uma descrição original, a capa fica em revisão e o botão aponta para o site da editora. O cache guarda só o marcador próprio.
+
+Crie um registro por arquivo que vai junto da ficha.
+Guarde origem, data e a permissão que cobre a forma de uso.
+Confira o ZIP e o cache, além do que aparece na tela.
+Para cada arquivo, anote versão, origem, autor e titular quando conhecidos, licença ou autorização, uso pretendido e condição de crédito. Uma referência editorial escrita por você pode continuar disponível enquanto a imagem fica pendente. Um link só aponta para a origem; incorporação e cópia precisam ser verificadas segundo o comportamento real da página.
+
+Antes de distribuir, compare o inventário com o ZIP, a pasta publicada e a lista de arquivos do cache offline. Esconder uma imagem no layout não a remove do pacote. Se não houver fundamento para distribuir a cópia, retire o arquivo da entrega e preserve apenas a referência ou um marcador próprio, conforme o caso.
+
+Faça a conferência no ZIP que o leitor receberá, não só na página pública. Para cada capa, tradução, áudio ou página digitalizada, anote a edição, o titular conhecido, de onde veio o arquivo e o documento que cobre o uso. Se a capa só pode ser vista no site da editora, uma capa baixada dentro do seu cache continua sendo outra operação. Preserve a referência e deixe o arquivo pendente enquanto não encontrar fundamento para copiá-lo e distribuí-lo.
+
+Referências cadastradas (não confirmam vigência):
+Lei 9.610/1998 · Direitos autorais | art. 7  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.610/1998 · Direitos autorais | art. 29  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.610/1998 · Direitos autorais | art. 31  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.610/1998 · Direitos autorais | art. 46  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.610/1998 · Direitos autorais | art. 5  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Câmara · Lei nº 9.610/1998 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1998/lei-9610-19-fevereiro-1998-365399-normaatualizada-pl.html
+Lei 9.610/1998 · Direitos autorais | art. 5 VI, armazenamento eletrônico na definição de reprodução | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.610/1998 · Direitos autorais | art. 29 I e VI | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.610/1998 · Direitos autorais | art. 31 modalidades de uso | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.610/1998 · Direitos autorais | art. 46 limitações | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

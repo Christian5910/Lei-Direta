@@ -1,0 +1,32 @@
+Encarregado e canal de atendimento
+O encarregado recebe comunicações de titulares e da ANPD e orienta quem atua no tratamento. O controlador deve verificar a obrigação de indicação e as dispensas.
+Exemplo: Uma pequena loja publica um endereço para pedidos de privacidade, atribui responsável por monitorá-lo e registra as respostas. Em separado, confere se precisa formalizar a indicação de encarregado.
+
+Termos: Encarregado: Pessoa indicada para atuar como canal de comunicação e exercer funções previstas na LGPD. A regulamentação define condições de indicação e dispensas.
+
+O art. 41 e a regulamentação definem atribuições, indicação e divulgação de contato. Quem tiver obrigação de indicar deve conferir como formalizar a indicação e manter as informações de contato acessíveis. A pessoa encarregada recebe e encaminha demandas; o controlador continua responsável pelas decisões.
+
+Alguns agentes de pequeno porte podem ser dispensados da indicação conforme o regulamento. Mesmo nessa hipótese, devem oferecer canal de comunicação ao titular. Avalie os critérios de enquadramento e as restrições relacionadas a risco, em vez de deduzir a dispensa pelo número de funcionários.
+
+Desde a Lei 15.352/2026, a definição do art. 5º, VIII, passou a mencionar controlador e operador. Não confunda a definição com a regra de indicação: o art. 41 atribui expressamente esse dever ao controlador, e o art. 6º do Regulamento de 2024 trata a indicação pelo operador como boa prática. O regulamento antecede a mudança legal; se o projeto for operador ou atuar nos dois papéis, confira se há orientação posterior da Agência e obrigações específicas do contrato ou do setor.
+
+Se a indicação for exigida, o ato formal deve dizer como o encarregado atuará e quais atividades vai desempenhar. Publique a identidade e o contato de forma clara e acessível, conforme a lei e o regulamento. Se houver dispensa de indicar para um agente de pequeno porte enquadrado, o canal de comunicação com titulares continua necessário. Em qualquer caso, defina quem vai monitorar o canal e como encaminhar um pedido de correção ou acesso sem expor o dado.
+
+Referências cadastradas (não confirmam vigência):
+Lei 13.709/2018 · LGPD | art. 5  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 41  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Resolução CD/ANPD 18/2024 · Encarregado | art.   | https://bibliotecadigital.mj.gov.br/handle/1/13151
+Resolução CD/ANPD 2/2022 · Agentes de pequeno porte | art.   | https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022
+ANPD · Canais para agentes de tratamento | art.   | https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento
+Lei 15.352/2026 · Agência Nacional de Proteção de Dados | art. 1  | https://legis.senado.gov.br/norma/42835651/publicacao/42841343
+Câmara dos Deputados: Lei 13.709/2018 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
+Resolução CD/ANPD 18/2024 · Encarregado | art. 3  | https://bibliotecadigital.mj.gov.br/handle/1/13151
+Resolução CD/ANPD 18/2024 · Encarregado | art. 8  | https://bibliotecadigital.mj.gov.br/handle/1/13151
+Resolução CD/ANPD 18/2024 · Encarregado | art. 9  | https://bibliotecadigital.mj.gov.br/handle/1/13151
+Resolução CD/ANPD 2/2022 · Agentes de pequeno porte | art. 11  | https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022
+Lei 13.709/2018 · LGPD | art. 41 caput e §§ 1º a 3º | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Resolução CD/ANPD 18/2024 · Encarregado | art. 3 regulamento anexo, caput e § 3º | https://bibliotecadigital.mj.gov.br/handle/1/13151
+Resolução CD/ANPD 18/2024 · Encarregado | art. 8 regulamento anexo | https://bibliotecadigital.mj.gov.br/handle/1/13151
+Resolução CD/ANPD 18/2024 · Encarregado | art. 9 regulamento anexo | https://bibliotecadigital.mj.gov.br/handle/1/13151
+Resolução CD/ANPD 2/2022 · Agentes de pequeno porte | art. 11 caput e § 1º | https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

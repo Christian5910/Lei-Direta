@@ -1,0 +1,22 @@
+Provas de versão e cadeia de titularidade
+Guarde a versão que vendeu, distribuiu ou entregou. Ligue esse arquivo à data, à lista de colaboradores e aos documentos que permitem usá-lo.
+Exemplo: No dossiê da versão entregue à escola, a equipe guarda o instalador, a memória de alterações, as condições do contrato e o termo de entrega assinado.
+
+
+Uma trilha de versão pode reunir o código arquivado, o pacote entregue, o hash de ambos, o histórico de contribuições e a licença das dependências. Anote qual arquivo foi registrado, se houver, e em quais produtos o código entrou. O registro de uma versão não documenta automaticamente tudo que entrou nas versões seguintes.
+
+A trilha ajuda a responder perguntas diferentes. O hash compara arquivos. O contrato define direitos entre as partes conforme a lei. O registro documenta a versão indicada. Guarde a trilha em local de acesso restrito e não inclua chaves privadas, senhas ou dados de usuários no pacote público.
+
+Mantenha juntos a cópia exata registrada, a versão entregue, os respectivos hashes e o termo de entrega. Se a versão seguinte acrescentar código de outra equipe, registre a permissão e o arquivo correspondente. A mesma lista de direitos não passa para toda atualização: o histórico ajuda a separar o que a empresa contratou do que outra pessoa licenciou. Não inclua segredos, credenciais ou dados de clientes no pacote público.
+
+Referências cadastradas (não confirmam vigência):
+Lei 9.609/1998 · Software | art. 3  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 4  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 9  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+INPI · Perguntas frequentes sobre programas de computador | art.   | https://www.gov.br/inpi/pt-br/acesso-a-informacao/perguntas-frequentes/programas-de-computador
+Câmara · Lei nº 9.609/1998 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1998/lei-9609-19-fevereiro-1998-364738-normaatualizada-pl.html
+Lei 9.609/1998 · Software | art. 3 identificação de programa no registro | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 4 titularidade em vínculo | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 9 licença de uso | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+INPI · Perguntas frequentes sobre programas de computador | art.  Guarda da documentação técnica | https://www.gov.br/inpi/pt-br/acesso-a-informacao/perguntas-frequentes/programas-de-computador
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

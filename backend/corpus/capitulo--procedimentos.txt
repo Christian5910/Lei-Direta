@@ -1,0 +1,68 @@
+Registros, custos e procedimentos
+Separe o que precisa preparar, quanto custa e como acompanhar um processo. Reúna o que a equipe deve verificar antes de distribuir um projeto.
+Antes de registrar: Liste o que seu projeto tem: nome, código, textos, imagens, produto ou solução técnica. Descubra quem detém os direitos de cada item antes de escolher um serviço.
+Custos, retribuições e descontos: Comece pelo serviço e pelo código na tabela oficial. Valor e desconto dependem do ato e do enquadramento de quem pede.
+Acompanhar decisões e prazos oficiais: Acompanhe o processo pelo número oficial. Quando aparecer uma decisão, localize a publicação e o despacho que definem o próximo ato.
+Defesa: primeiro identifique o problema: Primeiro descubra o que quer discutir: um pedido em tramitação, uma decisão do órgão, a validade de um título concedido ou possível uso indevido.
+Venda pela internet e relação de consumo: Quando há relação de consumo, a loja deve informar quem vende, o que oferece e o custo total antes de concluir a compra. Guarde a oferta e o comprovante.
+Averbação e registro de contratos no INPI: Identifique se o acordo permite usar uma marca ou patente, transfere direitos ou envolve transferência de tecnologia. Cada objeto pode exigir procedimento próprio.
+O que conferir antes de publicar ou distribuir: Antes de distribuir um site ou programa, confira o pacote que o público vai receber. Revise direitos sobre os arquivos, uso de dados e serviço responsável por cada pendência.
+
+Referências cadastradas (não confirmam vigência):
+INPI · Serviços | art.   | https://www.gov.br/inpi/pt-br/servicos/
+Biblioteca Nacional · Registro de obras | art.   | https://www.gov.br/bn/pt-br/atuacao/direitos-autorais-1/direitos-autorais
+Lei 9.609/1998 · Software | art. 2  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.610/1998 · Direitos autorais | art. 18  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.279/1996 · Propriedade industrial | art. 38  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Biblioteca Nacional: registrar ou averbar direitos autorais | art.   | https://www.gov.br/pt-br/servicos/registrar-ou-averbar-direitos-autorais-na-biblioteca-nacional
+Câmara · Lei nº 9.610/1998 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1998/lei-9610-19-fevereiro-1998-365399-normaatualizada-pl.html
+Lei 9.610/1998 · Direitos autorais | art. 49  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.609/1998 · Software | art. 3  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Câmara · Lei nº 9.609/1998 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1998/lei-9609-19-fevereiro-1998-364738-normaatualizada-pl.html
+Lei 9.609/1998 · Software | art. 4  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.279/1996 · Propriedade industrial | art. 19  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Câmara · Lei nº 9.279/1996 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1996/lei-9279-14-maio-1996-374644-normaatualizada-pl.html
+Lei 9.279/1996 · Propriedade industrial | art. 129  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+INPI · Custos e pagamentos | art.   | https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento
+INPI: descontos de retribuições | art.   | https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/descontos
+Biblioteca Nacional: documentos e retribuições do EDA | art.   | https://www.gov.br/bn/pt-br/atuacao/direitos-autorais-1/documentos-do-eda-2
+INPI: custos de serviços de marcas | art.   | https://www.gov.br/inpi/pt-br/servicos/marcas/custos
+Lei 9.279/1996 · Propriedade industrial | art. 212  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 226  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+INPI · Revista da Propriedade Industrial | art.   | https://revistas.inpi.gov.br/rpi/
+INPI · Guia de marcas | art.   | https://www.gov.br/inpi/pt-br/servicos/marcas/guia-basico
+INPI · Guias rápidos de serviços de patentes | art.   | https://www.gov.br/inpi/pt-br/servicos/patentes/novos-guias-rapidos/novos_guias_rapidos
+Lei 9.279/1996 · Propriedade industrial | art. 221  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 222  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 223  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 224  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 158  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 169  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.610/1998 · Direitos autorais | art. 102  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.609/1998 · Software | art. 14  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+INPI · Manual de Marcas | art.   | https://manualdemarcas.inpi.gov.br/
+INPI: recorrer do indeferimento de patente | art.   | https://www.gov.br/pt-br/servicos/apresentar-recurso-administrativo-contra-decisao-de-indeferimento-de-pedido-de-patente-ou-de-certificado-de-adicao-de-invencao
+Lei 8.078/1990 · Código de Defesa do Consumidor | art. 6  | https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm
+Lei 8.078/1990 · Código de Defesa do Consumidor | art. 49  | https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm
+Decreto 7.962/2013 · Comércio eletrônico | art. 2  | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm
+Decreto 7.962/2013 · Comércio eletrônico | art. 4  | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm
+Decreto 7.962/2013 · Comércio eletrônico | art. 5  | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm
+Lei 8.078/1990 · Código de Defesa do Consumidor | art. 18  | https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm
+Código de Defesa do Consumidor · Texto atualizado na Câmara | art.   | https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-normaatualizada-pl.html
+Lei 8.078/1990 · Código de Defesa do Consumidor | art. 26  | https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm
+Decreto 7.962/2013 · Publicação original | art.   | https://www2.camara.leg.br/legin/fed/decret/2013/decreto-7962-15-marco-2013-775557-publicacaooriginal-139266-pe.html
+Lei 9.279/1996 · Propriedade industrial | art. 61  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 62  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 139  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 140  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 211  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.609/1998 · Software | art. 11  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+INPI · Guia básico de contratos de tecnologia | art.   | https://www.gov.br/inpi/pt-br/servicos/contratos-de-tecnologia-e-de-franquia/guia-basico
+Lei 9.609/1998 · Software | art. 9  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.610/1998 · Direitos autorais | art. 29  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.610/1998 · Direitos autorais | art. 31  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 13.709/2018 · LGPD | art. 6  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 46  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 9.609/1998 · Software | art. 6  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Câmara dos Deputados: Lei 13.709/2018 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

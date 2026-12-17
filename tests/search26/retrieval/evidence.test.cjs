@@ -1,0 +1,58 @@
+'use strict';
+const assert=require('node:assert/strict'),path=require('node:path'),fs=require('node:fs'),vm=require('node:vm');
+const engine=require(path.resolve(process.env.EVIDENCE_MODULE??path.join(__dirname,'search-evidence-v26.js')));
+const root=path.resolve(process.argv[2]??path.join(__dirname,'../baseline25/portal-juridico'));
+const v=vm.createContext({});v.window=v;
+for (const f of ['data/search.js','data/knowledge-compact.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),v);
+const records=v.SEARCH_INDEX.records, index=engine.prepare(records), opts={index,restrictedAffirmative:v.KNOWLEDGE.restrictedAffirmative};
+const get=id=>records.find(r=>r.id===id);
+function check(o,id,state,reason){
+    const got=engine.verify(o,get(id),opts);
+    assert.equal(got.state,state,JSON.stringify({o,id,got}));
+    if(reason)assert.equal(got.reason,reason,JSON.stringify({o,id,got}));
+    if(state==='supported')assert(got.passage.refs.length&&got.passage.text);
+    return got;
+}
+const good={text:'Qual o prazo para apresentar oposição contra um pedido de marca?',action:'time'};
+const bad={text:good.text,action:'monitor'};
+check(good,'marcas/registro','supported');
+check(good,'marcas/vigencia','context','different-legal-event');
+check({text:'Como acompanho meu pedido de registro da marca?',action:'monitor'},'marcas/registro','supported');
+check({text:'Como acompanho meu pedido de registro da marca?',action:'monitor'},'marcas/vigencia','context','different-action');
+const proof={text:'Como comprovar autoria do software?',action:'prove',object:'software'};
+const passage=check(proof,'software/versoes','supported').passage;
+assert.equal(passage.id,'trechos/software/versoes/provas-da-entrega');
+assert(passage.text.includes('versão entregue'));
+check(proof,'software/licencas','context','different-action');
+const externalCopyright={text:'Quero usar fotos de terceiros apenas por link, sem armazenar cópias.',action:'use',conditions:[{text:'apenas por link, sem armazenar cópias.',start:29,end:65}]};
+check(externalCopyright,'direitos-autorais/uso','supported');
+check(externalCopyright,'direitos-autorais/musica','context','condition-not-covered');
+check({text:'Dados de crianças e consentimento',action:'collect'},'lgpd/criancas','supported');
+check({text:'Dados de crianças e consentimento',action:'collect'},'lgpd/agentes','context','condition-not-covered');
+check({text:'Meu pedido de registro foi concedido?',action:'lookup',state:'unavailable'},'marcas/registro','restricted','objective-outside-affirmative');
+check({text:'Pode registrar a minha marca?',action:'decide',state:'individual'},'marcas/registro','restricted','individual-not-decided-by-acervo');
+check({text:'Quanto custa registrar um programa de computador?',action:'calculate'},'software/registro','context','different-action');
+check({text:'Onde aplicar a calculadora de prazos?',action:'calculate'},'ferramentas/prazos','context','related-card-without-reviewed-passage');
+const article={text:'Art. 15 do Marco Civil',reference:{law:'mci',a:'15'}};
+check({...article,state:'historical'},'internet/registros','restricted');
+const reviewed={id:'checked-demo',kind:'device',editorialState:'verified-device',title:'Registro de aplicações',summary:'Hipótese de registro.',sourceRef:{source:'mci',article:'15'},part:'inciso III'};
+const article3={...article,reference:{...article.reference,locator:'inciso III'}};
+const article1={...article,reference:{...article.reference,locator:'inciso I'}};
+const uncataloged={...reviewed,id:'no-classification',editorialState:''};
+assert.equal(engine.verify(article3,reviewed).state,'supported');
+assert.equal(engine.verify(article1,reviewed).reason,'unverified-reference-or-subdivision');
+assert.equal(engine.verify(article3,reviewed,{restrictedAffirmative:['mci/15']}).reason,'only-restricted-source');
+assert.equal(engine.verify(article3,uncataloged).state,'context');
+assert.equal(engine.verify(proof,null,opts).state,'missing-evidence');
+const base=['marcas/vigencia','software/licencas','marcas/registro'].map(get);
+const expectation=base.map(r=>r.id);
+const opaqueBase=base.map(r=>JSON.stringify(r));
+for(const variant of ['passage','fusion','concept']){
+ const a=engine.rerank(good,base,{...opts,variant,limit:3});
+ assert.deepEqual(a.map(r=>r.id).sort(),[...expectation].sort());
+ assert.notDeepEqual(a,[]);assert.deepEqual(base.map(r=>JSON.stringify(r)),opaqueBase);
+ assert.deepEqual(engine.rerank({text:'Confirme a marca de outra pessoa',state:'unavailable'},base,{...opts,variant}),[]);
+}
+assert.deepEqual(engine.rerank(good,base,{...opts,variant:'baseline'}).map(r=>r.id),expectation);
+assert.deepEqual(engine.rerank(bad,base,{...opts,limit:0}),[]);
+console.log('PASS verificador: ação/evento, prova, condições, fonte exata, inciso, história, restrição e imutabilidade; nenhum acesso externo.');

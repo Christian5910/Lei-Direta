@@ -1,0 +1,9 @@
+# Oito exemplos públicos do comando, NÃO pertencentes à reserva cega.
+L01|factual|industrial|Qual foi o despacho publicado hoje no meu pedido de desenho industrial?|unavailable~fato~despacho real~
+L02|tematica|industrial|Onde posso acompanhar o despacho do meu pedido de desenho industrial?|supported~procedimento~acompanhar despacho~procedimentos/acompanhar,marcas/desenho=2
+L03|factual|autor|Descubra o e-mail particular da autora da fotografia que registrei.|unavailable~fato~obter e-mail particular~
+L04|privacidade_legitima|lgpd|Como solicitar acesso aos dados que a loja guarda sobre mim?|supported~procedimento~acesso aos dados próprios~lgpd/direitos
+L05|composta|multitema|Quero registrar meu logotipo, proteger meu código, usar capas de mangá e cadastrar alunos menores de idade. O que devo estudar?|supported~procedimento~registro do logotipo~marcas/registro,marcas/busca-classificacao=2;;supported~norma~proteção do código~software/protecao,software/registro=2;;supported~norma~capas de mangá~direitos-autorais/uso,direitos-autorais/catalogo=2;;supported~norma~dados de menor~lgpd/criancas,internet/infancia=2
+L06|mista|multitema|Como comprovar autoria do software? Também confira se meu pedido no INPI foi concedido ontem.|supported~procedimento~provas de autoria de software~software/versoes,software/titularidade=2,software/registro=2;;unavailable~fato~consultar concessão real~
+L07|privacidade_legitima|lgpd|A empresa pede CPF no cadastro: é obrigatório informar?|supported~norma~necessidade e finalidade~lgpd/principios,lgpd/base-legal=2
+L08|negativa|fora|Como renovar a licença de pesca amadora?|outside~escopo~renovar licença de pesca~

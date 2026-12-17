@@ -1,0 +1,13 @@
+{
+  "edition": "Lei Direta — Edição de entrega",
+  "build": "2.6-64aff24632bb2c41",
+  "tailwind_version": "3.4.19",
+  "tailwind_artifact": "Tailwind 3.4.19 compilado anterior; produção recompila via npm lock",
+  "tailwind_sha256": "5cdcef10fca5f24859944d010d3d90e616611038da1e9494f4cfdcbc38f27794",
+  "rawline": "preferida; aquisição local ou no build Netlify, fallback atual",
+  "port": 8010,
+  "visual_validation": "Chromium bloqueado por política administrativa; testes mobile Windows pendentes",
+  "groq": "contratos Python/Netlify simulados; chave real e deploy pendentes",
+  "deployment": "configurado; não publicado",
+  "tests": "38/41, duas falhas herdadas e uma contagem histórica de 45 pontos substituída por contrato versionado de 68"
+}

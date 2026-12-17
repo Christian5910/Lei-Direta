@@ -1,0 +1,13 @@
+[build]
+  publish = "dist"
+  command = "python3 tools/check_prebuilt.py"
+[build.environment]
+  NODE_VERSION = "22"
+# Do not let a hosting rewrite change the HTML bytes pinned by the service worker.
+[build.processing.html]
+  pretty_urls = false
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+  included_files = ["backend/policy.json", "backend/corpus/**"]
+# Secrets belong in the Netlify Functions environment, never in this file.

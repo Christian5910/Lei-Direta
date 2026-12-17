@@ -1,0 +1,14 @@
+Congelamento da trilha de intenção (não F12)
+2026-12-13T15:18:27Z
+7acd63745ef648c070a14752767cbad0cf494d647e8209a7c683e65b5fad0eb8  features.cjs
+4f9e169a3082472ef1456e66452ce30b19a026485c68e16e67b9a7ddff21cd3a  runtime.cjs
+cdf47f49425a3e05ad0ed067bd4d387ad5e136bb39db73fc90b72adf83673351  export.cjs
+b1759c161cd18875cf7befdcddb7b13b861303c9d9c3ca867a93b341eac7f592  train.cjs
+a3128e096df2efa99261acd4edfd72f35b0b56ec4cf9792827dedf2a09a10906  model.json
+faa2b3edf3134396161d524193d8eca98db5faca62818060ce2228c375aaadc3  models-study.json
+3a0af39629a091e1bbcb5456594e5c055d302487507acbe9b8609aa963ebe86b  search26-intent.js
+b5872623e31009c8855cdf11338ea1da5507d655d373fa7a2f2ac93b2eb2fbff  scenarios.tsv
+f53d364dd1102639919cd525892f569962ade494dc6849ba7a134860157240c7  known.tsv
+2f67080c62dece51ff31e610952cc547bfd2d2085b68b0d76727bf49a88fccaf  check.tsv (hash do anotador; ainda não aberto)
+Após congelamento: correção do leitor TSV (ordem kind/family na checagem), sem mudança de pesos, atributos, regras, rótulos ou limiares:
+e3280d6fb50f63a0331bfc845ef881eadd486f982758dda523b9b89d2203095c  train.cjs

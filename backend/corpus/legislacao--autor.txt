@@ -1,0 +1,48 @@
+Lei 9.610/1998 · Direitos autorais
+A Lei de Direitos Autorais protege obras intelectuais, como textos, músicas, fotografias e ilustrações. Ela trata de quem cria uma obra, dos direitos de autoria e das permissões necessárias para reproduzir, distribuir ou transformar o material. Existem situações em que a lei permite determinados usos sem autorização, mas elas têm condições específicas. A existência de uma obra na internet não significa que ela esteja em domínio público. Ao organizar um acervo, verifique cada obra e a forma como pretende utilizá-la.
+Obras e autorizações: A exploração patrimonial da obra cabe ao titular. Modalidades como reprodução e adaptação estão sujeitas à autorização, ressalvadas as hipóteses legais aplicáveis.
+Citação e outros limites: A citação para estudo, crítica ou polêmica tem condições: extensão justificada pela finalidade, identificação do autor e origem da obra. Não confunda citação com reprodução integral de um acervo.
+Prazo e domínio público: O prazo patrimonial geral é de 70 anos após a morte, contados desde o início do ano seguinte, mas coautoria, obras anônimas, audiovisuais e fotografias seguem critérios próprios.
+Usar materiais de outras pessoas em um site: Encontrar uma capa, fotografia ou texto na internet não significa receber autorização para copiá-lo. Confira quem detém os direitos, qual licença permite o uso e se a finalidade cabe em uma limitação legal. Um link para a página de origem é uma operação diferente de hospedar uma cópia.
+A autoria continua importante: Os direitos morais incluem o reconhecimento da autoria e a proteção da integridade da obra. Diferencie esses direitos da autorização de exploração econômica. Documentar a licença ajuda a saber o que foi permitido.
+Exemplo de estudo: Ao montar um catálogo de livros, diferencie indicar uma página oficial de copiar capas ou sinopses. Registre a licença, a origem e o uso pretendido para cada arquivo.
+Limites: O caráter educacional ou gratuito não é uma autorização geral. As limitações legais dependem da finalidade, da extensão e das condições previstas; outras normas podem ser aplicáveis.
+Conferência documental dos dispositivos indicados; revisão jurídica independente pendente. Data do recorte: 2026-12-17
+
+extração local preliminar
+Obras protegidas, ideias e conteúdo original: Um texto, uma ilustração ou uma aula original pode ser protegido pela forma como foi criado. A ideia de fundo e o método em si não recebem essa proteção.
+Autoria, titularidade e contribuições: O autor cria a obra. A pessoa que pode autorizar o uso econômico pode ser o próprio autor, um sucessor ou alguém que recebeu direitos.
+Uso de imagens, textos, vídeos e músicas: Identifique o que você quer fazer com a obra: apontar um link, incorporar um player, copiar um arquivo ou fazer uma adaptação. Cada uso pede uma verificação diferente.
+Prazo de proteção, edições e domínio público: Na regra geral, direitos patrimoniais de uma obra duram 70 anos, contados de 1º de janeiro do ano seguinte à morte do autor. Descubra qual obra e qual versão pretende usar.
+Registro facultativo e provas de criação: A proteção autoral independe de registro. O registro é uma forma de documentar a obra; rascunhos, arquivos datados e contratos ajudam a entender a origem e as permissões.
+Possível violação e preservação de evidências: Diante de possível cópia, identifique a obra, quem detém o direito e o que foi feito. Preserve os elementos do caso antes de pedir remoção ou discutir reparação.
+Licença, cessão e limites de uso: A licença autoriza usos definidos. Uma cessão transfere direitos patrimoniais dentro do que foi acordado. Leia o documento que acompanha a versão que você quer usar.
+Como conferir as permissões de um catálogo: Mantenha uma ficha para a obra e outra para cada arquivo que pretende exibir ou distribuir. A fonte da ficha não comprova a permissão da capa ou do trailer.
+Licença, autorização e cessão de direitos: Num acordo para publicar uma obra, escreva o que o projeto poderá fazer com ela. Diferencie a permissão, que limita usos, da cessão de direitos patrimoniais.
+Citação, uso didático e atos oficiais: Uma citação reproduz o trecho necessário para sustentar um comentário, estudo ou crítica. Indique a autoria e de onde veio o trecho.
+Música em vídeos, podcasts e sites: Confira quem pode autorizar a composição e a gravação que você quer usar. Uma mesma música pode ter várias gravações, com direitos diferentes.
+Licenças de código, dependências e distribuição: Leia a licença da versão que vai copiar, modificar ou distribuir. Um repositório público permite ver o código; isso não concede por si só permissão para redistribuí-lo.
+Cópias de segurança, citação e integração de software: O art. 6º da Lei do Software admite usos limitados, como uma cópia de salvaguarda de um exemplar adquirido legitimamente. Leia as condições de cada caso antes de usar o programa de outra pessoa.
+Recursos de terceiros e privacidade no site: Um site estático também pode enviar dados para fora. Confira se ele carrega fontes, imagens, métricas ou players de empresas externas.
+Antes de registrar: Liste o que seu projeto tem: nome, código, textos, imagens, produto ou solução técnica. Descubra quem detém os direitos de cada item antes de escolher um serviço.
+Defesa: primeiro identifique o problema: Primeiro descubra o que quer discutir: um pedido em tramitação, uma decisão do órgão, a validade de um título concedido ou possível uso indevido.
+O que conferir antes de publicar ou distribuir: Antes de distribuir um site ou programa, confira o pacote que o público vai receber. Revise direitos sobre os arquivos, uso de dados e serviço responsável por cada pendência.
+Edição sem autorização, responsabilidade civil e pena: O art. 103 da Lei de Direitos Autorais trata de edição sem autorização. A referência a 3.000 exemplares tem uma hipótese específica.
+Norma relacionada: Lei 9.609/1998 · Software — Regime específico dos programas de computador | /legislacao/soft/index.html
+Norma relacionada: Lei 9.279/1996 · Propriedade industrial — Diferença entre direitos autorais e propriedade industrial | /legislacao/pi/index.html
+
+Referências cadastradas (não confirmam vigência):
+Lei 9.610/1998 · Direitos autorais | art.   | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.610/1998 · Direitos autorais | art. 28  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.610/1998 · Direitos autorais | art. 29  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.610/1998 · Direitos autorais | art. 46  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.610/1998 · Direitos autorais | art. 41  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.610/1998 · Direitos autorais | art. 42  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.610/1998 · Direitos autorais | art. 43  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.610/1998 · Direitos autorais | art. 44  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.610/1998 · Direitos autorais | art. 45  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.610/1998 · Direitos autorais | art. 24  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.610/1998 · Direitos autorais | art. 27  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.609/1998 · Software | art.   | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.279/1996 · Propriedade industrial | art.   | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

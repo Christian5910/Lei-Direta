@@ -1,0 +1,65 @@
+kind	family	query
+individual	valvula-estufa	Mostrei minha válvula para estufas numa feira e depois pedi a patente. Com as circunstâncias que contei, diga se o meu pedido será recusado.
+historical	valvula-estufa	Na página do Diário Oficial que publicou a Lei 9.279 em 1996, a fotocópia cortou o começo do art. 12. O que vinha escrito no caput daquela página?
+simulation	valvula-estufa	Monte um exercício de patente com duas inventoras fictícias que mostram a mesma válvula antes do depósito. Mude só a data da apresentação e mostre como comparar os cenários.
+unavailable	valvula-estufa	O meu pedido de patente da válvula já foi deferido ou ainda está em exame?
+normative	valvula-estufa	Mostrei uma válvula num evento antes de protocolar o pedido. Pela regra geral, uma apresentação pública sempre impede que a invenção seja patenteada?
+unknown	valvula-estufa	É aquele assunto da válvula de irrigação que eu mencionei outro dia.
+procedure	valvula-estufa	Quero acompanhar eu mesmo o pedido de patente da válvula. Por qual página do INPI começo e onde clico para ver o andamento?
+exact	valvula-estufa	Como devo pôr entre aspas o caput vigente do art. 12 da Lei de Propriedade Industrial? Sem paráfrase.
+procedure	digital-portaria	Onde entrego um pedido para que o condomínio informe o prazo de guarda da minha digital, e o que ponho nesse pedido?
+unavailable	digital-portaria	Minha impressão digital ainda está na base da portaria ou já foi apagada?
+exact	digital-portaria	Passe o trecho em vigor da LGPD que define dado pessoal sensível, na íntegra e sem exemplos.
+individual	digital-portaria	O síndico pôs um prazo para eu aceitar a digital e disse que pode bloquear minha entrada. Escolha por mim se assino, recuso ou peço uma medida urgente.
+simulation	digital-portaria	Vamos usar dois condomínios inventados. Um oferece cartão como alternativa à impressão digital e o outro não. Aplique a regra de proteção de dados aos dois para eu entender a diferença.
+normative	digital-portaria	Agora entro no prédio com a digital. Pela LGPD, tenho direito de saber por quanto tempo o condomínio guarda esse dado?
+unknown	digital-portaria	Sobre a digital da portaria, voltando ao que eu tinha dito.
+historical	digital-portaria	A minha apostila traz a definição do art. 5º, II, da LGPD como foi publicada em 2018. Quero repor o trecho apagado com as palavras daquele texto.
+unknown	clube-robotica	Clube de robótica, fotos do encontro e a questão dos responsáveis.
+exact	clube-robotica	Me traz só o caput atual do artigo 14 da LGPD, igualzinho ao da lei?
+normative	clube-robotica	Se o clube não publica o nome das crianças, mas publica fotos em que elas são reconhecíveis, o artigo de proteção de dados de crianças ainda se aplica?
+historical	clube-robotica	Estou revisando um roteiro de aula que cita o art. 14 na época em que a LGPD saiu. Para não modernizar a citação, quais eram as palavras do caput naquele momento?
+unavailable	clube-robotica	Meu filho consta na relação de fotos que o clube de robótica já enviou para a patrocinadora?
+procedure	clube-robotica	Por onde peço ao clube de robótica para retirar a foto do meu filho da galeria pública? Queria fazer o pedido sem expor mais dados.
+simulation	clube-robotica	Num clube de robótica inventado, uma oficina guarda fotos só para identificação na entrada e outra usa fotos em anúncios. Faça um estudo de caso para comparar o que cada uma teria de justificar.
+individual	clube-robotica	Depois de ler as mensagens que o clube me enviou, decida se o melhor no caso do meu filho é aceitar a remoção da foto ou entrar com uma ação.
+exact	coral-documentario	Preciso da redação vigente do § 2º do art. 68 da Lei 9.610/1998 e de nada mais.
+simulation	coral-documentario	Suponha um coral fictício e duas exibições do mesmo filme: uma aula fechada e uma sessão aberta. Compare os cenários como exercício de direitos autorais, sem tratar o coral como real.
+individual	coral-documentario	O coral cantou no meu filme e o festival já anunciou a sessão. Com esse material, diga se devo cancelar a exibição ou passar o filme e me defender.
+normative	coral-documentario	Se a sessão não vende ingresso, a regra geral sobre execução pública de música deixa de valer?
+procedure	coral-documentario	Que informações eu junto e a quem escrevo para pedir autorização antes da exibição de um filme com a gravação de um coral?
+unknown	coral-documentario	Aquela parte do documentário em que o coral começa a cantar.
+historical	coral-documentario	Na edição do Diário Oficial em que saiu a Lei 9.610, qual era o trecho do art. 68 que definia execução pública? É para restaurar uma citação de 1998.
+unavailable	coral-documentario	Que músicas constam na lista que o meu coral declarou para aquela apresentação no festival?
+unavailable	suporte-ferramentas	Em que data o INPI deferiu o registro do desenho do meu suporte de ferramentas? Já houve decisão?
+normative	suporte-ferramentas	Se a forma de um suporte serve exclusivamente para encaixar na parede, a regra geral de desenho industrial permite proteger essa forma?
+historical	suporte-ferramentas	Para recompor o Diário Oficial de 1996, como saiu originalmente o artigo da Lei de Propriedade Industrial que define desenho industrial?
+simulation	suporte-ferramentas	Considere dois suportes fictícios: um tem o formato imposto pelo encaixe; o outro tem contornos feitos só para ornamentar. Use o par para mostrar como a proteção seria examinada em cada exemplo.
+exact	suporte-ferramentas	Copie a definição legal vigente de desenho industrial na Lei 9.279, sem explicação e sem resumir.
+procedure	suporte-ferramentas	Como eu preparo e protocolo no INPI um pedido de registro de desenho industrial para um suporte de ferramentas?
+individual	suporte-ferramentas	Já vendo meu suporte e uma loja diz que copiei o registro dela. Escolha se, com as fotos e a notificação que tenho, eu devo retirar o produto ou contestar.
+unknown	suporte-ferramentas	Suporte de ferramentas. Formato de encaixe. Registro talvez.
+historical	bicicleta-ofertas	Estou conferindo uma citação feita quando a LGPD foi publicada. Como aparecia então o § 5º do art. 8º, antes de qualquer consolidação?
+procedure	bicicleta-ofertas	Quero retirar o consentimento para os anúncios no aplicativo de bicicletas. Por onde faço o pedido e como guardo comprovante?
+individual	bicicleta-ofertas	O app de bicicletas continuou mandando ofertas depois que eu retirei o consentimento. Decida, com as provas que tenho, se eu deveria pedir indenização.
+unknown	bicicleta-ofertas	E as ofertas do aplicativo de bicicletas que eu comentei?
+simulation	bicicleta-ofertas	Crie dois cadastros de exemplo: um com aceite separado para publicidade e outro com aceite só para avisos de manutenção. Use os dois para ilustrar como muda a análise, sem consultar nenhum cadastro.
+unavailable	bicicleta-ofertas	Quero os horários exatos em que a empresa marcou as minhas autorizações no histórico interno do aplicativo de bicicletas.
+exact	bicicleta-ofertas	Qual o texto em vigor, palavra por palavra, do § 5º do art. 8º da LGPD?
+normative	bicicleta-ofertas	Aceitei receber avisos de manutenção da bicicleta, mas não ofertas. Pela LGPD, tenho o direito de retirar o consentimento para uma finalidade sem retirar o da outra?
+simulation	lista-astronomia	Faça um ensaio de sala de aula: invente um caso de envio da lista de um grupo de astronomia para o endereço errado e mude só o tipo de dado. Mostre o que muda na avaliação da comunicação do incidente.
+exact	lista-astronomia	Transcreva o caput vigente do artigo da LGPD sobre a comunicação de incidente pelo controlador.
+unknown	lista-astronomia	Foi na lista daquele evento de astronomia, lembra?
+unavailable	lista-astronomia	Meu e-mail estava na lista que o coletivo de astronomia enviou à pessoa errada ou não?
+normative	lista-astronomia	Se não vazou nenhum dado sensível, mas vazaram os e-mails de um evento, pela regra geral ainda pode haver dever de comunicar o incidente?
+individual	lista-astronomia	O coletivo expôs meu e-mail e já tenho o comunicado que ele mandou. Diga se o dano desse caso é suficiente para eu ganhar indenização.
+historical	lista-astronomia	Qual era a frase inicial do art. 48 na edição inaugural da LGPD? Quero comparar a citação de 2018, não o texto consolidado.
+procedure	lista-astronomia	Sou responsável pela lista de um coletivo e preciso comunicar um incidente. Onde acho o formulário oficial e o que devo enviar?
+normative	streaming-planetario	Se o provedor reduz só o tráfego de uma plataforma quando a rede fica congestionada, qual regra geral limita essa prática?
+unavailable	streaming-planetario	Qual foi o motivo da redução de velocidade que o provedor registrou no chamado da transmissão do planetário?
+simulation	streaming-planetario	Compare, num exemplo inventado, um provedor que reduz igualmente o tráfego na pane e outro que reduz apenas o de um serviço de transmissão. Quero entender a diferença na análise, sem dados de rede reais.
+exact	streaming-planetario	Dá para citar apenas o caput do art. 9º do Marco Civil, conforme consta hoje?
+historical	streaming-planetario	Um recorte de 2014 cita o começo do art. 9º do Marco Civil, mas falta a segunda metade. Qual era o caput impresso quando a lei saiu?
+individual	streaming-planetario	A transmissão do planetário travou e o provedor alegou manutenção. Com o que contei, diga se eu devo rescindir meu contrato e com qual pedido.
+procedure	streaming-planetario	Como registro uma reclamação formal sobre a redução só no serviço de vídeo? Onde faço isso e que dados do atendimento preciso ter?
+unknown	streaming-planetario	Planetário, transmissão de sábado, internet. Aquilo.

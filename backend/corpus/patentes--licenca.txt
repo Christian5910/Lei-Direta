@@ -1,0 +1,33 @@
+Licenciamento, cessão e infração
+Licenciar uma patente autoriza usos definidos; ceder transfere direitos sobre o pedido ou a patente. Confira titular, reivindicações e situação do título.
+Exemplo: Uma licença permite fabricar uma peça no Brasil. O contrato precisa dizer se o fabricante pode distribuir em outros territórios, sublicenciar a produção ou usar a marca que acompanha a peça.
+
+
+Os arts. 58 e seguintes disciplinam a cessão e a licença. Descreva no contrato quais atos estão autorizados e em que condições. Veja quando é preciso averbar o instrumento para produzir efeitos perante terceiros, conforme o art. 62. Se a tecnologia inclui código, dados ou uma marca, defina separadamente as permissões de cada ativo.
+
+Para analisar possível infração, compare o que está sendo feito com as reivindicações e confira a vigência, o território e as exceções. As vias civil e penal têm pressupostos próprios. Preserve o material que puder obter licitamente e evite expor informação técnica confidencial.
+
+Uma oficina que recebe licença para produzir peças não vira titular do pedido ou da patente. Em contrato, identifique o título, o território, o uso autorizado e se a licença é exclusiva. Se a negociação prevê transferência, examine a cessão e a anotação correspondente. Para eficácia perante terceiros, a lei trata da publicação da anotação da cessão e da publicação da averbação da licença. Não prometa poder de defesa ao licenciado sem conferir o instrumento. A autorização de patente também não resolve o uso de uma marca que acompanha o produto.
+
+Referências cadastradas (não confirmam vigência):
+Lei 9.279/1996 · Propriedade industrial | art. 58  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 61  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 183  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 209  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 210  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 41  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 42  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 43  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 62  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Câmara · Lei nº 9.279/1996 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1996/lei-9279-14-maio-1996-374644-normaatualizada-pl.html
+Lei 9.279/1996 · Propriedade industrial | art. 59  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 60  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+INPI · Guia básico de contratos de tecnologia | art.   | https://www.gov.br/inpi/pt-br/servicos/contratos-de-tecnologia-e-de-franquia/guia-basico
+Lei 9.279/1996 · Propriedade industrial | art. 42 atos reservados | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 58 cessão do pedido ou da patente | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 59 I e II | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 60 efeitos da publicação | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 61 caput e parágrafo único | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 62 caput e §§ 1º e 2º | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+INPI · Guia básico de contratos de tecnologia | art.  licença de direitos de propriedade industrial e averbação | https://www.gov.br/inpi/pt-br/servicos/contratos-de-tecnologia-e-de-franquia/guia-basico
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

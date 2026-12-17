@@ -1,0 +1,20 @@
+Quando a LGPD se aplica
+A LGPD pode alcançar operações feitas no Brasil, ofertas a pessoas localizadas no país e dados coletados aqui. A sede da empresa, sozinha, não resolve a questão.
+Exemplo: Uma agenda particular e um site público de eventos podem ter números de telefone. O primeiro exame é quem usa esses dados, para quê e em que condições, não o formato da agenda.
+
+
+O art. 3º lista hipóteses de aplicação. Um serviço mantido no exterior precisa examinar a regra se oferece produtos ou serviços a pessoas localizadas no Brasil ou trata dados de pessoas aqui localizadas. Para a hipótese de coleta, a lei considera onde o titular estava no momento em que os dados foram coletados.
+
+O art. 4º tem exclusões com condições próprias. Uma pessoa natural que usa dados para fins exclusivamente particulares e não econômicos está em situação diferente de uma plataforma pública. Para finalidade exclusivamente acadêmica, a própria lei manda observar os arts. 7º e 11. Num trabalho escolar, separe os dados da pesquisa dos que o site passa a usar para inscrição, divulgação ou estatísticas.
+
+Quando uma escola no Brasil contrata um sistema estrangeiro para inscrições de alunos que estão no país, a oferta, o tratamento e o local da coleta são elementos distintos. O art. 3º prevê hipóteses alternativas, e basta que uma delas se aplique para continuar a análise. Se o projeto também for usado para pesquisa, confira para quais operações a finalidade é exclusivamente acadêmica. Cadastro comercial ou envio de publicidade não vira pesquisa só por estar no mesmo site.
+
+Referências cadastradas (não confirmam vigência):
+Lei 13.709/2018 · LGPD | art. 3  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 4  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 7  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 11  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Câmara dos Deputados: Lei 13.709/2018 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
+Lei 13.709/2018 · LGPD | art. 3 caput, I a III e § 1º | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 4 I e II, b | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

@@ -1,0 +1,28 @@
+{
+  "schema":1,
+  "model":"intfloat/multilingual-e5-small",
+  "revision":"614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "modelLicense":"MIT",
+  "dimensions":384,
+  "dtype":"q8",
+  "device":"wasm",
+  "pooling":"mean",
+  "normalize":true,
+  "prefixes":{"query":"query: ","passage":"passage: "},
+  "files":{
+    "config.json":[653,"bbb7c1333fc4b3e27fbc9cd5d2070aabcc1d4dfb99917c3633e772f97545a6b6"],
+    "special_tokens_map.json":[167,"d05497f1da52c5e09554c0cd874037a083e1dc1b9cfd48034d1c717f1afc07a7"],
+    "tokenizer_config.json":[443,"a1d6bc8734a6f635dc158508bef000f8e2e5a759c7d92f984b2c86e5ff53425b"],
+    "tokenizer.json":[17082730,"0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39"],
+    "model_qint8_avx512_vnni.onnx":[118346824,"dd476dd0c2514e9b9be83aeb3853fac0763e0bdf4a71645407587d77c48a2d88"]
+  },
+  "runtime":{
+    "package":"@huggingface/transformers",
+    "version":"3.8.1",
+    "packageSha512":"b6c4e4e33563226a9daa34bcfc0399836c8d2ddd73f52e6ffbba143e95da6ac0d1c040e107ec678252b593971a776ea52f9fd921a791120596cb46ecf72f693c",
+    "license":"Apache-2.0",
+    "onnxruntime":"1.22.0-dev.20250409-89f8206ba4",
+    "onnxruntimeLicense":"MIT",
+    "browserFiles":["transformers.min.js","ort-wasm-simd-threaded.jsep.mjs","ort-wasm-simd-threaded.jsep.wasm"]
+  }
+}

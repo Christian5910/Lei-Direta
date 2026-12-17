@@ -1,0 +1,26 @@
+Registros de conexão e de acesso a aplicações
+O Marco Civil distingue registros da conexão à internet dos registros de acesso a uma aplicação. Identifique o serviço e o tipo de registro antes de aplicar um prazo.
+Exemplo: O provedor de internet da escola e o responsável pelo sistema de matrícula exercem atividades diferentes. Uma planilha com ações de cada aluno também não equivale ao registro de acesso definido no Marco Civil.
+
+
+O registro de conexão contém informações definidas no art. 5º sobre início, término, duração e IP da conexão. O registro de acesso a aplicações informa data e hora em que uma aplicação foi usada a partir de um endereço IP. O art. 13 estabelece guarda de um ano para o administrador de sistema autônomo ao prover conexão; o art. 15 prevê seis meses para o provedor de aplicações que seja pessoa jurídica e exerça a atividade de forma organizada, profissional e econômica.
+
+Há hipóteses de ordem específica e regras de sigilo e disponibilização. Esses prazos não abrangem automaticamente todo histórico de navegação, e o art. 16 limita a guarda de certos dados. Em um site escolar, descubra o que o provedor hospeda e registra. Avalie os dados extras pela finalidade, necessidade e base legal.
+
+Em regra, falar em guardar, preservar por mais tempo e fornecer a outra pessoa são três passos distintos. Nas hipóteses do Marco Civil, autoridades podem requerer cautelarmente a guarda de registros por período superior, sem obter acesso por esse pedido. A disponibilização de registros segue controle judicial, com disciplina própria para dados cadastrais. Um provedor fora da obrigação regular do art. 15 pode ser obrigado a guardar registros de um período se houver ordem judicial sobre fatos específicos. Não inclua histórico completo só porque existe um prazo para certo tipo de registro.
+
+Referências cadastradas (não confirmam vigência):
+Lei 12.965/2014 · Marco Civil | art. 5  | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm
+Lei 12.965/2014 · Marco Civil | art. 10  | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm
+Lei 12.965/2014 · Marco Civil | art. 13  | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm
+Lei 12.965/2014 · Marco Civil | art. 15  | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm
+Lei 12.965/2014 · Marco Civil | art. 16  | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm
+Lei 13.709/2018 · LGPD | art. 16  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 12.965/2014 · Marco Civil | art. 22  | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm
+Lei 12.965/2014 · Texto atualizado na Câmara | art.   | https://www2.camara.leg.br/legin/fed/lei/2014/lei-12965-23-abril-2014-778630-normaatualizada-pl.html
+Lei 12.965/2014 · Marco Civil | art. 10 caput e §§ 1º a 3º | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm
+Lei 12.965/2014 · Texto atualizado na Câmara | art.  localizar arts. 13, 15, 16 e 22 | https://www2.camara.leg.br/legin/fed/lei/2014/lei-12965-23-abril-2014-778630-normaatualizada-pl.html
+Lei 12.965/2014 · Marco Civil | art. 13 §§ 2º a 5º | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm
+Lei 12.965/2014 · Marco Civil | art. 15 §§ 1º a 3º | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm
+Lei 12.965/2014 · Marco Civil | art. 22 caput e parágrafo único | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

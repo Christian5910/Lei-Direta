@@ -1,0 +1,29 @@
+Averbação e registro de contratos no INPI
+Identifique se o acordo permite usar uma marca ou patente, transfere direitos ou envolve transferência de tecnologia. Cada objeto pode exigir procedimento próprio.
+Exemplo: Uma escola quer usar o sinal de um parceiro no material do curso. Ela confirma se o acordo abrange divulgação online e impressão e depois consulta o serviço de averbação pertinente.
+
+Termos: Averbação: Anotação feita pelo órgão competente sobre um ato ou contrato. Na licença de marca ou patente, a LPI trata dos efeitos perante terceiros.
+
+Os arts. 61 a 62 e 139 a 140 da Lei de Propriedade Industrial tratam de licenças de patentes e marcas e da averbação para efeitos perante terceiros. O art. 211 trata do registro de contratos que impliquem transferência de tecnologia, franquia e similares. O guia do INPI separa modalidades e documentos. Para software, confira também os arts. 9º e 11 da Lei 9.609/1998.
+
+Antes de procurar o formulário, identifique quem pode licenciar, quais registros e versões estão incluídos e se a contratação permite sublicença, alteração ou distribuição. Não use um comprovante de averbação como substituto do contrato.
+
+Uma escola recebe o direito de usar um aplicativo e o logotipo do fornecedor em cartazes. Uma cláusula cobre a instalação do programa; outra deve descrever em que contexto a marca pode aparecer. Se o projeto exige código-fonte e documentação para absorver tecnologia, avalie o enquadramento correspondente. Liste registros, pedidos e versões que o contrato abrange antes de procurar um serviço do INPI.
+
+Referências cadastradas (não confirmam vigência):
+Lei 9.279/1996 · Propriedade industrial | art. 61  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 62  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 139  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 140  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 211  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.609/1998 · Software | art. 11  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+INPI · Guia básico de contratos de tecnologia | art.   | https://www.gov.br/inpi/pt-br/servicos/contratos-de-tecnologia-e-de-franquia/guia-basico
+Lei 9.609/1998 · Software | art. 9  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Câmara · Lei nº 9.279/1996 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1996/lei-9279-14-maio-1996-374644-normaatualizada-pl.html
+Câmara · Lei nº 9.609/1998 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1998/lei-9609-19-fevereiro-1998-364738-normaatualizada-pl.html
+Lei 9.279/1996 · Propriedade industrial | art. 139 licença de marca | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 140 efeitos perante terceiros | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 211 contratos de tecnologia e franquia | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.609/1998 · Software | art. 9 licença de uso do programa | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 11 transferência de tecnologia | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

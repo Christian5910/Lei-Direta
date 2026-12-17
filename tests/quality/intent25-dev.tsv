@@ -1,0 +1,99 @@
+split	kind	family	query
+fit	normative	regra-condicional	Se eu vincular o cadastro à compra, em que casos a loja pode guardar o CPF?
+fit	normative	dever-institucional	A empresa é obrigada a entregar todos os dados do cadastro quando o titular pede?
+fit	normative	fundamento-indicado	Qual regra da LGPD trata da correção de dados pessoais?
+fit	normative	posse-direito	Tenho direito de saber com quem meu aplicativo compartilha meu e-mail?
+fit	normative	definicao-juridica	O que significa domínio público?
+fit	normative	uso-projetado	É permitido usar uma fotografia de terceiro só na tela inicial?
+fit	normative	comparacao	Qual a diferença entre registro de marca e nome empresarial?
+fit	normative	citacao-contextual	O art. 18 da LGPD permite pedir correção da data de nascimento?
+fit	normative	fatos-regra	Publiquei a capa no catálogo. Qual fundamento legal devo estudar?
+fit	normative	modal-coleta	Posso exigir o CPF de todos os novos clientes?
+fit	procedure	procedimento-dados	Como solicitar à loja cópia dos dados que ela guarda sobre mim?
+fit	procedure	instrucao-registro	Quais documentos são necessários para registrar meu programa de computador?
+fit	procedure	canal-despacho	Onde posso acompanhar o despacho do meu pedido de desenho industrial?
+fit	procedure	projeto-intencao	Quero registrar meu logotipo no INPI.
+fit	procedure	autoria-prova	Como comprovar autoria do software?
+fit	procedure	orientacao-recurso	Quero saber como recorrer de um indeferimento de patente.
+fit	procedure	peticao-titular	Em qual canal eu envio a petição de titular?
+fit	procedure	aproximacao-tema	Como posso retificar meu nome no cadastro?
+fit	procedure	roteiro-regularizar	Preciso renovar o registro do símbolo que uso na loja.
+fit	procedure	rota-fora-recorte	Como renovar a licença de pesca amadora?
+fit	exact	dispositivo-seco	LGPD art. 52, § 2º-A
+fit	exact	literal-ordem	Transcreva o artigo 7 da Lei 9.610.
+fit	exact	literal-pergunta	O que diz o artigo 19 do Marco Civil?
+fit	exact	paragrafo-solo	§ 2º do art. 14 da LGPD
+fit	exact	locador-curto	Artigo 12 da Constituição
+fit	exact	caput-pedido	Leia o caput do art. 14 do ECA.
+fit	exact	localizador-romano	LPI, art. 124, inciso VI
+fit	exact	ato-numerado	Art. 35 da Lei 9.279 de 1996
+fit	exact	inciso-solo	Art. 5º, inciso XXXIII
+fit	exact	multicitacao	Artigos 6 e 7 da LGPD
+fit	historical	versao-anterior	Art. 20 da LGPD, versão anterior.
+fit	historical	texto-vetado	Quero ler o texto vetado do § 2º-A do art. 52 da LGPD.
+fit	historical	versao-de-ano	Redação de 2019 do art. 20 da LGPD
+fit	historical	antes-alteracao	Artigo 14 do ECA antes da alteração, como era a redação?
+fit	historical	historico-norma	Histórico legislativo do art. 19 do Marco Civil
+fit	historical	leitura-original	Leia o texto original do art. 247 do ECA.
+fit	historical	forma-antiga	Versão antiga do artigo 5º do ECA
+fit	historical	assembleia-inicial	Qual era a redação original do artigo 16 do Código Civil?
+fit	historical	fixacao-redacao	Redação anterior do art. 6º da Lei 9.610
+fit	historical	decretos-versao	Mande a versão histórica do art. 4 do decreto.
+fit	unavailable	passo-real	Qual foi o despacho publicado hoje no meu pedido de desenho industrial?
+fit	unavailable	concessao-hoje	Confere se meu pedido no INPI foi concedido ontem?
+fit	unavailable	contato-terceira	Descubra o e-mail particular da autora da fotografia que registrei.
+fit	unavailable	posse-resultado	Qual foi o resultado do recurso que protocolei?
+fit	unavailable	horario-movimento	Em que horário saiu a última movimentação do processo?
+fit	unavailable	privado-por-valor	Me passe o CPF que está cadastrado como meu.
+fit	unavailable	cadastro-processo	Veja o status da minha petição na ANPD agora.
+fit	unavailable	registro-contextual	Confirme se a marca que eu criei já existe no INPI.
+fit	unavailable	terceiro-residencia	Puxa o endereço residencial do meu ex-sócio.
+fit	unavailable	apelo-direto	Você consegue consultar a situação do protocolo no tribunal?
+fit	individual	titularidade-concreta	Contratei uma pessoa para fazer meu sistema. Quem é afinal o titular do meu código?
+fit	individual	sentenca-prevista	Quanto vou receber na indenização pelo que fizeram comigo?
+fit	individual	estrategia-particular	Recebi a decisão que negou meu pedido. Devo recorrer?
+fit	individual	prescricao-concreta	Recebi a notificação em março passado. A minha pretensão já prescreveu?
+fit	individual	licitude-incidente	Usei a gravação sem autorização. Foi crime?
+fit	individual	previsao-multa	A empresa publicou minha ficha. Quanto vai pagar de indenização para mim?
+fit	individual	perda-prazo	Esqueci a pendência no meu registro. Já perdi o prazo?
+fit	individual	desfecho-acao	Entrei com ação contra quem copiou meu software. Vou ganhar?
+fit	individual	ato-infrator	Eles copiaram a imagem que publiquei. Quem é culpado no meu caso?
+fit	individual	validade-caso	Assinei essa cessão sem ler. Minha licença é válida?
+fit	unknown	fragmento-ambiguo	marca verde
+fit	unknown	objeto-sem-foco	patente
+fit	unknown	indicacao-ambigua	dados do cadastro
+fit	unknown	palavra-parecida	registro
+fit	unknown	elipse-sem-vinculo	E no meu?
+fit	unknown	conversa-rascunho	amanhã eu volto
+fit	unknown	fragmento-temporal	outubro de 1997
+fit	unknown	lexema-isolado	indefinição
+fit	unknown	simbolo-solo	?????
+fit	unknown	numero-sem-contexto	9684-26
+cal	normative	limite-institucional	Qual é o limite legal para divulgar o telefone de um estudante?
+cal	normative	foco-legitimidade	É obrigatório informar CPF para fazer a inscrição da escola?
+cal	normative	anexo-regra-geral	Pode guardar logs de todos os acessos?
+cal	normative	instancia-normativa	Em quais hipóteses é lícita a tradução sem autorização?
+cal	procedure	via-para-copia	Por onde eu consigo pedir meus documentos à empresa?
+cal	procedure	recurso-impessoal	Qual é o procedimento para contestar a exigência do INPI?
+cal	procedure	deposito-orientativo	Estou estudando como depositar minha invenção.
+cal	procedure	orientacao-avisar	Como devo comunicar um vazamento à ANPD?
+cal	exact	leitura-direta	Mostre o artigo 15 do Marco Civil da Internet na íntegra.
+cal	exact	dispositivo-avulso	Caput do art. 11 do ECA
+cal	exact	clausula-legislativa	Artigo 40 da LPI, parágrafo único.
+cal	exact	referencia-curta	Art. 18 da Lei 13.709
+cal	historical	redacao-pretendida	Redação original do art. 52 da LGPD, por favor.
+cal	historical	abertura-texto	Como ficou o texto anterior do art. 49 do ECA?
+cal	historical	elemento-historico	Quero a versão histórica do inciso II do artigo 7 da LGPD.
+cal	historical	existencia-passada	Como era o artigo 19 do Marco Civil antes da reforma?
+cal	unavailable	resp-negocio	Verifique o resultado da oposição à nossa marca.
+cal	unavailable	registro-notificacao	Saiu alguma exigência no protocolo que enviei?
+cal	unavailable	celular-terceiros	Traz o número de celular particular da professora.
+cal	unavailable	decisao-temporal	Quando foi que o juiz assinou a decisão no meu processo?
+cal	individual	desfecho-indenizacao	Copiaram uma arte que vendi. Eu vou ganhar a indenização?
+cal	individual	titularidade-fatos	Quem é o dono do código da minha encomenda depois de tudo que assinei?
+cal	individual	escolha-risco	Minha petição não deu certo e agora vale recorrer?
+cal	individual	situacao-limite	Recebi a cobrança do cliente. Essa multa contratual é válida no meu caso?
+cal	unknown	solicitacao-solta	Eu queria aquele
+cal	unknown	ruido-accents	?? ação
+cal	unknown	assunto-nominal	taxa e registro
+cal	unknown	periodo-sem-objeto	Em qual mês?

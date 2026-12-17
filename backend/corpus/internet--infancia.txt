@@ -1,0 +1,23 @@
+Proteção de crianças e adolescentes na internet
+O ECA Digital tem deveres próprios para serviços dirigidos a crianças e adolescentes ou de acesso provável por esse público. Verifique se seu produto tem essas características.
+Exemplo: Um site de aulas dirigido a adolescentes revê seu público e suas funções antes de pedir documentos. Compara alternativas e verifica quais dados a ferramenta de aferição guardaria.
+
+
+Observe a finalidade do serviço, como ele se apresenta e as condições do decreto e da orientação da ANPD. Avalie proteção desde o desenho da experiência e os riscos da coleta. Se o serviço trata dados pessoais de menores, analise também o art. 14 da LGPD. Aferir idade e cumprir as demais obrigações são questões separadas.
+
+No anúncio de 9 de dezembro de 2026, a ANPD indicou 17 de março de 2027 para adaptação de mecanismos de aferição e fiscalização específica a partir de 18 de março. O monitoramento já em curso e os demais deveres não foram suspensos por esse cronograma. Confira o ato e a orientação atual antes de usar as datas.
+
+A obrigação de aferir a idade não é igual para todo serviço. O guia da ANPD diferencia situações de baixo risco, nas quais a coleta pode ser desnecessária, daquelas em que a proteção depende da confirmação da faixa etária. Para mecanismos abrangidos pelas orientações e parâmetros, o período de adaptação vai até 17 de março de 2027 e a fiscalização específica começa em 18 de março. As outras obrigações e as ações de monitoramento não foram suspensas pelo cronograma.
+
+Referências cadastradas (não confirmam vigência):
+Lei 8.069/1990 · ECA | art. 4  | https://www.planalto.gov.br/ccivil_03/leis/l8069.htm
+Lei 15.211/2025 · ECA Digital | art. 1  | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm
+Decreto 12.880/2026 · Regulamentação do ECA Digital | art.   | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12880.htm
+ANPD · Escopo e obrigações gerais do ECA Digital | art.   | https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-que-esclarece-quem-deve-cumprir-e-quais-sao-as-responsabilidades-das-plataformas-na-protecao-de-criancas-e-adolescentes
+ANPD · Aferição de idade e cronograma de adaptação | art.   | https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-sobre-mecanismos-de-afericao-de-idade-e-estende-prazo-para-plataformas-se-adaptarem-a-implantacao-dessas-solucoes
+Lei 13.709/2018 · LGPD | art. 14  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+ANPD · Deliberação do Conselho Diretor (aferição de idade) | art.   | https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=143&data=11/12/2026&captchafield=firstAccess
+Lei 15.211/2025 · ECA Digital | art. 1 escopo | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm
+ANPD · Aferição de idade e cronograma de adaptação | art.  Guia e cronograma anunciados em 09/12/2026 | https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-sobre-mecanismos-de-afericao-de-idade-e-estende-prazo-para-plataformas-se-adaptarem-a-implantacao-dessas-solucoes
+ANPD · Deliberação do Conselho Diretor (aferição de idade) | art.  Despacho CD/ANPD nº 218/2026, item I, a e b | https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=143&data=11/12/2026&captchafield=firstAccess
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

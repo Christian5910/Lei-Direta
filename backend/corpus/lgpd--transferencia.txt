@@ -1,0 +1,29 @@
+Transferência internacional de dados
+Se dados pessoais saem do país ou ficam acessíveis a um destinatário no exterior, mapeie a operação. Analise a base do tratamento e o mecanismo da transferência separadamente.
+Exemplo: Antes de integrar um serviço de boletim por e-mail, confira onde a lista será recebida, quem a usará e se é possível removê-la quando o contrato terminar.
+
+Termos: Transferência internacional: Envio ou disponibilização de dados pessoais a outro agente no exterior, nas hipóteses da LGPD e do regulamento. Verifique a operação, o destinatário e o mecanismo aplicável.
+
+O art. 33 da LGPD reúne hipóteses de transferência internacional. A Resolução 19/2024 disciplina o tema e prevê mecanismos como cláusulas-padrão. Na análise, identifique o exportador, o importador e as operações que o acordo cobre. Descubra se o fornecedor dá acesso a outro prestador e para quais finalidades, em vez de confiar só na localização anunciada do servidor.
+
+A Resolução 32/2026 reconhece a adequação da União Europeia no âmbito definido no ato. Confira o destino concreto e as condições da decisão. Adequação ou cláusula contratual não substitui a justificativa para coletar os dados, limitar a retenção e informar o titular.
+
+Se o cadastro dos alunos é compartilhado com um fornecedor no exterior, confira os destinatários e o acesso de suporte, inclusive fora da região principal do servidor. Primeiro identifique a base legal do tratamento. Depois identifique o mecanismo que ampara aquela transferência, como decisão de adequação aplicável ou cláusulas contratuais previstas na regulamentação. As cláusulas-padrão são um instrumento vinculado ao fluxo que descrevem. A decisão sobre a União Europeia não torna qualquer cadeia de subcontratação mundial automaticamente adequada.
+
+Referências cadastradas (não confirmam vigência):
+Lei 13.709/2018 · LGPD | art. 7  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 11  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 33  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Resolução CD/ANPD 19/2024 · Transferências internacionais | art.   | https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024
+Resolução CD/ANPD 32/2026 · Decisão de adequação da União Europeia | art.   | https://bibliotecadigital.mj.gov.br/handle/1/16638
+Câmara dos Deputados: Lei 13.709/2018 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
+Resolução CD/ANPD 19/2024 · Transferências internacionais | art. 5  | https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024
+Resolução CD/ANPD 19/2024 · Transferências internacionais | art. 7  | https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024
+Resolução CD/ANPD 19/2024 · Transferências internacionais | art. 9  | https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024
+Resolução CD/ANPD 32/2026 · Decisão de adequação da União Europeia | art. 1  | https://bibliotecadigital.mj.gov.br/handle/1/16638
+Lei 13.709/2018 · LGPD | art. 33 caput, I a IX | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Resolução CD/ANPD 19/2024 · Transferências internacionais | art. 5 regulamento anexo, hipóteses de transferência | https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024
+Resolução CD/ANPD 19/2024 · Transferências internacionais | art. 7 regulamento anexo, alcance | https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024
+Resolução CD/ANPD 19/2024 · Transferências internacionais | art. 9 regulamento anexo, hipótese legal e mecanismo | https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024
+Resolução CD/ANPD 32/2026 · Decisão de adequação da União Europeia | art. 1 decisão de adequação e alcance | https://bibliotecadigital.mj.gov.br/handle/1/16638
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

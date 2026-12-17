@@ -1,0 +1,30 @@
+Ato ilícito, dano e dever de reparar
+Um pedido de reparação exige identificar o dano, a conduta e a ligação entre eles. As condições mudam conforme o regime que se aplica.
+Exemplo: Depois que um cadastro é divulgado, uma pessoa relata prejuízo. Em uma ação de reparação, será discutido o dano e seu vínculo com o fato. O processo administrativo examina outras consequências.
+
+Termos: Nexo causal: Ligação entre uma conduta e o dano discutido. A prova dessa ligação depende do fato e do regime de responsabilidade.
+
+Os arts. 186 e 187 do Código Civil tratam de ato ilícito e abuso de direito. O art. 927 prevê reparação e hipóteses de responsabilidade sem prova de culpa, quando a lei assim determina ou nas condições sobre risco da atividade. Isso não torna o dano ou a sua relação com a conduta automáticos.
+
+Os arts. 42 a 45 da LGPD tratam de responsabilidade por danos ligados ao tratamento, hipóteses de exclusão e relações de consumo. Para estudar um caso, anote o que aconteceu, que consequência houve, como pode ser demonstrada e quem atuou na operação. Não use o teto administrativo como estimativa da indenização.
+
+Organize a cronologia e descreva o prejuízo: mostrar que uma informação apareceu fora do cadastro não demonstra sozinho quem a expôs ou todos os efeitos. Separe os fatos comprovados das hipóteses e guarde documentos que liguem os eventos. Mesmo em regime que dispense prova de culpa, a discussão sobre o dano e sua ligação com a conduta permanece. Em regra a indenização mede-se pela extensão do dano; não use a multa da ANPD como referência de reparação. Na LGPD, confira também se os agentes demonstram alguma causa de exclusão.
+
+Referências cadastradas (não confirmam vigência):
+Lei 10.406/2002 · Código Civil | art. 186  | https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm
+Lei 10.406/2002 · Código Civil | art. 187  | https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm
+Lei 10.406/2002 · Código Civil | art. 927  | https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm
+Lei 13.709/2018 · LGPD | art. 42  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 43  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 45  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 10.406/2002 · Código Civil | art. 944  | https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm
+Câmara dos Deputados: Lei 13.709/2018 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
+Lei 13.709/2018 · LGPD | art. 44  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 10.406/2002 · Código Civil | art. 186 ato ilícito | https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm
+Lei 10.406/2002 · Código Civil | art. 187 abuso do exercício de direito | https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm
+Lei 10.406/2002 · Código Civil | art. 927 caput e parágrafo único | https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm
+Lei 10.406/2002 · Código Civil | art. 944 extensão do dano e exceção no parágrafo único | https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm
+Lei 13.709/2018 · LGPD | art. 42 caput e § 2º | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 43 exclusões | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 44 tratamento irregular | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

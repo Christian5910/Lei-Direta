@@ -1,0 +1,26 @@
+Pedido de informação e prazo na LAI
+A informação pública disponível deve ser entregue de imediato. Quando isso não for possível, a regra é resposta em até 20 dias, prorrogável por dez com justificativa.
+Exemplo: Ao pedir números de matrícula de uma rede, indique os anos, escolas e o formato desejado. Se uma tabela agregada basta, não peça a lista nominal de estudantes.
+
+
+Identifique com precisão o que procura: órgão, período, unidade e tipo de documento ou dado. A lei veda exigir motivação no pedido de informação de interesse público. Guarde o protocolo e verifique se o órgão informou a prorrogação com justificativa expressa e ciência do requerente.
+
+Se houver negativa, o art. 15 prevê recurso em dez dias da ciência. No Executivo federal, o Fala.BR oferece recursos contra respostas e reclamação por omissão nas condições informadas pela CGU; ausência de resposta e negativa são situações diferentes. Para outro ente ou Poder, confira o rito do órgão e a data exibida na plataforma.
+
+Se o órgão entregou uma tabela sem o período pedido, compare a resposta com o protocolo e aponte o que faltou. Se negou acesso, verifique a justificativa, a data da ciência e a autoridade à qual cabe o recurso; o primeiro prazo da LAI é de dez dias a partir da ciência da negativa. Se não houve resposta, siga o caminho de omissão previsto para aquele órgão, em vez de inventar uma data de ciência. A CGU orienta os fluxos do Executivo federal; governos locais e outros Poderes podem usar canais diferentes.
+
+Referências cadastradas (não confirmam vigência):
+Lei 12.527/2011 · Acesso à informação | art. 10  | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
+Lei 12.527/2011 · Acesso à informação | art. 11  | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
+Lei 12.527/2011 · Acesso à informação | art. 15  | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
+Governo federal · Prazos para recursos e reclamação na LAI | art.   | https://www.gov.br/acessoainformacao/pt-br/assuntos/recursos/prazos/prazos
+MDIC · Prazos do Serviço de Informação ao Cidadão | art.   | https://www.gov.br/mdic/pt-br/canais_atendimento/ouvidoria/servico-de-informacao-ao-cidadao-sic/prazos
+CGU: recurso ou reclamação de acesso à informação | art.   | https://www.gov.br/acessoainformacao/pt-br/assuntos/recursos
+Lei 12.527/2011 · Texto atualizado na Câmara | art.   | https://www2.camara.leg.br/legin/fed/lei/2011/lei-12527-18-novembro-2011-611802-normaatualizada-pl.html
+Lei 12.527/2011 · Acesso à informação | art. 16  | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
+Lei 12.527/2011 · Acesso à informação | art. 10 identificação e pedido sem motivação | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
+Lei 12.527/2011 · Acesso à informação | art. 11 caput e §§ 1º a 4º | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
+Lei 12.527/2011 · Acesso à informação | art. 15 ciência da negativa e autoridade hierarquicamente superior | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
+Lei 12.527/2011 · Acesso à informação | art. 16 recurso à CGU no Executivo federal | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
+CGU: recurso ou reclamação de acesso à informação | art.  vias de recurso e reclamação | https://www.gov.br/acessoainformacao/pt-br/assuntos/recursos
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

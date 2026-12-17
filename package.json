@@ -1,0 +1,1 @@
+{"name":"lei-direta","version":"2.6.0","private":true,"scripts":{"css":"tailwindcss -i design/tailwind.input.css -o assets/tailwind.css --minify"},"devDependencies":{"tailwindcss":"3.4.19","bootstrap-icons":"1.13.1"}}

@@ -1,0 +1,92 @@
+Proteção de dados pessoais
+Comece pelos seus direitos ou pelo que seu projeto pretende fazer com dados. A página reúne conceitos, pedidos ao controlador, deveres das equipes e resposta a incidentes.
+Dados pessoais e tratamento: Dados pessoais são informações sobre uma pessoa que já foi identificada ou pode ser identificada. Coletar, consultar, guardar, compartilhar e apagar são formas de tratamento.
+Quando a LGPD se aplica: A LGPD pode alcançar operações feitas no Brasil, ofertas a pessoas localizadas no país e dados coletados aqui. A sede da empresa, sozinha, não resolve a questão.
+Princípios e bases legais: Defina para que o dado será usado. Colete só o necessário para essa finalidade e explique o tratamento a quem fornece as informações.
+Por quanto tempo guardar os dados: Determine quando cada finalidade acaba. Nesse momento, verifique se ainda existe uma razão legal para conservar dados e quais informações ela alcança.
+Direitos do titular e como fazer um pedido: Você pode pedir acesso ou correção de dados, confirmar se eles são usados e exercer outros direitos da LGPD. Comece pelo canal do controlador.
+Petição de titular ou denúncia à ANPD: Use uma petição de titular quando você tentou exercer um direito sobre seus dados e não foi atendido. A denúncia comunica à ANPD uma possível infração.
+Controlador, operador e encarregado: O controlador decide por que e como os dados serão tratados. O operador age em seu nome. O encarregado tem funções de comunicação e orientação.
+Dados de crianças e adolescentes: Em qualquer tratamento de dados de crianças ou adolescentes, avalie o que atende ao melhor interesse deles. A finalidade e os riscos mudam conforme os dados e a idade.
+Cookies, estatísticas e recursos de terceiros: Veja o que o navegador guarda e quando faz conexões externas. Classifique cookies e tecnologias semelhantes pela finalidade, mesmo em páginas sem cadastro.
+Segurança e resposta a incidentes: Contenha o incidente, registre quando o controlador soube que dados pessoais foram afetados e avalie se há risco ou dano relevante para as pessoas.
+Transferência internacional de dados: Se dados pessoais saem do país ou ficam acessíveis a um destinatário no exterior, mapeie a operação. Analise a base do tratamento e o mecanismo da transferência separadamente.
+Fiscalização, sanções e responsabilidade civil: A ANPD pode aplicar sanções em processo administrativo com direito de defesa. Um pedido de reparação de danos segue outra análise.
+Bases legais e legítimo interesse: Escolha a hipótese legal para cada uso do dado. Uma mesma ficha pode reunir informações usadas para fins diferentes.
+Como registrar as operações de tratamento: O registro das operações descreve atividades como matrícula, cadastro ou suporte. Ele não precisa conter a lista real das pessoas atendidas.
+Encarregado e canal de atendimento: O encarregado recebe comunicações de titulares e da ANPD e orienta quem atua no tratamento. O controlador deve verificar a obrigação de indicação e as dispensas.
+Revisão de decisões automatizadas: Você pode pedir revisão de uma decisão tomada unicamente com base em tratamento automatizado de dados pessoais que afete seus interesses.
+Privacidade antes de publicar um site: Antes de abrir um site ao público, faça a mesma jornada que o visitante: abra uma página, use a busca, reveja as preferências e procure o canal de privacidade.
+Anonimização e pseudonimização na prática: Tirar o nome da planilha não basta. Se ainda for razoável ligar a informação a uma pessoa, trate o arquivo como dado pessoal.
+Relatório de impacto à proteção de dados (RIPD): O controlador usa o RIPD para registrar como uma operação com dados pessoais pode afetar as pessoas e o que fará para reduzir os riscos.
+
+Referências cadastradas (não confirmam vigência):
+Lei 13.709/2018 · LGPD | art. 5  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 11  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 12  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Câmara dos Deputados: Lei 13.709/2018 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
+Lei 13.709/2018 · LGPD | art. 3  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 4  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 7  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 6  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 8  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 9  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 10  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 15  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 16  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 18  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 19  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+ANPD · Direitos dos titulares | art.   | https://www.gov.br/anpd/pt-br/assuntos/titular-de-dados-1/direito-dos-titulares
+Lei 13.709/2018 · LGPD | art. 20  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Resolução CD/ANPD 2/2022 · Agentes de pequeno porte | art. 14  | https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022
+Resolução CD/ANPD 2/2022 · Agentes de pequeno porte | art. 15  | https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022
+ANPD · Denúncia ou petição de titular | art.   | https://www.gov.br/anpd/pt-br/canais_atendimento/cidadao-titular-de-dados/denuncia-peticao-de-titular-referente-lgpd
+Lei 13.709/2018 · LGPD | art. 37  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 38  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 39  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 41  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+ANPD · Regulamentações | art.   | https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/
+ANPD · Relatório de impacto à proteção de dados | art.   | https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/relatorio-de-impacto-a-protecao-de-dados-pessoais-ripd
+ANPD · Canais para agentes de tratamento | art.   | https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento
+Resolução CD/ANPD 2/2022 · Agentes de pequeno porte | art.   | https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022
+Lei 13.709/2018 · LGPD | art. 42  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 14  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Enunciado CD/ANPD 1/2023 · Crianças e adolescentes | art.   | https://bibliotecadigital.mj.gov.br/bitstream/1/10215/2/Enunciado_ANPD_2023_1.html
+Lei 15.211/2025 · ECA Digital | art. 1  | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm
+ANPD · Escopo e obrigações gerais do ECA Digital | art.   | https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-que-esclarece-quem-deve-cumprir-e-quais-sao-as-responsabilidades-das-plataformas-na-protecao-de-criancas-e-adolescentes
+ANPD · Guia de cookies e proteção de dados | art.   | https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia_orientativo_cookies_e_protecao_de_dados_pessoais
+Lei 13.709/2018 · LGPD | art. 46  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 48  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Resolução CD/ANPD 15/2024 · Comunicação de incidentes | art. 5  | https://bibliotecadigital.mj.gov.br/bitstream/1/12879/2/RES_ANPD_2024_15.html
+Resolução CD/ANPD 15/2024 · Comunicação de incidentes | art. 6  | https://bibliotecadigital.mj.gov.br/bitstream/1/12879/2/RES_ANPD_2024_15.html
+Resolução CD/ANPD 15/2024 · Comunicação de incidentes | art. 9  | https://bibliotecadigital.mj.gov.br/bitstream/1/12879/2/RES_ANPD_2024_15.html
+Resolução CD/ANPD 15/2024 · Comunicação de incidentes | art. 10  | https://bibliotecadigital.mj.gov.br/bitstream/1/12879/2/RES_ANPD_2024_15.html
+ANPD · Comunicação de incidente de segurança | art.   | https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis
+ANPD: segurança para agentes de pequeno porte | art.   | https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte
+Lei 13.709/2018 · LGPD | art. 33  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Resolução CD/ANPD 19/2024 · Transferências internacionais | art.   | https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024
+Resolução CD/ANPD 32/2026 · Decisão de adequação da União Europeia | art.   | https://bibliotecadigital.mj.gov.br/handle/1/16638
+Resolução CD/ANPD 19/2024 · Transferências internacionais | art. 5  | https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024
+Resolução CD/ANPD 19/2024 · Transferências internacionais | art. 7  | https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024
+Resolução CD/ANPD 19/2024 · Transferências internacionais | art. 9  | https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024
+Resolução CD/ANPD 32/2026 · Decisão de adequação da União Europeia | art. 1  | https://bibliotecadigital.mj.gov.br/handle/1/16638
+Lei 13.709/2018 · LGPD | art. 52  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Resolução CD/ANPD 4/2023 · Dosimetria | art.   | https://www.in.gov.br/web/dou/-/resolucao-cd/anpd-n-4-de-24-de-fevereiro-de-2023-466146077
+ANPD · Consulta da revisão de dosimetria de 2026 | art.   | https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-consulta-publica-dosimetria-e-sancoes
+Lei 13.709/2018 · LGPD | art. 43  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 45  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Resolução CD/ANPD 4/2023 · Dosimetria, espelho oficial | art. 1  | https://bibliotecadigital.mj.gov.br/bitstream/1/9179/2/RES_ANPD_2023_4.html
+ANPD · Guia de legítimo interesse | art.   | https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-lanca-guia-orientativo-sobre-legitimo-interesse
+Guia ANPD: hipóteses legais e legítimo interesse | art.   | https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia_orientativo_hipoteses_legais_tratamento_de_dados_pessoais_legitimo_interesse
+ANPD · Modelo de registro simplificado de operações | art.   | https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-divulga-modelo-de-registro-simplificado-de-operacoes-com-dados-pessoais-para-agentes-de-tratamento-de-pequeno-porte-atpp
+Resolução CD/ANPD 18/2024 · Encarregado | art.   | https://bibliotecadigital.mj.gov.br/handle/1/13151
+Lei 15.352/2026 · Agência Nacional de Proteção de Dados | art. 1  | https://legis.senado.gov.br/norma/42835651/publicacao/42841343
+Resolução CD/ANPD 18/2024 · Encarregado | art. 3  | https://bibliotecadigital.mj.gov.br/handle/1/13151
+Resolução CD/ANPD 18/2024 · Encarregado | art. 8  | https://bibliotecadigital.mj.gov.br/handle/1/13151
+Resolução CD/ANPD 18/2024 · Encarregado | art. 9  | https://bibliotecadigital.mj.gov.br/handle/1/13151
+Resolução CD/ANPD 2/2022 · Agentes de pequeno porte | art. 11  | https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022
+Lei 13.709/2018 · LGPD | art. 13  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+ANPD · Estudo técnico sobre anonimização de dados | art.   | https://www.gov.br/anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos/estudo_tecnico_sobre_anonimizacao_de_dados_na_lgpd_uma_visao_de_processo_baseado_em_risco_e_tecnicas_computacionais.pdf/@@display-file/file#page=5
+Lei 13.709/2018 · LGPD | art. 32  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Resolução CD/ANPD 2/2022 · Agentes de pequeno porte | art. 4  | https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

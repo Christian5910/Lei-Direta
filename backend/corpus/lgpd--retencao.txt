@@ -1,0 +1,21 @@
+Por quanto tempo guardar os dados
+Determine quando cada finalidade acaba. Nesse momento, verifique se ainda existe uma razão legal para conservar dados e quais informações ela alcança.
+Exemplo: Terminada uma oficina, a escola separa o comprovante que precisa manter por obrigação legal da lista criada só para lembretes. Cada arquivo segue seu próprio prazo e regra de acesso.
+
+
+Os arts. 15 e 16 tratam do fim do tratamento e das hipóteses de conservação. Uma obrigação legal ou regulatória pode exigir que se guarde parte do cadastro. A conservação para uso exclusivo do controlador exige anonimização e veda acesso por terceiros. O fato de poder guardar um dado para uma finalidade não autoriza voltar a usá-lo para outra.
+
+O calendário deve alcançar cópias de segurança, exportações e arquivos mantidos por fornecedores. Anote quando o dado sai da operação cotidiana e quando é removido de cópias cujo descarte segue um ciclo. Restrinja o acesso durante esse intervalo. Verifique também se a lei da atividade impõe algum prazo de guarda.
+
+Fechar uma conta pode encerrar a finalidade de manter acesso ao perfil. Documentos que precisam ser guardados por obrigação legal seguem outra regra. A equipe deve identificar o documento e a obrigação, não manter a conta inteira sob o mesmo rótulo. Se apoiar a conservação no uso exclusivo do controlador do art. 16, IV, a hipótese exige anonimização e veda acesso por terceiro. Nos demais casos legais, confira qual hipótese permite a conservação e limite o acesso ao necessário.
+
+Referências cadastradas (não confirmam vigência):
+Lei 13.709/2018 · LGPD | art. 6  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 15  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 16  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 18  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Câmara dos Deputados: Lei 13.709/2018 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
+Lei 13.709/2018 · LGPD | art. 15 I a IV | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 16 I a IV | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 18 IV e VI | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

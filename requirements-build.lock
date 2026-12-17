@@ -1,0 +1,8 @@
+# Ambiente de rebuild da edição 2.2: Python 3.12, NumPy + BLAS controlado.
+# Servir dist/ não exige estes pacotes. Para QA use requirements.txt.
+numpy==2.3.5
+scipy==1.17.0
+scikit-learn==1.8.0
+joblib==1.5.3
+threadpoolctl==3.6.0
+Pillow==13.0.0

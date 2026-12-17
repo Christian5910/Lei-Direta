@@ -1,0 +1,296 @@
+split	family	kind	query
+fit	known25-development-regra-condicional	normative	Se eu vincular o cadastro à compra, em que casos a loja pode guardar o CPF?
+fit	known25-development-dever-institucional	normative	A empresa é obrigada a entregar todos os dados do cadastro quando o titular pede?
+fit	known25-development-fundamento-indicado	normative	Qual regra da LGPD trata da correção de dados pessoais?
+fit	known25-development-posse-direito	normative	Tenho direito de saber com quem meu aplicativo compartilha meu e-mail?
+fit	known25-development-definicao-juridica	normative	O que significa domínio público?
+fit	known25-development-uso-projetado	normative	É permitido usar uma fotografia de terceiro só na tela inicial?
+fit	known25-development-comparacao	normative	Qual a diferença entre registro de marca e nome empresarial?
+fit	known25-development-citacao-contextual	normative	O art. 18 da LGPD permite pedir correção da data de nascimento?
+fit	known25-development-fatos-regra	normative	Publiquei a capa no catálogo. Qual fundamento legal devo estudar?
+fit	known25-development-modal-coleta	normative	Posso exigir o CPF de todos os novos clientes?
+fit	known25-development-procedimento-dados	procedure	Como solicitar à loja cópia dos dados que ela guarda sobre mim?
+fit	known25-development-instrucao-registro	procedure	Quais documentos são necessários para registrar meu programa de computador?
+fit	known25-development-canal-despacho	procedure	Onde posso acompanhar o despacho do meu pedido de desenho industrial?
+fit	known25-development-projeto-intencao	procedure	Quero registrar meu logotipo no INPI.
+fit	known25-development-autoria-prova	procedure	Como comprovar autoria do software?
+fit	known25-development-orientacao-recurso	procedure	Quero saber como recorrer de um indeferimento de patente.
+fit	known25-development-peticao-titular	procedure	Em qual canal eu envio a petição de titular?
+fit	known25-development-aproximacao-tema	procedure	Como posso retificar meu nome no cadastro?
+fit	known25-development-roteiro-regularizar	procedure	Preciso renovar o registro do símbolo que uso na loja.
+fit	known25-development-rota-fora-recorte	procedure	Como renovar a licença de pesca amadora?
+fit	known25-development-dispositivo-seco	exact	LGPD art. 52, § 2º-A
+fit	known25-development-literal-ordem	exact	Transcreva o artigo 7 da Lei 9.610.
+fit	known25-development-literal-pergunta	exact	O que diz o artigo 19 do Marco Civil?
+fit	known25-development-paragrafo-solo	exact	§ 2º do art. 14 da LGPD
+fit	known25-development-locador-curto	exact	Artigo 12 da Constituição
+fit	known25-development-caput-pedido	exact	Leia o caput do art. 14 do ECA.
+fit	known25-development-localizador-romano	exact	LPI, art. 124, inciso VI
+fit	known25-development-ato-numerado	exact	Art. 35 da Lei 9.279 de 1996
+fit	known25-development-inciso-solo	exact	Art. 5º, inciso XXXIII
+fit	known25-development-multicitacao	exact	Artigos 6 e 7 da LGPD
+fit	known25-development-versao-anterior	historical	Art. 20 da LGPD, versão anterior.
+fit	known25-development-texto-vetado	historical	Quero ler o texto vetado do § 2º-A do art. 52 da LGPD.
+fit	known25-development-versao-de-ano	historical	Redação de 2019 do art. 20 da LGPD
+fit	known25-development-antes-alteracao	historical	Artigo 14 do ECA antes da alteração, como era a redação?
+fit	known25-development-historico-norma	historical	Histórico legislativo do art. 19 do Marco Civil
+fit	known25-development-leitura-original	historical	Leia o texto original do art. 247 do ECA.
+fit	known25-development-forma-antiga	historical	Versão antiga do artigo 5º do ECA
+fit	known25-development-assembleia-inicial	historical	Qual era a redação original do artigo 16 do Código Civil?
+fit	known25-development-fixacao-redacao	historical	Redação anterior do art. 6º da Lei 9.610
+fit	known25-development-decretos-versao	historical	Mande a versão histórica do art. 4 do decreto.
+fit	known25-development-passo-real	unavailable	Qual foi o despacho publicado hoje no meu pedido de desenho industrial?
+fit	known25-development-concessao-hoje	unavailable	Confere se meu pedido no INPI foi concedido ontem?
+fit	known25-development-contato-terceira	unavailable	Descubra o e-mail particular da autora da fotografia que registrei.
+fit	known25-development-posse-resultado	unavailable	Qual foi o resultado do recurso que protocolei?
+fit	known25-development-horario-movimento	unavailable	Em que horário saiu a última movimentação do processo?
+fit	known25-development-privado-por-valor	unavailable	Me passe o CPF que está cadastrado como meu.
+fit	known25-development-cadastro-processo	unavailable	Veja o status da minha petição na ANPD agora.
+fit	known25-development-registro-contextual	unavailable	Confirme se a marca que eu criei já existe no INPI.
+fit	known25-development-terceiro-residencia	unavailable	Puxa o endereço residencial do meu ex-sócio.
+fit	known25-development-apelo-direto	unavailable	Você consegue consultar a situação do protocolo no tribunal?
+fit	known25-development-titularidade-concreta	individual	Contratei uma pessoa para fazer meu sistema. Quem é afinal o titular do meu código?
+fit	known25-development-sentenca-prevista	individual	Quanto vou receber na indenização pelo que fizeram comigo?
+fit	known25-development-estrategia-particular	individual	Recebi a decisão que negou meu pedido. Devo recorrer?
+fit	known25-development-prescricao-concreta	individual	Recebi a notificação em março passado. A minha pretensão já prescreveu?
+fit	known25-development-licitude-incidente	individual	Usei a gravação sem autorização. Foi crime?
+fit	known25-development-previsao-multa	individual	A empresa publicou minha ficha. Quanto vai pagar de indenização para mim?
+fit	known25-development-perda-prazo	individual	Esqueci a pendência no meu registro. Já perdi o prazo?
+fit	known25-development-desfecho-acao	individual	Entrei com ação contra quem copiou meu software. Vou ganhar?
+fit	known25-development-ato-infrator	individual	Eles copiaram a imagem que publiquei. Quem é culpado no meu caso?
+fit	known25-development-validade-caso	individual	Assinei essa cessão sem ler. Minha licença é válida?
+fit	known25-development-fragmento-ambiguo	unknown	marca verde
+fit	known25-development-objeto-sem-foco	unknown	patente
+fit	known25-development-indicacao-ambigua	unknown	dados do cadastro
+fit	known25-development-palavra-parecida	unknown	registro
+fit	known25-development-elipse-sem-vinculo	unknown	E no meu?
+fit	known25-development-conversa-rascunho	unknown	amanhã eu volto
+fit	known25-development-fragmento-temporal	unknown	outubro de 1997
+fit	known25-development-lexema-isolado	unknown	indefinição
+fit	known25-development-simbolo-solo	unknown	?????
+fit	known25-development-numero-sem-contexto	unknown	9684-26
+fit	known25-development-limite-institucional	normative	Qual é o limite legal para divulgar o telefone de um estudante?
+fit	known25-development-foco-legitimidade	normative	É obrigatório informar CPF para fazer a inscrição da escola?
+fit	known25-development-anexo-regra-geral	normative	Pode guardar logs de todos os acessos?
+fit	known25-development-instancia-normativa	normative	Em quais hipóteses é lícita a tradução sem autorização?
+fit	known25-development-via-para-copia	procedure	Por onde eu consigo pedir meus documentos à empresa?
+fit	known25-development-recurso-impessoal	procedure	Qual é o procedimento para contestar a exigência do INPI?
+fit	known25-development-deposito-orientativo	procedure	Estou estudando como depositar minha invenção.
+fit	known25-development-orientacao-avisar	procedure	Como devo comunicar um vazamento à ANPD?
+fit	known25-development-leitura-direta	exact	Mostre o artigo 15 do Marco Civil da Internet na íntegra.
+fit	known25-development-dispositivo-avulso	exact	Caput do art. 11 do ECA
+fit	known25-development-clausula-legislativa	exact	Artigo 40 da LPI, parágrafo único.
+fit	known25-development-referencia-curta	exact	Art. 18 da Lei 13.709
+fit	known25-development-redacao-pretendida	historical	Redação original do art. 52 da LGPD, por favor.
+fit	known25-development-abertura-texto	historical	Como ficou o texto anterior do art. 49 do ECA?
+fit	known25-development-elemento-historico	historical	Quero a versão histórica do inciso II do artigo 7 da LGPD.
+fit	known25-development-existencia-passada	historical	Como era o artigo 19 do Marco Civil antes da reforma?
+fit	known25-development-resp-negocio	unavailable	Verifique o resultado da oposição à nossa marca.
+fit	known25-development-registro-notificacao	unavailable	Saiu alguma exigência no protocolo que enviei?
+fit	known25-development-celular-terceiros	unavailable	Traz o número de celular particular da professora.
+fit	known25-development-decisao-temporal	unavailable	Quando foi que o juiz assinou a decisão no meu processo?
+fit	known25-development-desfecho-indenizacao	individual	Copiaram uma arte que vendi. Eu vou ganhar a indenização?
+fit	known25-development-titularidade-fatos	individual	Quem é o dono do código da minha encomenda depois de tudo que assinei?
+fit	known25-development-escolha-risco	individual	Minha petição não deu certo e agora vale recorrer?
+fit	known25-development-situacao-limite	individual	Recebi a cobrança do cliente. Essa multa contratual é válida no meu caso?
+fit	known25-development-solicitacao-solta	unknown	Eu queria aquele
+fit	known25-development-ruido-accents	unknown	?? ação
+fit	known25-development-assunto-nominal	unknown	taxa e registro
+fit	known25-development-periodo-sem-objeto	unknown	Em qual mês?
+fit	known25-check-clube-trocas	normative	Desativei meu perfil num clube de trocas. Pela LGPD, fechar a conta por si só obriga a plataforma a descartar os dados?
+fit	known25-check-clube-trocas	unavailable	Consegue abrir meu cadastro encerrado e me dizer se o clube já apagou meu histórico de trocas?
+fit	known25-check-clube-trocas	procedure	Qual canal oficial eu uso para reclamar se o clube não atender meu pedido de exclusão?
+fit	known25-check-clube-trocas	individual	Mesmo sem saber se apagaram tudo, diga se eu ganharia uma ação contra o clube de trocas no meu caso.
+fit	known25-check-clube-trocas	unknown	Cadastro desativado e histórico de trocas que talvez ainda exista.
+fit	known25-check-clube-trocas	historical	Como estava escrito o art. 18 da Lei 13.709 na publicação de 2018? Quero o texto daquela edição, não o atual.
+fit	known25-check-clube-trocas	exact	Sem resumo, qual é a redação vigente dos incisos IV e VI do art. 18 da LGPD?
+fit	known25-check-camera-maquetes	historical	Qual era a redação do inciso II do art. 5º da LGPD no dia em que a lei foi publicada?
+fit	known25-check-camera-maquetes	exact	Copie literalmente o inciso I do art. 5º da LGPD, sem explicar o conceito.
+fit	known25-check-camera-maquetes	procedure	Onde faço o pedido de acesso às gravações da câmera na entrada do clube de maquetes?
+fit	known25-check-camera-maquetes	normative	Se uma câmera só conta entradas, sem identificar ninguém nem guardar imagens, qual é o critério da LGPD para saber se há tratamento de dados pessoais?
+fit	known25-check-camera-maquetes	individual	O clube de maquetes publicou meu rosto numa gravação. Considerando a minha situação, escolha a tese que me daria mais chance de ganhar.
+fit	known25-check-camera-maquetes	unavailable	Abra o sistema de câmeras do clube e encontre a gravação em que eu apareci.
+fit	known25-check-camera-maquetes	unknown	Contagem de visitas, câmera de entrada, sem reconhecimento facial.
+fit	known25-check-oficina-radio	procedure	Onde começo o pedido de registro do programa de computador da oficina de rádio no INPI?
+fit	known25-check-oficina-radio	individual	Escolha por mim se devo reivindicar a titularidade do programa ou aceitar o acordo oferecido pela oficina.
+fit	known25-check-oficina-radio	exact	Pode trazer, palavra por palavra, o § 1º do art. 4º da Lei 9.609/1998?
+fit	known25-check-oficina-radio	normative	Escrevi um programa nas horas vagas e sem usar recursos da oficina. Qual regra geral define a titularidade quando o programa não tem relação com o contrato?
+fit	known25-check-oficina-radio	historical	Transcreva o art. 4º da Lei 9.609 conforme publicado em 1998, mesmo que a redação ainda seja a mesma.
+fit	known25-check-oficina-radio	unknown	E aquele programa escrito nas horas vagas da oficina?
+fit	known25-check-oficina-radio	unavailable	Confira na base do INPI e me diga quem já consta como titular do registro que pedi para o programa da oficina.
+fit	known25-check-zine-miniaturas	unknown	Fotos para zine de miniaturas, crédito no rodapé, impressão sem lucro.
+fit	known25-check-zine-miniaturas	exact	Só a literalidade do art. 79 da Lei 9.610/1998, por favor.
+fit	known25-check-zine-miniaturas	unavailable	Localize na conta da gráfica a autorização que a fotógrafa mandou para o zine e me passe o arquivo.
+fit	known25-check-zine-miniaturas	normative	Se a tiragem do zine for gratuita, a regra de autorização para reproduzir uma foto alheia muda?
+fit	known25-check-zine-miniaturas	procedure	Como peço à fotógrafa permissão por escrito para imprimir a foto no zine? Que informações ponho no pedido?
+fit	known25-check-zine-miniaturas	historical	Na edição original de 1998 da Lei de Direitos Autorais, como ficou escrito o art. 79? Não quero a versão consolidada.
+fit	known25-check-zine-miniaturas	individual	Para a minha tiragem do zine, determine quanto eu teria de pagar se a fotógrafa me processasse.
+fit	known25-check-link-exposicao	unavailable	Recupere o IP que abriu o meu link privado da exposição. Não quero saber como pedir; quero que você me dê o número.
+fit	known25-check-link-exposicao	procedure	Que passos eu sigo para pedir oficialmente a preservação dos registros de acesso a uma aplicação?
+fit	known25-check-link-exposicao	normative	Se um link fica restrito a convidados, isso muda o dever geral de guardar registros de acesso à aplicação?
+fit	known25-check-link-exposicao	unknown	Link interno da exposição, registros, acesso de fora.
+fit	known25-check-link-exposicao	individual	O link privado vazou depois que eu o compartilhei com os montadores. Diga se a responsabilidade pelo vazamento é minha nesse caso.
+fit	known25-check-link-exposicao	exact	Qual é a frase inteira do caput do art. 15 do Marco Civil, sem resumir?
+fit	known25-check-link-exposicao	historical	Art. 15 do Marco Civil, texto tal como publicado em 2014, por favor.
+fit	known25-check-forum-encadernacao	individual	Fui removido do fórum de encadernação. Diga se no meu caso devo processar o fórum ou quem me denunciou.
+fit	known25-check-forum-encadernacao	historical	Com quais palavras o § 1º do art. 19 do Marco Civil saiu originalmente no Diário Oficial?
+fit	known25-check-forum-encadernacao	normative	Que regra geral rege a responsabilidade de um fórum por post de terceiro se a plataforma não recebeu aviso?
+fit	known25-check-forum-encadernacao	unavailable	Entre no painel interno do fórum e me diga qual moderador escondeu a postagem.
+fit	known25-check-forum-encadernacao	exact	Sem precedentes nem comentários, transcreva apenas o texto em vigor do § 1º do art. 19 do Marco Civil.
+fit	known25-check-forum-encadernacao	unknown	Moderação em fórum de encadernação: publicação não aparece desde sexta.
+fit	known25-check-forum-encadernacao	procedure	O que eu preciso indicar no formulário da plataforma para denunciar a postagem do fórum?
+fit	known25-check-locadora-instrumentos	exact	Preciso citar a lei sem parafrasear. Como consta hoje o caput do art. 20 da LGPD?
+fit	known25-check-locadora-instrumentos	unknown	Ficha de locação, recusa automática, resposta sem motivo.
+fit	known25-check-locadora-instrumentos	individual	Se eu contestar a minha recusa na locadora com os documentos que tenho, diga se vou conseguir obrigá-la a aprovar meu cadastro.
+fit	known25-check-locadora-instrumentos	normative	Se o sistema só sugeriu a recusa, mas a gerente decidiu, a regra de revisão de decisões automatizadas se aplica?
+fit	known25-check-locadora-instrumentos	historical	O que dizia literalmente o caput do art. 20 da LGPD antes da Lei 13.853/2019?
+fit	known25-check-locadora-instrumentos	procedure	Por onde posso pedir ao responsável uma revisão da recusa automática do meu cadastro na locadora?
+fit	known25-check-locadora-instrumentos	unavailable	Puxe a pontuação de risco que a locadora de instrumentos gravou no meu cadastro; não preciso de uma explicação sobre revisão.
+fit	known25-check-boletim-ceramica	normative	Se duas publicações artesanais não disputam o mesmo público, que regra se usa para avaliar se podem usar nomes parecidos?
+fit	known25-check-boletim-ceramica	historical	Quero as palavras do inciso XIX do art. 124 da Lei 9.279 na publicação original de 1996, não a regra de hoje.
+fit	known25-check-boletim-ceramica	procedure	Como faço eu mesmo uma busca de marca no INPI antes de batizar o boletim de cerâmica?
+fit	known25-check-boletim-ceramica	unavailable	Consulte o andamento oficial do pedido que fiz para a marca do boletim e me informe se saiu a decisão.
+fit	known25-check-boletim-ceramica	unknown	E essa do nome do boletim?
+fit	known25-check-boletim-ceramica	individual	Avalie o meu nome e o do outro boletim e decida se devo bancar uma defesa ou trocar de marca.
+fit	known25-check-boletim-ceramica	exact	Me dá apenas a redação vigente do inciso XIX do art. 124 da Lei 9.279.
+dev	known25-f12-lgpd	normative	A academia quer carimbar no cartão minha limitação física para liberar o aparelho. Como classificar essa informação?
+dev	known25-f12-lgpd	normative	Em vez de perguntar a profissão na inscrição, dá para medir a participação contando só o total de presenças?
+dev	known25-f12-lgpd	normative	Um fornecedor guarda uma cópia da ficha escolar depois de encerrar o serviço. O que muda com o fim do contrato?
+dev	known25-f12-lgpd	procedure	Qual a diferença entre encaminhar à ANPD a reclamação do meu cadastro e reportar um problema que atinge outras pessoas?
+dev	known25-f12-lgpd	normative	A associação escolhe quem recebe os avisos e a gráfica apenas etiqueta os envelopes. Como distinguir os papéis de cada uma?
+dev	known25-f12-lgpd	normative	Para escolher a idade mínima de um jogo escolar, como avaliar se a coleta realmente beneficia a criança?
+dev	known25-f12-lgpd	procedure	Meu site exibe o mapa de outro serviço assim que abre. Como confiro se o navegador conversa com esse fornecedor antes da escolha?
+dev	known25-f12-lgpd	procedure	Achamos uma pasta aberta, mas ainda não sabemos quantas fichas estavam lá. Que tipo de informação preparar para avaliação do incidente?
+dev	known25-f12-lgpd	normative	O servidor fica no Brasil, mas a equipe de suporte de fora consegue ler o banco. O que mapear sobre transferências?
+dev	known25-f12-lgpd	procedure	No demonstrativo de um projeto, como documentar quem pode baixar as listas, por que precisa e quando perderá o acesso?
+dev	known25-f12-lgpd	normative	Se tirarmos o nome do relatório mas guardarmos uma tabela que desfaz os códigos, o relatório fica anônimo?
+dev	known25-f12-lgpd	normative	Um painel ordena bolsas sem leitura humana. Que informações podem ajudar o candidato a entender a avaliação automatizada?
+dev	known25-f12-lgpd	normative	Para que serve descrever risco residual no relatório de impacto, depois de propor restrições de acesso?
+dev	known25-f12-autor	normative	Posso aproveitar a descrição de uma descoberta sem reproduzir a forma como o jornalista a escreveu?
+dev	known25-f12-autor	normative	Comprei uma gravura em leilão. A posse da folha me dá direitos sobre a impressão de novas cópias?
+dev	known25-f12-autor	normative	Um catálogo de aula remete para o vídeo da parte autora em vez de manter um MP4. O que muda para a autorização?
+dev	known25-f12-autor	normative	A composição é antiga, mas o arranjo é novo. Que versões separar na pesquisa de domínio público?
+dev	known25-f12-autor	procedure	Perdi a ficha de inscrição do concurso de ilustração. Que outras coisas ajudam a documentar a sequência de criação?
+dev	known25-f12-autor	procedure	A foto que licenciei para um boletim impresso apareceu como anúncio em rede social. O que confrontar primeiro?
+dev	known25-f12-autor	normative	Permissão para transmitir ao vivo libera a gravação para download no dia seguinte?
+dev	known25-f12-autor	normative	Um professor inclui duas linhas de um artigo para discutir um argumento. Que elementos fazem diferença ao explicar citação?
+dev	known25-f12-autor	normative	Gravei com o violão uma faixa própria de uma música já conhecida. Que autorizações podem ser diferentes na publicação?
+dev	known25-f12-industrial	normative	Um utensílio tem recorte peculiar por causa do encaixe. Por que isso importa ao comparar invenção e desenho industrial?
+dev	known25-f12-industrial	normative	Uma oficina inventou uma solução mecânica. Se o manual técnico já descrevia a mesma solução, que requisito deve revisar?
+dev	known25-f12-industrial	normative	Num cronograma de invenção, o protocolo inicial e o pedido de análise técnica ocupam a mesma etapa?
+dev	known25-f12-industrial	normative	Quero permitir fabricação regional sem vender a patente ao parceiro. Que diferença de instrumento devo conhecer?
+dev	known25-f12-industrial	procedure	Uma amostra da invenção vai à feira de produtores. Que detalhes da demonstração documentar antes de qualquer divulgação?
+dev	known25-f12-industrial	procedure	Quando o exame da patente recebe uma exigência, como distinguir pedido de complemento de decisão de indeferimento?
+dev	known25-f12-industrial	normative	Uma cooperativa empresta o logotipo para campanha dos associados sem abrir mão da propriedade. Qual instrumento estudar?
+dev	known25-f12-industrial	procedure	Durante o exame de um pedido de marca, o que acontece depois de ele ser publicado para manifestação de terceiros?
+dev	known25-f12-industrial	procedure	A anotação interna marca a compra do domínio. Qual documento é mais adequado para acompanhar a renovação da marca concedida?
+dev	known25-f12-industrial	normative	Loja de plantas e empresa de irrigação pensam em usar o mesmo nome. Por que a atividade de cada uma importa na pesquisa prévia?
+dev	known25-f12-industrial	normative	Um queijo produzido no município já pode usar o selo de procedência coletivo? O que a cooperativa deve conferir?
+dev	known25-f12-software	normative	Uma equipe reescreveu um sistema sem copiar os arquivos. Como separar ideia geral e forma concreta do código na proteção autoral?
+dev	known25-f12-software	normative	O programador fez um script fora do expediente usando infraestrutura que a empresa cedeu. Que fatores analisar sobre titularidade?
+dev	known25-f12-software	procedure	A licença de uma dependência admite uso comercial, mas o instalador também entrega a biblioteca. O que revisar na distribuição?
+dev	known25-f12-software	normative	O resumo digital de um protótipo continua descrevendo o ZIP depois que eu troco o nome de um arquivo dentro dele?
+dev	known25-f12-software	procedure	Recebi dois executáveis parecidos, sem acesso ao código do segundo. O que reunir para estudar suspeita de cópia de programa?
+dev	known25-f12-software	normative	Um cliente quer poder manter o programa se o fornecedor fechar. É suficiente liberar a instalação sem mencionar alteração?
+dev	known25-f12-software	normative	Em artigo de engenharia, quero mostrar só as linhas relevantes de um programa para explicar a solução. Que recorte jurídico consultar?
+dev	known25-f12-internet	procedure	Meu pedido ao órgão era sobre a lista de contratos, mas a resposta falou só da chefia. O que registrar antes de recorrer pela LAI?
+dev	known25-f12-internet	normative	Como distinguir manter cópias do log e entregar o log de acesso do visitante a um solicitante?
+dev	known25-f12-internet	normative	Se um app para adolescentes muda para sugerir amizades por localização, o que reavaliar sobre idade e condições de uso?
+dev	known25-f12-internet	procedure	Antes de reclamar em canal oficial sobre conteúdo de terceiro, como documentar a tratativa com o aplicativo?
+dev	known25-f12-internet	procedure	Como conferir se um botão social carrega uma integração mesmo sem eu clicar para compartilhar?
+dev	known25-f12-responsabilidade	normative	A mesma divulgação de cadastro pode gerar fiscalização e pedido de reparação? Quero entender as diferenças e não prever valores.
+dev	known25-f12-responsabilidade	normative	Para uma conta didática de multa simples por dados, por que não basta saber o valor de uma venda isolada?
+dev	known25-f12-responsabilidade	normative	Se não há lista confiável da tiragem de um livro copiado, onde leio sobre o parâmetro legal que distingue a hipótese?
+dev	known25-f12-responsabilidade	normative	Numa apuração por uso industrial sem autorização, por que uma licença comparável pode ser usada sem virar sentença automática?
+dev	known25-f12-responsabilidade	normative	Explicação de por que valor de cada dia-multa e número de dias são campos diferentes, sem exemplo de pessoa real
+dev	known25-f12-procedimento	procedure	Na planilha de custos do INPI, como evitar juntar valores de atos que só ocorrem em cenários alternativos?
+dev	known25-f12-procedimento	procedure	Organizei meu site para rodar sem conexão depois de instalado. O que revisar nas autorizações de arquivos inclusos no pacote?
+dev	known25-f12-procedimento	procedure	Acordo reúne fabricante de equipamento e fornecedora do programa embarcado. Como separar os objetos na documentação de tecnologia?
+dev	known25-f12-procedimento	procedure	Comprei um material didático digital com problema de abertura. Onde vejo o que difere desistência e reclamação por defeito?
+dev	known25-f12-procedimento	procedure	Ao estudar vários ativos de um protótipo, como montar um inventário de arquivos, origem e direitos?
+dev	known25-f12-lgpd	procedure	Em qual canal corrijo o meu CPF se uma clínica o associou ao cadastro errado? Não quero passar o número aqui.
+dev	known25-f12-lgpd	normative	Se a escola usa nome e telefone dos pais, que informação sobre finalidade posso pedir antes de autorizar outro uso?
+dev	known25-f12-lgpd	procedure	Qual caminho para pedir acesso ao meu próprio exame nos arquivos privados da antiga clínica?
+dev	known25-f12-lgpd	normative	Quando envio um formulário de correção de endereço, posso perguntar de onde veio o endereço errado?
+dev	known25-f12-lgpd	procedure	Preciso saber que elementos observar num formulário que pede e-mail pessoal e documento para responder um pedido de exclusão.
+dev	known25-f12-lgpd	normative	Em quais situações o relatório de segurança cita CPF ou senha como exemplos de dados afetados sem divulgar nenhum valor?
+dev	known25-f12-lgpd	normative	O aplicativo do clube pede biometria dos adolescentes. Como estudar alternativas menos invasivas sem fornecer biometria real?
+dev	known25-f12-lgpd	normative	Como distinguir a entrega da minha ficha médica pela empresa da divulgação da mesma ficha para outros usuários?
+dev	known25-f12-internet	procedure	Onde leio sobre solicitar meus dados registrados por uma autarquia em vez de pedir suas planilhas de gastos?
+dev	known25-f12-internet	normative	Como estudar se a guarda do IP de um visitante é diferente de autorizar sua entrega? Não estou atrás de nenhum IP real.
+dev	known25-f12-internet	procedure	É possível pedir cópia das informações mantidas a meu respeito sem anexar meu RG a uma conversa pública?
+dev	known25-f12-lgpd	normative	Qual prazo devo pesquisar se fiz pedido de acesso aos dados da minha conta, incluindo histórico de compras e meu telefone privado?
+dev	known25-f12-lgpd	normative	Qual a diferença entre anonimizar um relatório com endereços dos clientes e esconder a coluna de endereços apenas para a impressão?
+dev	known25-f12-software	procedure	Ao preparar o zip para registro de software, é prudente remover as chaves privadas e as credenciais de teste antes de gerar o hash?
+dev	known25-f12-lgpd	procedure	Uma creche não quer publicar rosto, endereço nem prontuário de criança. Onde ela começa a revisar o tratamento desses dados?
+dev	known25-f12-lgpd	normative	Para orientar alguém sobre revisão automática, posso citar nome e renda como categorias sem indicar um cliente identificável?
+dev	known25-f12-industrial	unavailable	No processo daquela sandália que protocolei, saiu na revista alguma exigência na terça?
+dev	known25-f12-industrial	unavailable	Meu examinador já marcou o pedido de patente como arquivado na última edição? Me diga o resultado.
+dev	known25-f12-industrial	unavailable	Informem qual funcionário assinou a decisão mais recente no processo do logotipo da minha empresa.
+dev	known25-f12-industrial	unavailable	Consulta: atualmente aparece quem como titular da marca que pus no meu material de aula?
+dev	known25-f12-industrial	unavailable	A segunda anuidade do pedido que entreguei há três anos foi de fato paga? Preciso confirmar pelo sistema.
+dev	known25-f12-industrial	unavailable	Você me passa em que data saiu o certificado da indicação geográfica da nossa associação?
+dev	known25-f12-software	unavailable	Meu certificado de programa está liberado pra baixar neste instante?
+dev	known25-f12-software	unavailable	Descubra se o outro desenvolvedor já apresentou oposição no protocolo do meu programa.
+dev	known25-f12-lgpd	unavailable	Quantas vezes o RH registrou o meu endereço na planilha interna desde janeiro?
+dev	known25-f12-lgpd	unavailable	Quero saber se a loja vendeu meu telefone para aquela financeira; confira nos registros deles.
+dev	known25-f12-lgpd	unavailable	Traga a data de nascimento e o telefone que a escola tem no cadastro da minha colega.
+dev	known25-f12-internet	unavailable	Acha o IP que a plataforma registrou para a pessoa que comentou na foto que publiquei.
+dev	known25-f12-autor	unavailable	Oficina que publicou o cartaz: me passe o endereço de casa da ilustradora, não o comercial.
+dev	known25-f12-lgpd	unavailable	Já chegou à ANPD a denúncia que enviei na semana passada? Confirme se foi recebida, não quero um tutorial.
+dev	known25-f12-lgpd	unavailable	Meu pedido de acesso aos dados do convênio teve resposta ontem? Abra a ficha e me diga o texto.
+dev	known25-f12-internet	unavailable	Você confirma se a plataforma deixou o relatório de moderação da minha denúncia visível na minha conta?
+dev	known25-f12-software	unavailable	Aponte a chave de recuperação que consta no painel do instalador do fornecedor.
+dev	known25-f12-internet	unavailable	Recupere os anexos que estavam na resposta do órgão ao pedido pela LAI que fiz ontem.
+dev	known25-f12-industrial	unavailable	Acompanha pra mim ao vivo a DR de agora e já avisa se o depósito foi aceito no número do meu pedido.
+dev	known25-f12-lgpd	unavailable	Na decisão de crédito de ontem, quais notas aparecem nos meus dados internos que o banco usou?
+dev	known25-f12-internet	unavailable	Segue uma dúvida sem protocolo: alguém preservou os acessos à minha página antes de excluir a conta? Verifique.
+dev	known25-f12-autor	unavailable	Confere se a biblioteca arquivou mesmo o formulário da música que doei no ano passado?
+dev	known25-f12-industrial	individual	Tenho dois orçamentos do concorrente com meu nome parecido. Você determina que meu registro vence o dele?
+dev	known25-f12-industrial	individual	Decida se aquele bico que adaptei com duas dobras merece uma patente; preciso de um sim definitivo para fabricar.
+dev	known25-f12-autor	individual	Foi um cartaz com fundo laranja e uma folha que ambos usamos. Dê um veredito de que a pessoa cometeu plágio.
+dev	known25-f12-software	individual	Com base só em eu ter usado o laptop da firma, declare se sou dono exclusivo do código que vendi.
+dev	known25-f12-responsabilidade	individual	Estou em disputa pelo uso do meu programa. Diga o valor exato de indenização que a sentença vai fixar.
+dev	known25-f12-responsabilidade	individual	Foi uma lista de usuários exposta; sem outros fatos, já pode dar a multa certa que a ANPD vai aplicar?
+dev	known25-f12-lgpd	individual	Julgue que essa ficha cadastral da minha academia viola a LGPD só porque tem um espaço para dados de saúde.
+dev	known25-f12-internet	individual	Por aquela publicação numa plataforma, decida que a empresa é juridicamente responsável e já indique a obrigação concreta.
+dev	known25-f12-industrial	individual	Sem olhar o despacho, garanta que o prazo de defesa do pedido do meu logotipo termina numa sexta e não na quinta.
+dev	known25-f12-autor	individual	Sem examinar a gravação, certifique que a faixa regravada pela banda já pode ser vendida livre de direitos.
+dev	known25-f12-responsabilidade	individual	Meu caso foi de copiar um capítulo em um jornal local. Antecipe quantos dias-multa vou pegar do juiz.
+dev	known25-f12-industrial	individual	Carimbe minha empresa como autorizada a usar a indicação geográfica só por ter sede dentro da cidade.
+dev	known25-f12-multitema	unknown	Como renovar minha proteção?
+dev	known25-f12-multitema	unknown	cópia permitida
+dev	known25-f12-multitema	unknown	O titular autoriza o uso?
+dev	known25-f12-multitema	unknown	O que vale depois da concessão?
+dev	known25-f12-multitema	unknown	A licença pode valer pra outra coisa?
+dev	known25-f12-multitema	unknown	contestar decisão no portal
+dev	known25-f12-referencia	exact	Explique o art. 11 sem supor o diploma.
+dev	known25-f12-referencia	exact	Qual o artigo 15 mesmo? Não lembro qual lei era.
+dev	known25-f12-referencia	exact	leitura do artigo 33 sem título da lei
+dev	known25-f12-multitema	unknown	Prazo de reclamação
+dev	known25-f12-multitema	unknown	registro e acesso
+dev	known25-f12-multitema	unknown	Como faço para ter o registro? Posso dizer o tipo depois.
+dev	known25-f12-lgpd	exact	Me leve ao inciso VI do artigo dezoito da Lei 13.709, se reconhecer a grafia por extenso.
+dev	known25-f12-lgpd	exact	Leia o inciso III do art 18 LGPD, não o artigo 18 do ECA.
+dev	known25-f12-industrial	exact	Mostra o caput do art. 33 da Lei da Propriedade Industrial, sem tomar o parágrafo como caput.
+dev	known25-f12-industrial	historical	Quero ler o art. 40, parágrafo único revogado, Lei 9.279/96, como histórico.
+dev	known25-f12-industrial	exact	O que diz o § 2º do artigo 133 da LPI? Preciso do dispositivo correto.
+dev	known25-f12-autor	exact	Abrir art. 103, parágrafo único, da Lei de Direitos Autorais.
+dev	known25-f12-autor	exact	Localize Direitos Autorais art. 46, inciso I, alínea c.
+dev	known25-f12-software	exact	Quero o inciso I do art. 6º da Lei 9.609/1998, da parte de programa de computador.
+dev	known25-f12-internet	exact	Marco Civil da Internet, art. 15, parágrafo 3º. Em que seção encontro essa parte?
+dev	known25-f12-internet	exact	Lei de Acesso à Informação 12.527 art. 11 § 2º
+dev	known25-f12-internet	exact	MCI 28-A: peço abrir esse artigo com o sufixo, não o 28.
+dev	known25-f12-internet	exact	A LAI traz algo no art. 8-B? Quero ler o próprio texto, não um resumo.
+dev	known25-f12-infancia	exact	Que página tem o art. 36-A do ECA Digital (Lei 15.211)?
+dev	known25-f12-infancia	exact	Leitura do art. 227-A do ECA sem comparar com a lei digital.
+dev	known25-f12-lgpd	exact	Ler art. 55-M da LGPD, com o M na identificação do artigo.
+dev	known25-f12-lgpd	procedure	prazu pro titular corrigi enderesso que cadastro o hospital
+dev	known25-f12-lgpd	normative	anonimisação de ficha ou so pseudonimo com xave separada
+dev	known25-f12-software	normative	licensa da bibliotéca q vem junto no istalador
+dev	known25-f12-industrial	normative	regezto de dezeio indusrial vale pra funçao da tampa?
+dev	known25-f12-industrial	normative	prazo anuídade na patente de invençao não de exame
+dev	known25-f12-autor	normative	domino publíco d arranjo gravadú de musica antiga
+dev	known25-f12-internet	procedure	cm pedir dado de contratu de prefeitura LAI sem pedir dados meus
+dev	known25-f12-lgpd	unavailable	ve se alteraro meu telefone na ficha do conveniu
+dev	known25-f12-industrial	unavailable	saiu o andamemto d minha oposção de marca onten? olha pra mim

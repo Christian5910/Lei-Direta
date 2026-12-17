@@ -1,0 +1,38 @@
+Lei 9.609/1998 · Software
+A Lei do Software protege programas de computador no Brasil. Ela aplica o regime autoral às criações de software, com regras próprias de prazo, titularidade e uso. A proteção independe de registro, embora o registro facultativo possa ajudar a documentar a criação. Quem desenvolve um aplicativo também precisa conferir contratos de trabalho, encomendas e licenças de bibliotecas utilizadas. A proteção do código não substitui eventual registro de marca nem autoriza o uso de conteúdo de terceiros.
+Proteção e contagem do prazo: A proteção dura 50 anos, contados a partir de 1º de janeiro do ano seguinte ao da publicação ou, quando não houver publicação, da criação.
+Registro e prova de criação: A proteção não depende de registro. O registro facultativo é uma via de documentação, não uma condição para a existência do direito autoral.
+Verifique a titularidade e organize as provas: Salvo estipulação em contrário, os direitos sobre programa desenvolvido nas condições de vínculo previstas no art. 4º pertencem ao empregador, contratante de serviços ou órgão público. Verifique o contrato e as condições de criação; preserve o histórico de versões.
+Licenças e bibliotecas de terceiros: Um programa próprio pode incorporar componentes de outras pessoas. Antes de distribuir, confira a licença de cada dependência, os avisos exigidos e as condições de redistribuição. Registrar o código que você criou não concede direitos sobre componentes alheios.
+Quando um cliente encomenda um programa: A titularidade pode depender da finalidade do contrato e da relação com o trabalho. Guarde os contratos, a descrição do serviço e a identificação das versões entregues. A regra do art. 4º possui condições e exceções.
+Exemplo de estudo: Uma equipe que desenvolve um aplicativo deve documentar versões, contratos e permissões das dependências. Guardar essas evidências ajuda a demonstrar a origem do código.
+Limites: Registrar o programa não cria automaticamente direitos sobre código de terceiros, nem equivale a registrar uma marca ou obter patente. Titularidade e licenças precisam ser examinadas separadamente.
+Conferência documental dos dispositivos indicados; revisão jurídica independente pendente. Data do recorte: 2026-12-17
+
+extração local preliminar
+Autoria, titularidade e contribuições: O autor cria a obra. A pessoa que pode autorizar o uso econômico pode ser o próprio autor, um sucessor ou alguém que recebeu direitos.
+Registro facultativo e provas de criação: A proteção autoral independe de registro. O registro é uma forma de documentar a obra; rascunhos, arquivos datados e contratos ajudam a entender a origem e as permissões.
+Proteção autoral e prazo do software: O código tem proteção autoral específica, mesmo sem registro. Dois programas podem realizar a mesma tarefa de formas independentes.
+Software no trabalho, por encomenda e em equipe: Para saber quem tem direitos sobre um programa, examine o vínculo, a tarefa contratada e os recursos que foram usados. Leia também o que as partes combinaram.
+Licenças de código, dependências e distribuição: Leia a licença da versão que vai copiar, modificar ou distribuir. Um repositório público permite ver o código; isso não concede por si só permissão para redistribuí-lo.
+Registro no INPI: e-Software e resumo digital: O INPI oferece registro eletrônico de programa de computador. A documentação fica sob guarda do titular; o pedido usa um resumo digital da versão.
+Uso sem licença e apuração de cópia do programa: Separe semelhança de funções, uso de um componente com licença e possível cópia não autorizada. Depois confira o que a Lei do Software prevê para aquele uso.
+Provas de versão e cadeia de titularidade: Guarde a versão que vendeu, distribuiu ou entregou. Ligue esse arquivo à data, à lista de colaboradores e aos documentos que permitem usá-lo.
+Licença de uso e transferência de tecnologia: Uma licença de uso permite utilizar o programa nas condições acordadas. Um contrato de transferência de tecnologia pode envolver documentação técnica e regras distintas.
+Cópias de segurança, citação e integração de software: O art. 6º da Lei do Software admite usos limitados, como uma cópia de salvaguarda de um exemplar adquirido legitimamente. Leia as condições de cada caso antes de usar o programa de outra pessoa.
+Antes de registrar: Liste o que seu projeto tem: nome, código, textos, imagens, produto ou solução técnica. Descubra quem detém os direitos de cada item antes de escolher um serviço.
+Defesa: primeiro identifique o problema: Primeiro descubra o que quer discutir: um pedido em tramitação, uma decisão do órgão, a validade de um título concedido ou possível uso indevido.
+Averbação e registro de contratos no INPI: Identifique se o acordo permite usar uma marca ou patente, transfere direitos ou envolve transferência de tecnologia. Cada objeto pode exigir procedimento próprio.
+O que conferir antes de publicar ou distribuir: Antes de distribuir um site ou programa, confira o pacote que o público vai receber. Revise direitos sobre os arquivos, uso de dados e serviço responsável por cada pendência.
+Norma relacionada: Lei 9.610/1998 · Direitos autorais — Proteção autoral e regras específicas do software | /legislacao/autor/index.html
+Norma relacionada: Lei 9.279/1996 · Propriedade industrial — Distinção entre registro de software e propriedade industrial | /legislacao/pi/index.html
+
+Referências cadastradas (não confirmam vigência):
+Lei 9.609/1998 · Software | art.   | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 2  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 3  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 4  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 9  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.610/1998 · Direitos autorais | art.   | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.279/1996 · Propriedade industrial | art.   | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

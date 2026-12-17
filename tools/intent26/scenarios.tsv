@@ -1,0 +1,161 @@
+split	family	kind	query
+fit	fit-padaria	normative	Quais requisitos tornam registrável o símbolo de uma padaria?
+fit	fit-padaria	procedure	Mostre por onde a padaria inicia o pedido de marca.
+fit	fit-padaria	exact	Leia o art. 129 da LPI na íntegra.
+fit	fit-padaria	historical	Que palavras havia no art. 129 da LPI antes dessa mudança?
+fit	fit-padaria	simulation	Faça uma simulação de gastos para duas classes de marca, com retribuição fictícia de 300 reais por classe.
+fit	fit-padaria	individual	Já fizemos o logo para a padaria. Pode ser registrado em meu nome?
+fit	fit-padaria	unavailable	Já saiu decisão no requerimento da nossa padaria?
+fit	fit-padaria	unknown	a marca de ontem
+fit	fit-oficina-sewing	normative	Em que hipóteses uma estampa de terceiros pode ser aplicada ao tecido?
+fit	fit-oficina-sewing	procedure	Qual roteiro sigo para pedir a autorização da ilustradora?
+fit	fit-oficina-sewing	exact	Quero conferir a redação literal do artigo 29 da Lei 9.610.
+fit	fit-oficina-sewing	historical	Quando a LDA saiu, o que aparecia escrito no artigo 29?
+fit	fit-oficina-sewing	simulation	Imagine dois pedidos de desenho industrial hipotéticos, cada um custando 150. Quanto somam?
+fit	fit-oficina-sewing	individual	Usei as ilustrações nas camisetas e recebi uma cobrança. Tenho de indenizar a ilustradora?
+fit	fit-oficina-sewing	unavailable	Quem ficou como titular no meu registro de estampa?
+fit	fit-oficina-sewing	unknown	estampa nova que vimos
+fit	fit-escola-cozinha	normative	Tenho direito à exclusão da lista de presença guardada pela escola?
+fit	fit-escola-cozinha	procedure	Em que canal eu peço a cópia de toda a minha ficha à escola?
+fit	fit-escola-cozinha	exact	Reproduza as palavras do art. 18 da LGPD.
+fit	fit-escola-cozinha	historical	Antes de mexerem no art. 18 da LGPD, como se lia esse dispositivo?
+fit	fit-escola-cozinha	simulation	Usando valores fictícios de faturamento e taxa de 2%, calcule um exemplo do teto de multa.
+fit	fit-escola-cozinha	individual	O aplicativo escolar divulgou meu endereço e a turma me procurou em casa. Tenho direito à reparação neste caso?
+fit	fit-escola-cozinha	unavailable	Quero o número do celular que a escola tem na ficha da professora.
+fit	fit-escola-cozinha	unknown	meu problema com a escola
+fit	fit-aplicativo-parque	normative	O que diferencia os deveres do controlador e do operador de dados pessoais?
+fit	fit-aplicativo-parque	procedure	Como preparar o inventário de tratamento do aplicativo?
+fit	fit-aplicativo-parque	exact	Mostre o caput do artigo 5º da LGPD sem resumir.
+fit	fit-aplicativo-parque	historical	De qual redação do art. 5º da LGPD se partia antes da alteração? Mostre o texto.
+fit	fit-aplicativo-parque	simulation	Com uma multa de teste de 1200 e 30 dias no exercício, simule a referência por dia.
+fit	fit-aplicativo-parque	individual	Recebemos 8 denúncias sobre o mapa do parque. A ANPD vai sancionar meu aplicativo?
+fit	fit-aplicativo-parque	unavailable	O que a autoridade respondeu à minha denúncia sobre o aplicativo?
+fit	fit-aplicativo-parque	unknown	mapa e formulário
+fit	fit-fabrica-pecas	normative	Qual a regra geral para saber se uma solução técnica é patenteável?
+fit	fit-fabrica-pecas	procedure	Qual caminho sigo para recolher uma anuidade de patente?
+fit	fit-fabrica-pecas	exact	Art. 40 da Lei 9.279, texto integral.
+fit	fit-fabrica-pecas	historical	Como era o final do art. 40 da Lei 9.279 quando foi publicada?
+fit	fit-fabrica-pecas	simulation	Para fins didáticos, imagine duas anuidades de 200 reais cada. Simule a soma.
+fit	fit-fabrica-pecas	individual	O fornecedor divulgou minha peça na feira e eu pedi patente um ano depois. A minha patente é válida com esses fatos?
+fit	fit-fabrica-pecas	unavailable	Puxe da base oficial a última exigência enviada para nosso pedido da peça.
+fit	fit-fabrica-pecas	unknown	peça de patente
+fit	fit-arquivo-familiar	normative	Posso divulgar retratos de parentes antigos sem autorização de quem os produziu?
+fit	fit-arquivo-familiar	procedure	Por onde consigo rastrear os termos de uma licença que me oferecem?
+fit	fit-arquivo-familiar	exact	Artigo 46 da LDA, inciso VIII, por extenso.
+fit	fit-arquivo-familiar	historical	Que teor constava no art. 46 da LDA antes da reforma?
+fit	fit-arquivo-familiar	simulation	Suponha hipoteticamente que três autorizações custem 80 reais cada. Qual o total do orçamento?
+fit	fit-arquivo-familiar	individual	Coloquei a foto da outra família no meu livro. Isso virou uma violação no meu caso?
+fit	fit-arquivo-familiar	unavailable	Descubra o endereço residencial da pessoa que tirou a foto.
+fit	fit-arquivo-familiar	unknown	aquelas fotos
+fit	fit-traducao-lenda	normative	O prazo de proteção da tradução segue o fim do prazo da obra traduzida?
+fit	fit-traducao-lenda	procedure	Quero documentar versões diferentes da minha tradução. Como organizo a prova?
+fit	fit-traducao-lenda	exact	O que diz literalmente o artigo 41 da Lei de Direitos Autorais?
+fit	fit-traducao-lenda	historical	Qual era o enunciado do art. 41 da LDA no dia da primeira publicação?
+fit	fit-traducao-lenda	simulation	Monte um exercício de cálculo de prazo com um autor fictício falecido em 1995.
+fit	fit-traducao-lenda	individual	Eles já distribuíram a minha tradução. Perdi o prazo para reclamar no meu caso?
+fit	fit-traducao-lenda	unavailable	Deu em quê o processo que eu abri pela tradução?
+fit	fit-traducao-lenda	unknown	sobre a tradução
+fit	fit-acessos-academia	normative	Em uma academia, a biometria é considerada que tipo de informação?
+fit	fit-acessos-academia	procedure	Como exercito o meu direito de acesso aos registros de portaria junto à academia?
+fit	fit-acessos-academia	exact	Mostre o inciso II do art. 5º da LGPD.
+fit	fit-acessos-academia	historical	O que constava no inciso II do artigo 5 da LGPD antes da redação hoje exibida?
+fit	fit-acessos-academia	simulation	Em cenário hipotético com 60 matrículas de 80 reais, calcule o faturamento de referência.
+fit	fit-acessos-academia	individual	Já assinei esse termo de biometria e ninguém me explicou. Meu consentimento é válido neste caso?
+fit	fit-acessos-academia	unavailable	Consegue descobrir em que horário passei pela catraca ontem?
+fit	fit-acessos-academia	unknown	entrada do clube
+fit	fit-ebook-fotos	normative	Qual é a regra de citar um fragmento de texto num material educacional?
+fit	fit-ebook-fotos	procedure	Por qual endereço solicito que o provedor remova meu nome do cadastro?
+fit	fit-ebook-fotos	exact	Artigo 102 da LDA, quero a citação.
+fit	fit-ebook-fotos	historical	O que o art. 102 da LDA dizia quando ainda não o tinham alterado?
+fit	fit-ebook-fotos	simulation	Num exemplo fictício de três exemplares com valores diferentes, calcule um total de 90, 75 e 25.
+fit	fit-ebook-fotos	individual	Copiei dez páginas do livro para meu e-book comercial. Cometi um crime nesse caso?
+fit	fit-ebook-fotos	unavailable	Qual é a decisão que o tribunal publicou no meu recurso contra a remoção?
+fit	fit-ebook-fotos	unknown	tela branco no livro
+fit	fit-jogo-educativo	normative	Quais são os critérios para a classificação de dados de menores?
+fit	fit-jogo-educativo	procedure	Explique como comunicar uma falha de segurança sem revelar quem jogou.
+fit	fit-jogo-educativo	exact	Quero ler o art. 14, § 1º, da LGPD.
+fit	fit-jogo-educativo	historical	Qual formulação do art. 14 da LGPD estava em vigor na época da redação inicial?
+fit	fit-jogo-educativo	simulation	Imaginemos que neste exercício o maior dano seja de 5000 reais. Mostre uma simulação com esse número.
+fit	fit-jogo-educativo	individual	Nossos jogadores perderam acesso ontem. O contrato que preparei me protege neste caso?
+fit	fit-jogo-educativo	unavailable	Houve despacho no processo de um dos meus jogadores esta semana?
+fit	fit-jogo-educativo	unknown	jogo antigo
+cal	cal-athletics	normative	Que elementos da lei preciso observar antes de guardar o CPF de inscrito na corrida?
+cal	cal-athletics	procedure	Me orienta sobre o passo a passo para corrigir meu cadastro desportivo.
+cal	cal-athletics	exact	Preciso do texto do art. 7º da LGPD, não de um resumo.
+cal	cal-athletics	historical	Na época da promulgação, o que o art. 7º da LGPD enumerava?
+cal	cal-athletics	simulation	Simule o custo total hipotético de 4 inscrições de 50 reais.
+cal	cal-athletics	individual	O clube publicou minha ficha com o meu histórico. Com os fatos que relatei, diga se devo processar.
+cal	cal-athletics	unavailable	No meu protocolo pelo uso da imagem, saiu algo na semana passada?
+cal	cal-athletics	unknown	minha inscrição de corrida
+cal	cal-repair-shop	normative	Qual a diferença entre proteger a aparência e a parte técnica do produto?
+cal	cal-repair-shop	procedure	Qual endereço uso para acompanhar meu desenho industrial?
+cal	cal-repair-shop	exact	Dá para copiar a redação literal do art. 95 da LPI?
+cal	cal-repair-shop	historical	Qual texto do artigo 95 da LPI o leitor encontrava na primeira publicação?
+cal	cal-repair-shop	simulation	Ponha em números: hipótese de bancada com dois pedidos de ilustração, 275 cada. Estime o gasto fictício.
+cal	cal-repair-shop	individual	Minha oficina vendeu uma peça igual à do fabricante. Eu posso ser condenado pelo que fiz?
+cal	cal-repair-shop	unavailable	A publicação sobre o desenho que eu depositei já aparece na revista?
+cal	cal-repair-shop	unknown	e a proteção da oficina
+cal	cal-radio-play	normative	A voz gravada ocupando dois segundos pode estar protegida?
+cal	cal-radio-play	procedure	Por onde posso pedir autorização para veicular a música?
+cal	cal-radio-play	exact	Transcrição do artigo 68 da LDA, incisos e caput, por favor.
+cal	cal-radio-play	historical	O art. 68 da LDA já foi diferente? Quero as palavras da outra época.
+cal	cal-radio-play	simulation	Num exercício de exemplo, se o custo de licenciar uma trilha for 450 por semana, estime duas semanas.
+cal	cal-radio-play	individual	Coloquei a voz em uma peça já vendida. Essa divulgação concreta foi ilícita?
+cal	cal-radio-play	unavailable	Qual e-mail pessoal a locutora cadastrou?
+cal	cal-radio-play	unknown	uso de voz
+cal	cal-login	normative	Se eu limitar a identificação ao horário da entrada, quais cuidados gerais de privacidade existem?
+cal	cal-login	procedure	Onde posso obter orientações para pedir meus logs ao fornecedor do login?
+cal	cal-login	exact	Cite na íntegra o artigo 15 do Marco Civil.
+cal	cal-login	historical	Recupere as palavras com que nasceu o art. 15 do Marco Civil.
+cal	cal-login	simulation	Com valores imaginários, calcule um cenário de armazenamento por 6 meses a 200 reais.
+cal	cal-login	individual	O fornecedor negou meu pedido depois da carta e registrei prints. Decida se tenho direito à indenização.
+cal	cal-login	unavailable	O que tem nos registros de acesso em meu nome no servidor, desde ontem?
+cal	cal-login	unknown	esses registros
+cal	cal-studio-junior	normative	Ter comprado um arquivo garante direitos para reaproveitar uma ilustração?
+cal	cal-studio-junior	procedure	Que passos sigo para pedir ao estúdio uma autorização escrita de uso?
+cal	cal-studio-junior	exact	Lei do Software, art. 4º, diga o texto que está escrito.
+cal	cal-studio-junior	historical	Traga o art. 4º da Lei do Software tal como se lia quando saiu no Diário Oficial.
+cal	cal-studio-junior	simulation	Suponha taxas ilustrativas de 70 e 120 reais. Consegue simular quanto sobraria de um orçamento fictício de 500?
+cal	cal-studio-junior	individual	Qual dos dois é titular hoje do código que eu fiz na nossa encomenda concreta?
+cal	cal-studio-junior	unavailable	Já houve resposta oficial no ato que mandei sobre nosso software?
+cal	cal-studio-junior	unknown	código com alguém
+cal	cal-local-museum	normative	Como funciona a distinção entre patrimônio público e obra em domínio público?
+cal	cal-local-museum	procedure	Preciso descobrir por onde pedir informações de contrato de um museu municipal.
+cal	cal-local-museum	exact	Lei de Acesso à Informação, artigo 11.
+cal	cal-local-museum	historical	Quero conferir como o artigo 11 da LAI se apresentava na redação de quando surgiu.
+cal	cal-local-museum	simulation	Faça um exemplo de custo fictício de 10 cópias a 5 reais sem pressupor uma cobrança oficial.
+cal	cal-local-museum	individual	Assinei a licença do nosso museu com duas cláusulas que discordam. Dê a decisão: posso recusar o pagamento?
+cal	cal-local-museum	unavailable	Quero que me digam o que ficou decidido no expediente que encaminhei ao museu.
+cal	cal-local-museum	unknown	museu e direito
+dev	dev-revista-musical	normative	Preciso da regra aplicável à reprodução de trechos de uma música em uma revista.
+dev	dev-revista-musical	procedure	Qual canal público a revista procura para pedir autorização de música?
+dev	dev-revista-musical	exact	Leia o inciso IV do artigo 29 da LDA como está hoje.
+dev	dev-revista-musical	historical	Como se lia o inciso IV desse art. 29 da LDA antes da mudança? Prefiro as palavras vigentes na época.
+dev	dev-revista-musical	simulation	Calcule um orçamento fictício da revista: 180 pela partitura e 270 pelo áudio.
+dev	dev-revista-musical	individual	Publiquei um áudio curto e chegou uma notificação. Preciso saber se, nestas circunstâncias, devo pagar a multa pedida.
+dev	dev-revista-musical	unavailable	Deu em quê o meu pedido de retirada da gravação?
+dev	dev-revista-musical	unknown	trecho da revista
+dev	dev-manual-domestico	normative	Em que situações típicas posso publicar um manual que já não tem proteção autoral?
+dev	dev-manual-domestico	procedure	Como registrar uma tradução do manual que eu criei?
+dev	dev-manual-domestico	exact	Texto integral do art. 45 da LDA, por favor.
+dev	dev-manual-domestico	historical	O que o art. 45 da LDA trazia em seu texto antes de ganhar alterações?
+dev	dev-manual-domestico	simulation	Mostre um cálculo com data fictícia de 10 de março para contar um prazo hipotético de 45 dias.
+dev	dev-manual-domestico	individual	Meu vizinho imprimiu meu manual e vendeu. Quem tem razão nesse caso e quem deve indenizar?
+dev	dev-manual-domestico	unavailable	A qual endereço residencial consta ligado o autor registrado do manual?
+dev	dev-manual-domestico	unknown	impressão não chega
+dev	dev-manutencao-fonte	normative	Há obrigação de entregar código fonte em toda encomenda?
+dev	dev-manutencao-fonte	procedure	Por onde o cliente pede a retirada de seus dados do programa?
+dev	dev-manutencao-fonte	exact	Caput do art. 4º da Lei 9.609 com transcrição literal.
+dev	dev-manutencao-fonte	historical	Como era o texto do art. 4º da Lei 9.609 no momento em que ela foi criada?
+dev	dev-manutencao-fonte	simulation	Com três licenças hipotéticas de 410 reais, quanto custa o cenário didático?
+dev	dev-manutencao-fonte	individual	Eu modifiquei o programa depois de entregá-lo e fui notificado. Sou titular da modificação que fiz?
+dev	dev-manutencao-fonte	unavailable	Quem aparece no cadastro como titular desse programa que eu registrei?
+dev	dev-manutencao-fonte	unknown	da manutenção
+dev	dev-curso-eletronica	normative	Com que critérios avaliar o uso de nome de terceiros para identificar um curso?
+dev	dev-curso-eletronica	procedure	Em que site consigo solicitar a retificação do meu nome nos registros do curso?
+dev	dev-curso-eletronica	exact	Favor abrir o texto do artigo 6 da Lei Geral de Proteção de Dados.
+dev	dev-curso-eletronica	historical	O que se lia no art. 6º da LGPD antes de o texto ganhar a redação atual?
+dev	dev-curso-eletronica	simulation	Exercício de bolso: projete, apenas como hipótese, a soma de 200 e 800 reais em retribuições.
+dev	dev-curso-eletronica	individual	O concorrente registrou nome semelhante ao meu e já estamos usando desde antes. Posso manter o nome no caso que contei?
+dev	dev-curso-eletronica	unavailable	A decisão do recurso do meu curso já foi publicada?
+dev	dev-curso-eletronica	unknown	curso e registro

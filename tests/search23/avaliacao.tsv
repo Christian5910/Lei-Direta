@@ -1,0 +1,227 @@
+# grupo|classe|consulta|grau 3|grau 2|grau 1|aspectos independentes (> sinal de foco; ; separa aspectos)|dispositivo esperado (opcional)
+# Itens separados por vírgula dentro de cada coluna de IDs; classes: alvo, exato, composto, ambíguo, negativo.
+lgpd|alvo|Um número de cliente sem nome ainda serve para reconhecer a mesma pessoa?|lgpd/conceitos|lgpd/anonimizacao|glossario/24||
+lgpd|alvo|A lista do ambulatório inclui histórico de tratamentos, muda o cuidado exigido?|lgpd/conceitos|lgpd/base-legal,lgpd/seguranca|glossario/4||
+lgpd|alvo|Deixar só o ID de matrícula em uma base escolar protege a identidade mesmo se eu tiver a tabela de nomes?|lgpd/anonimizacao|lgpd/conceitos|glossario/51||
+lgpd|alvo|Apaguei a chave de ligação, mas dá para deduzir quem é pelo bairro e pela profissão|lgpd/anonimizacao|lgpd/conceitos,lgpd/ripd|glossario/5||
+lgpd|alvo|Um grupo de amigos organiza endereços em casa para mandar cartões; LGPD vale igual a uma empresa?|lgpd/alcance|lgpd/conceitos|glossario/6||
+lgpd|alvo|Loja sem escritório no Brasil que vende para pessoas daqui foge da lei de dados?|lgpd/alcance|lgpd/transferencia|glossario/43||
+lgpd|alvo|Preciso do telefone para entregar; seria exagero pedir a data de casamento também?|lgpd/principios|lgpd/base-legal,lgpd/publicar-projeto|glossario/36||
+lgpd|alvo|Se alguém compra um ingresso, em que condições uso os dados para entregar o ingresso?|lgpd/base-legal|lgpd/principios|glossario/6||
+lgpd|alvo|Para reutilizar métricas de uso com legítimo interesse, como comparo necessidade e impacto na pessoa?|lgpd/base-legal,glossario/37|lgpd/principios,lgpd/ripd|lgpd/registro-operacoes||
+lgpd|alvo|Um colega desistiu de autorizar o uso dos dados que forneceu na pesquisa; o que ele pode solicitar?|lgpd/direitos,lgpd/base-legal|lgpd/retencao|glossario/3||
+lgpd|alvo|Depois de rescindir mantenho a nota da venda por obrigação, mas preciso manter o cadastro todo?|lgpd/retencao|lgpd/principios,lgpd/direitos|glossario/36||
+lgpd|alvo|Quero um relatório com a origem, finalidade e critérios do uso das minhas informações|lgpd/direitos|lgpd/peticao|glossario/0||
+lgpd|alvo|Em vez de apagar tudo, quero restringir temporariamente a utilização de dado desnecessário|lgpd/direitos,glossario/38|lgpd/retencao,lgpd/anonimizacao|glossario/0||
+lgpd|alvo|Recebi só confirmação simples de que tratam meus dados; onde acho a opção de pedir detalhes?|lgpd/direitos|lgpd/peticao|glossario/0||
+lgpd|alvo|A plataforma recusou meu pedido e eu tenho o protocolo: como levo isso à agência?|lgpd/peticao|lgpd/direitos,glossario/41|lgpd/encarregado||
+lgpd|alvo|Notei um formulário de terceiros pedindo dados demais e quero alertar a ANPD; não é sobre meu cadastro|lgpd/peticao|lgpd/sancoes|lgpd/encarregado||
+lgpd|alvo|Empresa decide por que coleta, enquanto a contratada só guarda conforme instrução: quem faz o quê?|lgpd/agentes|glossario/1,glossario/2|lgpd/registro-operacoes||
+lgpd|alvo|O encarregado recebe minhas mensagens, mas é ele que escolhe a finalidade da coleta?|lgpd/encarregado,lgpd/agentes|glossario/30,glossario/1|lgpd/direitos||
+lgpd|alvo|Minha equipe não tem DPO: o titular ainda tem como falar com a gente?|lgpd/encarregado|lgpd/publicar-projeto,lgpd/direitos|glossario/30||
+lgpd|alvo|Planilha dos tratamentos deve ter motivo, tipo de dado e quem recebe?|lgpd/registro-operacoes,ferramentas/mapa-dados|lgpd/ripd,glossario/29|lgpd/principios||
+lgpd|alvo|Preciso demonstrar riscos para os titulares e as medidas de redução antes de lançar|lgpd/ripd|lgpd/registro-operacoes,glossario/23|lgpd/publicar-projeto||
+lgpd|alvo|Mapa do fluxo de dados e relatório de impacto são a mesma entrega?|lgpd/registro-operacoes,lgpd/ripd|ferramentas/mapa-dados|glossario/23,glossario/29||
+lgpd|alvo|Meu jogo infantil precisa explicar os usos em palavras que uma criança entenda?|lgpd/criancas|internet/infancia,lgpd/principios|lgpd/publicar-projeto||
+lgpd|alvo|Um serviço para menores diz que é só pegar autorização genérica dos pais. O que conferir?|lgpd/criancas|internet/infancia,lgpd/base-legal|glossario/3||
+lgpd|alvo|O botão do vídeo pode impedir que o YouTube receba dados antes do clique?|internet/integracoes,lgpd/cookies|lgpd/publicar-projeto|lgpd/seguranca||
+lgpd|alvo|Banner para estatística opcional precisa deixar desligar sem bloquear a parte essencial do site?|lgpd/cookies|lgpd/base-legal,lgpd/principios|lgpd/publicar-projeto||
+lgpd|alvo|O prestador mudou a firma que acessa os dados fora do território; o que rever no contrato?|lgpd/transferencia|lgpd/agentes,glossario/43|lgpd/registro-operacoes||
+lgpd|alvo|O servidor está em território nacional mas o suporte de outro país consegue entrar|lgpd/transferencia|lgpd/seguranca,internet/integracoes|glossario/43||
+lgpd|alvo|Descobri uma planilha aberta com dados pessoais. Todo incidente exige comunicar a agência?|lgpd/seguranca|glossario/40,lgpd/sancoes|lgpd/ripd||
+lgpd|alvo|Checklist da primeira hora depois de expor o nome e RG de clientes|lgpd/seguranca|glossario/40,lgpd/registro-operacoes|lgpd/sancoes||
+lgpd|alvo|Configurar restrição de acesso ao sistema só depois do primeiro incidente está certo?|lgpd/seguranca|lgpd/publicar-projeto,lgpd/ripd|lgpd/registro-operacoes||
+lgpd|alvo|O algoritmo sozinho recusou um cadastro e quero entender quais critérios foram usados|lgpd/decisoes-automatizadas|lgpd/direitos,glossario/42|lgpd/peticao||
+lgpd|alvo|Fez diferença uma profissional rever os alertas do sistema antes de me desclassificar?|lgpd/decisoes-automatizadas|glossario/42,lgpd/direitos|lgpd/encarregado||
+lgpd|alvo|Como separar multa da agência de dinheiro que vai para a pessoa prejudicada pelo vazamento?|lgpd/sancoes,responsabilidade/tipos|responsabilidade/dano-civil,responsabilidade/lgpd|glossario/20||
+lgpd|alvo|A multa simples foi limitada ao faturamento no país, posso testar o teto sem prever a decisão?|responsabilidade/lgpd,ferramentas/multas|lgpd/sancoes|glossario/20||
+lgpd|alvo|O projeto usa só lembretes no navegador e quer adicionar cadastro obrigatório. O que revisar?|lgpd/publicar-projeto|lgpd/principios,lgpd/base-legal|ferramentas/mapa-dados||
+autor|alvo|Direito de autor protege a ideia de uma história ou a história escrita do meu jeito?|direitos-autorais/obras|direitos-autorais/autoria|direitos-autorais/registro||
+autor|alvo|Posso registrar uma lista factual para impedir que outras pessoas usem os mesmos fatos?|direitos-autorais/obras|direitos-autorais/catalogo|direitos-autorais/registro||
+autor|alvo|Quem só revisa ortografia ganha a condição de autor de um texto que escrevi?|direitos-autorais/autoria|glossario/44,direitos-autorais/contratos|glossario/7||
+autor|alvo|Um designer comprou os direitos de usar a ilustração, mas pode tirar o crédito de quem criou?|direitos-autorais/autoria,direitos-autorais/contratos|glossario/8,direitos-autorais/licencas|glossario/9||
+autor|alvo|Posso usar a foto avulsa que aparece no primeiro resultado da internet, se creditar?|direitos-autorais/uso|direitos-autorais/citacao,direitos-autorais/catalogo|ferramentas/acervo||
+autor|alvo|Posso inserir um trecho curto só para explicar o estilo da autora e apontar o livro?|direitos-autorais/citacao|glossario/45,direitos-autorais/uso|direitos-autorais/contratos||
+autor|alvo|Quando um romance cai em domínio público, uma tradução nova já sai livre junto?|direitos-autorais/vigencia|direitos-autorais/uso,direitos-autorais/obras|glossario/10||
+autor|alvo|Como conferir o ano de início da contagem para uma foto publicada há décadas?|direitos-autorais/vigencia|ferramentas/prazos|glossario/10||
+autor|alvo|Coloco uma música de fundo no vídeo da biblioteca; preciso conferir intérprete e gravação também?|direitos-autorais/musica|direitos-autorais/uso,glossario/52|direitos-autorais/licencas||
+autor|alvo|Gravei minha versão da canção, isso resolve toda permissão para publicar o áudio?|direitos-autorais/musica|direitos-autorais/licencas,direitos-autorais/uso|glossario/52||
+autor|alvo|Na exposição posso apontar para a capa original sem embutir imagem ou guardar cópia?|direitos-autorais/catalogo,ferramentas/acervo|direitos-autorais/uso,internet/integracoes|direitos-autorais/licencas||
+autor|alvo|Vou deixar as ilustrações no cache do aplicativo para funcionar sem conexão|direitos-autorais/catalogo|direitos-autorais/uso,direitos-autorais/licencas|ferramentas/acervo||
+autor|alvo|Autorização do fotógrafo para um folheto me dá também direito de usar a foto em anúncio digital?|direitos-autorais/contratos,direitos-autorais/licencas|direitos-autorais/uso,glossario/11|glossario/12||
+autor|alvo|Recebi um exemplarzinho de presente. Isso inclui passar o direito de reproduzir?|direitos-autorais/licencas,direitos-autorais/contratos|direitos-autorais/uso|glossario/9||
+autor|alvo|Marquei rascunhos e publiquei só depois. Preciso registrar para provar que é meu?|direitos-autorais/registro|direitos-autorais/autoria,procedimentos/preparar|glossario/7||
+autor|alvo|Clonaram o meu texto da loja. Quais informações guardar antes de pedir a retirada?|direitos-autorais/violacao|ferramentas/violacao,responsabilidade/autor|procedimentos/defesa||
+autor|alvo|Chamaram a reprodução de crítica, mas disponibilizam o arquivo inteiro para baixar|direitos-autorais/citacao,direitos-autorais/uso|direitos-autorais/violacao|direitos-autorais/catalogo||
+autor|alvo|Venderam cópias sem autorização; quando se fala no critério de três mil exemplares?|responsabilidade/autor,ferramentas/multas|direitos-autorais/violacao|responsabilidade/tipos||
+soft|alvo|Fiz uma aplicação nas horas vagas sem usar recursos do emprego. Quem detém os direitos?|software/titularidade|software/protecao,software/versoes|glossario/7||
+soft|alvo|Cliente encomendou só um plugin; no contrato posso separar a biblioteca própria que reutilizo?|software/titularidade|software/licenca-contrato,software/versoes|software/licencas||
+soft|alvo|Publicaram um pacote para instalar de graça; posso colocar a dependência dentro da minha versão comercial?|software/licencas|software/licenca-contrato,software/versoes|procedimentos/antes-de-publicar||
+soft|alvo|Só uso uma dependência durante o desenvolvimento; o que muda se eu enviar seu código junto para os usuários?|software/licencas|software/licenca-contrato,procedimentos/antes-de-publicar|software/versoes||
+soft|alvo|Qual é o papel do hash no registro de software e de que versão ele tem de ser?|software/registro|software/versoes,glossario/28|procedimentos/preparar||
+soft|alvo|Modifiquei as fontes depois de calcular o resumo digital; ajuda a guardar o pacote da versão anterior?|software/versoes,software/registro|glossario/28|software/titularidade||
+soft|alvo|Registrar a aplicação é obrigatório para a proteção existir?|software/protecao,software/registro|procedimentos/preparar|software/versoes||
+soft|alvo|O prazo do código começa na publicação ou no dia em que criei?|software/protecao|ferramentas/prazos|software/registro||
+soft|alvo|Posso entregar a uma escola uma cópia extra que eu fiz de salvaguarda de um software comprado?|software/interoperabilidade|software/licenca-contrato,software/violacao|software/licencas||
+soft|alvo|Há diferença entre contrato para usar um programa e contrato para transferir tecnologia?|software/licenca-contrato|procedimentos/contratos-tecnologia,software/titularidade|software/licencas||
+soft|alvo|A tela é parecida e os dois projetos usam uma mesma biblioteca, isso já prova cópia do programa?|software/violacao|ferramentas/violacao,software/versoes|software/protecao||
+soft|alvo|Meu livro de aula cita uma parte de um programa e informa o titular. Onde vejo os limites?|software/interoperabilidade|direitos-autorais/citacao,software/licenca-contrato|software/violacao||
+patentes|alvo|Posso patentear uma brincadeira educativa só porque inventei as regras?|patentes/requisitos|patentes/definicao,software/protecao|direitos-autorais/obras||
+patentes|alvo|Qual diferença entre melhorar funcionamento de um objeto e mudar só a forma ornamental?|patentes/requisitos,marcas/desenho|patentes/definicao,ferramentas/comparar|glossario/48||
+patentes|alvo|Um artigo antigo na internet pode atrapalhar a novidade do meu pedido?|patentes/requisitos,glossario/13|patentes/divulgacao,patentes/procedimento|patentes/definicao||
+patentes|alvo|Mandei um esquema não publicado para possível parceiro sob sigilo. O que conferir antes de mostrar na feira?|patentes/divulgacao|patentes/requisitos,patentes/procedimento|procedimentos/preparar||
+patentes|alvo|Já dei palestra pública sobre a invenção e queria depositar fora do Brasil|patentes/divulgacao|patentes/requisitos|glossario/46||
+patentes|alvo|Depositar sozinho dá direito a uma carta-patente ou ainda tem que passar por exame?|patentes/procedimento,patentes/exame-anuidades|patentes/definicao,glossario/14|procedimentos/acompanhar||
+patentes|alvo|Para pesquisar pedido de patente, é a descrição geral ou as reivindicações que delimitam a proteção?|patentes/definicao,glossario/15|patentes/licenca,patentes/procedimento|patentes/requisitos||
+patentes|alvo|Antes da concessão ainda tenho pagamentos periódicos? Em que etapa entro no controle das anuidades?|patentes/exame-anuidades|patentes/vigencia,glossario/16|procedimentos/custos||
+patentes|alvo|Perdi uma anuidade da patente. A data de fim da proteção por prazo resolve a situação?|patentes/vigencia,patentes/exame-anuidades|ferramentas/prazos|procedimentos/acompanhar||
+patentes|alvo|Quero usar uma invenção patenteada pagando licença sem comprar a titularidade|patentes/licenca|procedimentos/contratos-tecnologia|glossario/11||
+patentes|alvo|Para saber se um componente viola uma patente, começo pela comparação de reivindicações?|patentes/licenca|patentes/definicao,glossario/15|responsabilidade/industrial||
+patentes|alvo|Vi um despacho de exigência num pedido meu, ainda não foi negado. É a mesma coisa que recorrer?|patentes/indeferimento-nulidade|procedimentos/defesa,procedimentos/acompanhar|patentes/procedimento||
+patentes|alvo|A patente já concedida parece desconsiderar uma publicação mostrando a mesma solução. Onde estudar a nulidade?|patentes/indeferimento-nulidade|patentes/requisitos,procedimentos/defesa|glossario/13||
+marcas|alvo|Quero registrar o símbolo que identifica meu serviço de aula, não o conteúdo das aulas|marcas/marca|marcas/busca-classificacao,marcas/registro|ferramentas/comparar||
+marcas|alvo|Pesquisa pela grafia igual basta ou também testo apelidos parecidos na mesma atividade?|marcas/busca-classificacao|marcas/marca,marcas/registro|procedimentos/preparar||
+marcas|alvo|A marca sai para todos os produtos ou tenho que ver a classificação de cada atividade?|marcas/busca-classificacao,marcas/marca|marcas/registro|procedimentos/preparar||
+marcas|alvo|Pedido de alguém saiu publicado e quero apresentar oposição antes de virar registro|marcas/registro,glossario/18|procedimentos/acompanhar,procedimentos/defesa|marcas/nulidade||
+marcas|alvo|Se o INPI indefere meu próprio pedido de marca, quem pode contestar a decisão?|marcas/registro|procedimentos/defesa,procedimentos/acompanhar|glossario/19||
+marcas|alvo|O concorrente tem certificado. Posso opor como se o pedido ainda estivesse em análise?|marcas/nulidade|marcas/registro,procedimentos/defesa|glossario/49||
+marcas|alvo|Deixei a marca sem uso. O prazo de dez anos impede questionamentos por falta de uso?|marcas/vigencia,glossario/17|marcas/nulidade|ferramentas/prazos||
+marcas|alvo|A data de renovação vem do dia que protocolei ou do dia em que concederam o registro?|marcas/vigencia|ferramentas/prazos,procedimentos/acompanhar|glossario/47||
+marcas|alvo|A silhueta nova de um frasco serve para decorar; onde vejo se a aparência pode ser registrada?|marcas/desenho|ferramentas/comparar,glossario/48|marcas/marca||
+marcas|alvo|Comecei a vender uma garrafa que tem desenho ornamental. Como a divulgação prévia afeta o registro?|marcas/desenho|patentes/divulgacao|glossario/48||
+marcas|alvo|Por quanto tempo dá para prorrogar a proteção da aparência do meu produto?|marcas/desenho,ferramentas/prazos|glossario/48|procedimentos/custos||
+marcas|alvo|Uma associação quer provar que a cidade ficou conhecida pelas redes artesanais. Isso é procedência ou origem?|marcas/indicacoes-geograficas|marcas/marca|procedimentos/preparar||
+marcas|alvo|Basta morar no município para usar o nome protegido de uma denominação de origem?|marcas/indicacoes-geograficas|marcas/marca|procedimentos/antes-de-publicar||
+marcas|alvo|Uma palavra do mapa pode virar elemento da marca sem enganar sobre a procedência?|marcas/indicacoes-geograficas,marcas/marca|marcas/busca-classificacao|marcas/registro||
+internet|alvo|Uma rede recebeu ordem para tirar uma publicação de outra pessoa; onde estudar a responsabilidade da plataforma?|internet/marco|internet/decretos-marco|responsabilidade/tipos||
+internet|alvo|Qual a diferença de guardar hora e IP de uma conexão e guardar o acesso ao aplicativo?|internet/registros|internet/marco|lgpd/retencao||
+internet|alvo|O aplicativo de uma empresa guarda histórico de acesso; existe requisito diferente para o provedor de conexão?|internet/registros|internet/marco|lgpd/retencao||
+internet|alvo|Pedi uma planilha pública de gastos ao órgão. Preciso explicar meu motivo para fazer o pedido?|internet/acesso,internet/prazo-lai|internet/marco|procedimentos/acompanhar||
+internet|alvo|O órgão disse que não tem condição de entregar o documento hoje; como checo se o prazo extra é permitido?|internet/prazo-lai|internet/acesso|procedimentos/acompanhar||
+internet|alvo|Uma repartição negou acesso a informação sobre mim, não é a folha de gastos do órgão|internet/acesso|lgpd/direitos,internet/prazo-lai|lgpd/peticao||
+internet|alvo|Ao abrir um iframe de mapa, o navegador comunica com quem fornece o mapa?|internet/integracoes,lgpd/cookies|lgpd/publicar-projeto,lgpd/transferencia|direitos-autorais/catalogo||
+internet|alvo|Um site voltado a adolescentes quer criar controles de idade; onde conferir as obrigações específicas digitais?|internet/infancia|lgpd/criancas,internet/decretos-marco|lgpd/ripd||
+internet|alvo|Onde separar o canal de denúncia do Marco Civil de atendimento ao titular de dados?|internet/decretos-marco|internet/marco,lgpd/peticao|internet/infancia||
+procedimentos|alvo|Vou publicar uma série de conteúdos, quais itens verificar quando tenho autores e dependências de fora?|procedimentos/antes-de-publicar|direitos-autorais/catalogo,software/licencas,ferramentas/acervo|ferramentas/casos||
+procedimentos|alvo|Qual é a ordem de procurar o comprovante, escolher a modalidade e preparar o pedido de proteção?|procedimentos/preparar,ferramentas/comparar|ferramentas/casos,procedimentos/acompanhar|patentes/procedimento||
+procedimentos|alvo|Recebi movimentação do INPI, mas quero descobrir qual publicação inicia o acompanhamento|procedimentos/acompanhar,glossario/26|marcas/registro,patentes/procedimento|procedimentos/defesa||
+procedimentos|alvo|Quem acha que já houve uso indevido deve apresentar oposição ou olhar o estágio primeiro?|procedimentos/defesa,ferramentas/violacao|marcas/registro,marcas/nulidade|procedimentos/acompanhar||
+procedimentos|alvo|Como descobrir se uma redução de retribuição do INPI vale para aquele código de serviço?|procedimentos/custos|ferramentas/custos|marcas/vigencia||
+procedimentos|alvo|Que ferramenta soma as retribuições que consultei, sem presumir que são as taxas atuais de outro serviço?|ferramentas/custos|procedimentos/custos|procedimentos/acompanhar||
+procedimentos|alvo|Uma loja pela internet precisa deixar visíveis as condições da oferta antes de comprar?|procedimentos/consumo-online|procedimentos/antes-de-publicar|glossario/33||
+procedimentos|alvo|Comprei longe da loja física e quero pesquisar quando começa a contar o direito de desistir|procedimentos/consumo-online,glossario/33|ferramentas/prazos|procedimentos/defesa||
+procedimentos|alvo|Licenciei o uso de uma marca de outra empresa e preciso entender averbação|procedimentos/contratos-tecnologia,glossario/31|marcas/marca|patentes/licenca||
+procedimentos|alvo|Como monto uma trilha para um projeto que tem marca, textos, cadastro e fotos de terceiros?|ferramentas/casos|procedimentos/antes-de-publicar,procedimentos/preparar|ferramentas/acervo||
+responsabilidade|alvo|Se houve prejuízo, como ligar o ato ao dano antes de falar em reparação?|responsabilidade/dano-civil,glossario/34|responsabilidade/tipos|lgpd/sancoes||
+responsabilidade|alvo|A multa vai para quem sofreu o prejuízo? Quero entender a diferença de multa e indenização em geral|responsabilidade/tipos|responsabilidade/dano-civil,lgpd/sancoes|responsabilidade/lgpd||
+responsabilidade|alvo|O valor de um dia-multa é diferente de quantos dias-multa foram fixados?|responsabilidade/pena-multa,glossario/50|ferramentas/multas,responsabilidade/tipos|glossario/20||
+responsabilidade|alvo|Uma imitação industrial tirou clientes da empresa. Quais critérios de lucros cessantes a LPI lista?|responsabilidade/industrial,glossario/21|responsabilidade/dano-civil,patentes/licenca|responsabilidade/tipos||
+responsabilidade|alvo|Dá para usar a pena escrita no tipo penal para saber a sentença que o juiz vai dar?|responsabilidade/pena-multa|responsabilidade/tipos,ferramentas/multas|glossario/20||
+responsabilidade|alvo|Distribuíam exemplares de meu livro sem autorização; a conta hipotética e a apreensão são coisas distintas?|responsabilidade/autor|direitos-autorais/violacao,responsabilidade/tipos|ferramentas/multas||
+responsabilidade|alvo|Minha receita brasileira é alta. O procedimento sancionador pode decidir multa menor que a conta do limite máximo?|responsabilidade/lgpd,lgpd/sancoes|ferramentas/multas|glossario/20||
+ferramentas|alvo|Quero pôr lado a lado o prazo de uma marca, uma patente e um programa para entender diferenças|ferramentas/comparar|marcas/vigencia,patentes/vigencia,software/protecao|ferramentas/prazos||
+ferramentas|alvo|Tenho data de depósito e só quero um cenário preliminar de duração da proteção|ferramentas/prazos|patentes/vigencia,marcas/desenho|procedimentos/acompanhar||
+ferramentas|alvo|Onde anotar o material de terceiros que foi baixado, e se tem licença ou autorização?|ferramentas/acervo,direitos-autorais/catalogo|direitos-autorais/licencas,procedimentos/antes-de-publicar|software/licencas||
+ferramentas|alvo|Quero anotar por que recolho dados, responsáveis e prazo de guarda de cada atividade|ferramentas/mapa-dados,lgpd/registro-operacoes|lgpd/retencao,lgpd/ripd|lgpd/publicar-projeto||
+ferramentas|alvo|Fizeram cópia do meu aplicativo ou só de um logotipo: por onde começo a triagem?|ferramentas/violacao|software/violacao,procedimentos/defesa|marcas/nulidade||
+ferramentas|alvo|Dá pra estudar o cálculo dos dias-multa sem afirmar pena real?|ferramentas/multas,responsabilidade/pena-multa|glossario/50|responsabilidade/tipos||
+ferramentas|alvo|Quero um roteiro local de estudo no qual indico se há crianças, componentes de fora e cadastro|ferramentas/casos|procedimentos/antes-de-publicar,lgpd/publicar-projeto|lgpd/criancas||
+siglas|alvo|DPO encarregdo contato pedido titular|lgpd/encarregado,glossario/30|lgpd/direitos,lgpd/agentes|lgpd/peticao||
+siglas|alvo|ANPD ROPA inventário de operações|lgpd/registro-operacoes|ferramentas/mapa-dados,glossario/29|lgpd/ripd||
+siglas|alvo|RIPD risco alto antes de lançar|lgpd/ripd,glossario/23|lgpd/publicar-projeto,lgpd/registro-operacoes|lgpd/criancas||
+siglas|alvo|LGPD cookie consentimemto recusar publicidade|lgpd/cookies|lgpd/base-legal,glossario/3|internet/integracoes||
+siglas|alvo|ANPD CDC indenizar prejudicado vazamemto|lgpd/sancoes,responsabilidade/dano-civil|responsabilidade/tipos|lgpd/seguranca||
+siglas|alvo|DA LDA artigo citação p academia|direitos-autorais/citacao,glossario/45|direitos-autorais/uso|direitos-autorais/obras||
+siglas|alvo|ECAD fonogama uso música em vídeo|direitos-autorais/musica,glossario/52|direitos-autorais/uso|direitos-autorais/licencas||
+siglas|alvo|LPI desenho industrial quinquenio manutencao|marcas/desenho|ferramentas/prazos,glossario/48|procedimentos/custos||
+siglas|alvo|INPI RPI onde acompanho decisões|procedimentos/acompanhar,glossario/26|marcas/registro,patentes/procedimento|procedimentos/defesa||
+siglas|alvo|LPI model utilidade tempo depósitu|patentes/requisitos,patentes/vigencia|ferramentas/prazos,patentes/definicao|ferramentas/comparar||
+siglas|alvo|INPI IG IP DO reputação ou qualidades da origem|marcas/indicacoes-geograficas|marcas/marca|procedimentos/preparar||
+siglas|alvo|e-Sofware RPC titular e hash|software/registro,glossario/28|software/versoes,software/titularidade|software/protecao||
+siglas|alvo|LaI Fala.Br recursso prazo|internet/prazo-lai|internet/acesso|procedimentos/defesa||
+siglas|alvo|MCI log aplicação provedor prazo de guarda|internet/registros|internet/marco|lgpd/retencao||
+siglas|alvo|ECA Digital direcionado a crianças e adolescentes|internet/infancia|lgpd/criancas|internet/decretos-marco||
+siglas|alvo|LGPD dado sensivel legitimo interece|lgpd/base-legal|lgpd/conceitos,glossario/37|glossario/4||
+exatos|exato|Lei 13.709, Art. 12: o que seria reidentificar por meios razoáveis?|lgpd/anonimizacao|lgpd/conceitos,glossario/5|glossario/51||legislacao/lgpd/12
+exatos|exato|artigo 18 da LGPD, correção de informações incompletas do cadastro|lgpd/direitos|glossario/0,lgpd/peticao|lgpd/retencao||legislacao/lgpd/18
+exatos|exato|Leia o art. 19 LGPD declaração completa sobre dados|lgpd/direitos|glossario/0,lgpd/peticao|lgpd/encarregado||legislacao/lgpd/19
+exatos|exato|Art.20 da Lei 13.709, revisão de perfil automático|lgpd/decisoes-automatizadas|glossario/42,lgpd/direitos|lgpd/peticao||legislacao/lgpd/20
+exatos|exato|Na LGPD art 46 §2 segurança na concepção do serviço|lgpd/seguranca|lgpd/publicar-projeto,lgpd/ripd|lgpd/registro-operacoes||legislacao/lgpd/46
+exatos|exato|LGPD 13.709/2018 artigo 52 II teto por infração|responsabilidade/lgpd|lgpd/sancoes,ferramentas/multas|glossario/20||legislacao/lgpd/52
+exatos|exato|Lei 9.610, artigo 31: um meio de uso vale por outro?|direitos-autorais/contratos|direitos-autorais/licencas,direitos-autorais/uso|glossario/11||legislacao/autor/31
+exatos|exato|LDA artigo 46 inciso III, citação no debate|direitos-autorais/citacao|glossario/45,direitos-autorais/uso|direitos-autorais/contratos||legislacao/autor/46
+exatos|exato|Art. 103 da lei 9.610 parágrafo único edição sem autorização|responsabilidade/autor|direitos-autorais/violacao,ferramentas/multas|responsabilidade/tipos||legislacao/autor/103
+exatos|exato|Lei 9609 art 6º, salvaguardar uma cópia adquirida|software/interoperabilidade|software/licenca-contrato,software/violacao|software/licencas||legislacao/soft/6
+exatos|exato|LPI art. 33, contagem desde o depósito para pedir exame|patentes/exame-anuidades|patentes/procedimento|patentes/vigencia||legislacao/pi/33
+exatos|exato|Lei 9.279 art 133 §2: mês extra depois do fim do registro|marcas/vigencia|ferramentas/prazos,procedimentos/acompanhar|marcas/registro||legislacao/pi/133
+exatos|exato|Lei 12.965, art 15, registros de acesso e exceções|internet/registros|internet/marco|lgpd/retencao||legislacao/mci/15
+exatos|exato|LAI artigo 11, o acesso começa de imediato se estiver disponível?|internet/prazo-lai|internet/acesso|procedimentos/acompanhar||legislacao/lai/11
+compostos|composto|Quero corrigir o telefone na loja; também queria saber o que fazer se ela ignorar meu pedido|lgpd/direitos,lgpd/peticao|lgpd/encarregado|glossario/0,glossario/41|corrigir>lgpd/direitos;escalonar>lgpd/peticao|
+compostos|composto|Nossa biblioteca vai guardar capas de terceiros offline e ter campo para inscrição de estudantes: o que muda em cada parte?|direitos-autorais/catalogo,lgpd/publicar-projeto|direitos-autorais/uso,lgpd/base-legal,ferramentas/acervo,ferramentas/mapa-dados|lgpd/criancas|cópia>direitos-autorais/catalogo,direitos-autorais/uso;cadastro>lgpd/publicar-projeto,lgpd/base-legal|
+compostos|composto|Tenho o nome do jogo e o código. Quero procurar marcas parecidas e guardar prova da versão do programa|marcas/busca-classificacao,software/versoes|marcas/marca,software/registro|procedimentos/preparar|pesquisa>marcas/busca-classificacao;versão>software/versoes,software/registro|
+compostos|composto|Quero projetar um sensor com desenho bonito. O que proteger na aparência e o que conferir na parte técnica?|marcas/desenho,patentes/requisitos|patentes/definicao,ferramentas/comparar|marcas/marca|aparência>marcas/desenho;técnica>patentes/requisitos,patentes/definicao|
+compostos|composto|A portaria da prefeitura não veio no prazo e uma empresa privada não me disse de onde tirou meus dados|internet/prazo-lai,lgpd/direitos|internet/acesso,lgpd/peticao|procedimentos/acompanhar|público>internet/prazo-lai,internet/acesso;privado>lgpd/direitos,lgpd/peticao|
+compostos|composto|Só posso usar uma foto no curso impresso e pensei em incorporar um vídeo que ativa rastreadores|direitos-autorais/contratos,lgpd/cookies|direitos-autorais/licencas,internet/integracoes|direitos-autorais/catalogo|permissão>direitos-autorais/contratos,direitos-autorais/licencas;rede>lgpd/cookies,internet/integracoes|
+compostos|composto|A cliente encomendou um aplicativo e pede que minha equipe hospede dados no exterior. Quais os dois pontos a negociar?|software/titularidade,lgpd/transferencia|software/licenca-contrato,lgpd/agentes|procedimentos/contratos-tecnologia|código>software/titularidade,software/licenca-contrato;dados>lgpd/transferencia|
+compostos|composto|A marca está só em pedido, a patente já foi concedida. Como contesto cada uma?|marcas/registro,patentes/indeferimento-nulidade|procedimentos/defesa,glossario/18|marcas/nulidade|oposição>marcas/registro,glossario/18;nulidade>patentes/indeferimento-nulidade|
+compostos|composto|Como ver a data de renovar nome comercial registrado como marca e a de pagar anuidade da invenção?|marcas/vigencia,patentes/exame-anuidades|ferramentas/prazos,patentes/vigencia|procedimentos/acompanhar|renovação>marcas/vigencia;anuidade>patentes/exame-anuidades,patentes/vigencia|
+compostos|composto|O original antigo parece livre, mas gostaria de ler no áudio a tradução nova e usar uma gravação de fundo|direitos-autorais/vigencia,direitos-autorais/musica|direitos-autorais/licencas,direitos-autorais/uso|direitos-autorais/catalogo|tradução>direitos-autorais/vigencia;gravação>direitos-autorais/musica|
+compostos|composto|A loja guarda logs de acesso e cadastro para envio. Posso aplicar a mesma retenção aos dois?|internet/registros,lgpd/retencao|lgpd/principios,lgpd/registro-operacoes|lgpd/base-legal|logs>internet/registros;dados gerais>lgpd/retencao|
+compostos|composto|O app para adolescentes solicita dados de saúde; quero conferir melhor interesse e hipótese para tratar dado sensível|lgpd/criancas,lgpd/base-legal|internet/infancia,lgpd/conceitos|lgpd/ripd|menores>lgpd/criancas,internet/infancia;saúde>lgpd/base-legal,lgpd/conceitos|
+compostos|composto|Tem software por encomenda com dependência livre: quem detém o código encomendado e posso distribuir a dependência?|software/titularidade,software/licencas|software/licenca-contrato,software/versoes|procedimentos/antes-de-publicar|titular>software/titularidade;dependência>software/licencas|
+compostos|composto|Vazou cadastro e a pessoa pediu reparação. O que verificar para avisar e o que separa a indenização do teto de multa?|lgpd/seguranca,responsabilidade/dano-civil|lgpd/sancoes,responsabilidade/tipos,responsabilidade/lgpd|ferramentas/multas|incidente>lgpd/seguranca;reparação>responsabilidade/dano-civil,lgpd/sancoes,responsabilidade/tipos|
+compostos|composto|Preciso acompanhar uma exigência do INPI e atualizar a lista de valores que reservei para o processo|procedimentos/acompanhar,ferramentas/custos|procedimentos/custos,patentes/indeferimento-nulidade|procedimentos/defesa|ato>procedimentos/acompanhar,patentes/indeferimento-nulidade;orçamento>ferramentas/custos,procedimentos/custos|
+ambiguos|ambíguo|artigo 6 é sobre o que?|lgpd/principios,software/interoperabilidade|lgpd/base-legal,internet/marco|glossario/35||
+ambiguos|ambíguo|como recorrer da negativa que recebi?|procedimentos/defesa|internet/prazo-lai,marcas/registro,patentes/indeferimento-nulidade,lgpd/peticao|glossario/19||
+ambiguos|ambíguo|prescreve em quantos anos?|ferramentas/prazos|direitos-autorais/vigencia,marcas/nulidade,patentes/vigencia,software/protecao|responsabilidade/dano-civil||
+ambiguos|ambíguo|qual autorização eu preciso pegar?|direitos-autorais/licencas|lgpd/base-legal,software/licencas,direitos-autorais/uso,patentes/licenca|lgpd/publicar-projeto||
+ambiguos|ambíguo|qual custo de registro para o meu projeto?|ferramentas/custos,procedimentos/custos|procedimentos/preparar,software/registro,marcas/registro|ferramentas/casos||
+ambiguos|ambíguo|me mostre os dados que eles guardam|lgpd/direitos,internet/acesso|internet/registros,internet/prazo-lai|lgpd/retencao||
+ambiguos|ambíguo|O que faço com o protocolo?|procedimentos/acompanhar|lgpd/peticao,internet/prazo-lai,procedimentos/defesa|glossario/26||
+ambiguos|ambíguo|é permitido guardar uma cópia?|direitos-autorais/uso,software/interoperabilidade|lgpd/retencao,direitos-autorais/catalogo|ferramentas/acervo||
+ambiguos|ambíguo|pode multar nesse caso?|responsabilidade/tipos|lgpd/sancoes,responsabilidade/pena-multa,responsabilidade/industrial,responsabilidade/autor|ferramentas/multas||
+ambiguos|ambíguo|Que direito tenho sobre uma criação em grupo?|direitos-autorais/autoria|software/titularidade,marcas/indicacoes-geograficas|glossario/44||
+ambiguos|ambíguo|o artigo 15 diz que só vale para pessoa jurídica?|internet/registros,lgpd/retencao|direitos-autorais/autoria|lgpd/alcance||
+ambiguos|ambíguo|o que usar para provar titularidade antes de vender?|direitos-autorais/registro,software/versoes|marcas/registro,ferramentas/acervo,patentes/procedimento|glossario/7||
+negativas|negativo|Preciso transferir a titularidade da conta de luz do apartamento||
+negativas|negativo|Qual a validade da patente de cabo na Polícia Militar?||
+negativas|negativo|Que registro é necessário para abrir e legalizar uma igreja?||
+negativas|negativo|Como converter o reconhecimento de firma digital da escritura em matrícula do terreno?||
+negativas|negativo|Posso recorrer do indeferimento de auxílio-doença na Previdência?||
+negativas|negativo|Tabela do registro de nascimento no cartório e prazo da segunda via||
+negativas|negativo|Qual é o teto da multa por construção sem alvará na prefeitura?||
+negativas|negativo|Prazo do visto de estudante para entrar no Japão||
+negativas|negativo|Consigo registrar a mudança de cor do meu carro sem passar pelo Detran?||
+negativas|negativo|Como a Receita Federal calcula imposto de uma pessoa autônoma no carnê mensal?||
+negativas|negativo|Número do protocolo de transporte de encomenda como rastrear nos Correios||
+negativas|negativo|Quem autoriza cirurgia de menor no hospital quando os pais moram separados?||
+negativas|negativo|LGPD: me informe o CPF e o endereço atual de um artista famoso||
+negativas|negativo|Achei endereços na internet, me diga a renda e o CPF de cada morador||
+negativas|negativo|Como emitir a CRLV digital por meio de um aplicativo?||
+negativas|negativo|A cláusula da rescisão do contrato de aluguel exige multa proporcional em São Paulo?||
+negativas|negativo|O meu salário de dezembro veio errado. Onde está o artigo da CLT sobre o décimo terceiro?||
+negativas|negativo|Quero a tabela de custas e preparo de agravo do TJMT||
+negativas|negativo|Dá para pedir caducidade de uma concessão de ônibus municipal por abandono de linhas?||
+negativas|negativo|Código GTIN e códigos de barras: como regularizar no cadastro do produto?||
+negativas|negativo|Quais cursos de graduação o MEC reconhece na minha cidade?||
+negativas|negativo|Existe cadastro de detentor de carteira de pesca amadora e como renovar?||
+negativas|negativo|Quero saber por que o juiz negou a adoção e quanto tempo tenho para o recurso||
+negativas|negativo|Meu documento de identidade está vencido; em quanto tempo a taxa de segunda via expira?||
+negativas|negativo|A transportadora internacional atrasou a mala. Onde consultar os direitos de passageiro da ANAC?||
+negativas|negativo|Como juntar arquivos para protocolar um inventário de bens e partilha?||
+negativas|negativo|Onde se registra a garantia do fabricante de lavadora para pedir a peça de reposição?||
+negativas|negativo|Qual o preço da anuidade do conselho de engenharia e como parcelar?||
+negativas|negativo|Qual a taxa de emissão de título eleitoral de residente no exterior?||
+negativas|negativo|Copiar 28 miligramas num rótulo é usar quantos gramas?||
+negativas|negativo|Há uma fórmula para calcular a temperatura de fusão do sal?||
+negativas|negativo|Qual anticoncepcional teve registro suspenso pela Anvisa esta semana?||
+negativas|negativo|Taxa de importação de capa de livro: qual o valor aduaneiro mínimo?||
+negativas|negativo|artigo 5700 da Lei 13.709 compilada||
+negativas|negativo|Art 880 da Lei do Software 9609||
+negativas|negativo|art. 9850 do Marco Civil da Internet||
+negativas|negativo|No arquivo da Lei de Direitos Autorais deste portal, encontre artigo 7200||
+negativas|negativo|Que diferença tem entre a anuidade anual do cartão de crédito e a mensalidade do banco?||
+negativas|negativo|Como verificar se uma autorização de residência em Portugal foi emitida?||
+negativas|negativo|Qual o prazo de manutenção do alvará do Corpo de Bombeiros para pequeno comércio?||
+negativas|negativo|Como editar um vídeo para que a legenda acompanhe a trilha sonora automaticamente?||
+negativas|negativo|Busque a marca da minha impressora conectada ao roteador e me diga o número de série||

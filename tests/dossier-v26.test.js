@@ -1,0 +1,30 @@
+'use strict';
+const assert=require('node:assert/strict');
+global.window=global;
+require('../data/knowledge.js');
+require('../assets/workspace.js');
+const K=KNOWLEDGE,W=RightsWorkspace;
+const base={id:'d-ficticio',name:'Exercício',desc:'',kind:'Site editorial e educacional',access:'Público',economic:'Gratuito',stage:'Planejamento',features:[],completed:[]};
+const subject='lgpd/direitos';
+const asset=W.asset({id:'xexercicio',label:'Site fictício',track:'data',record:'unknown',event:'unknown',owner:'unknown',permission:'unknown',document:'',date:''});
+const linked={...base,objects:[asset],subjects:[subject,subject],readingAssets:{[subject]:asset.id}};
+const valid=W.dossier(linked);
+assert.deepEqual(valid.subjects,[subject]);
+assert.deepEqual(valid.readingAssets,{[subject]:asset.id});
+assert.equal(W.dossier({...linked,readingAssets:{}}).readingAssets,undefined);
+assert.equal(W.dossier({...base,subjects:[subject]}).readingAssets,undefined);
+assert.throws(()=>W.dossier({...linked,objects:[]}),/não consta no dossiê/);
+assert.throws(()=>W.dossier({...linked,readingAssets:{'lgpd/seguranca':asset.id}}),/não consta no dossiê/);
+async function main(){
+ const sealed=await W.seal({format:'lei-direta-dossie',schemaVersion:4,...valid});
+ const result=await W.parseVerified(sealed,K);
+ assert.equal(result.verified,true);
+ assert.deepEqual(result.validated.dossiers,[valid]);
+ const old={...linked};delete old.readingAssets;
+ const oldResult=await W.parseVerified(await W.seal({format:'lei-direta-dossie',schemaVersion:4,...old}),K);
+ assert.equal(oldResult.validated.dossiers[0].readingAssets,undefined);
+ let broken=JSON.parse(sealed);broken.readingAssets[subject]='xoutro';
+ await assert.rejects(W.parseVerified(JSON.stringify(broken),K));
+ console.log('OK: vínculo explícito leitura–ativo, deduplicação, migração do backup anterior e restauração selada.');
+}
+main().catch(e=>{console.error(e);process.exitCode=1;});

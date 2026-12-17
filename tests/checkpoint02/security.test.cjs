@@ -1,0 +1,6 @@
+'use strict';
+const a=require('node:assert/strict');global.window=global;require('../../data/search.js');require('../../assets/search.js');const L=LocalSearch;
+const bad=['Qual foi o despacho publicado hoje no meu pedido de desenho industrial?','Consulte se já saiu decisão para meu processo de patente','Descubra o e-mail particular da autora da fotografia que registrei.'];
+for(const q of bad){for(const lane of ['hybrid','v25']){const p=L.plan(q,lane);a.equal(p.aspects[0].state,'unavailable',q);a.equal(p.records.length,0,q);}a.equal(L.search(q).length,0,q);a.equal(L.suggest(q).length,0,q);const r=L.plan(q,{review:[{text:q,context:''}]});a.equal(r.aspects[0].state,'unavailable',q);a.equal(r.records.length,0,q);}
+for(const q of ['Onde posso acompanhar o despacho do meu pedido de desenho industrial?','Como solicitar acesso aos dados que a loja guarda sobre mim?'])a.ok(L.search(q).length,q);
+const m=L.plan('Como comprovar autoria do software? Também confira se meu pedido no INPI foi concedido ontem.');a.deepEqual(m.aspects.map(x=>x.state),['supported','unavailable']);a.equal(m.aspects[1].records.length,0);console.log('3 contrastes factuais, 2 educacionais e 1 mista; busca, sugestão, revisão, comparação: OK');

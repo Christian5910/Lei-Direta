@@ -1,0 +1,26 @@
+Multa, pena e indenização
+Uma multa administrativa, uma pena criminal e uma indenização têm finalidades e regras diferentes. Identifique qual regime está em discussão antes de calcular valores.
+Exemplo: Um incidente pode entrar em fiscalização e, separadamente, dar origem a pedido de reparação. O teto da sanção não indica o valor que uma pessoa afetada poderia receber.
+
+Termos: Dosimetria: Aplicação dos critérios que definem a medida de uma sanção. A dosimetria administrativa da ANPD segue regras diferentes da pena criminal.
+
+Na LGPD, a ANPD pode aplicar sanções administrativas no procedimento do art. 52. A reparação do art. 42 segue critérios próprios. No processo penal, a pena depende do enquadramento e das circunstâncias examinadas pela autoridade judicial. Se a lei prevê multa penal, o Código Penal estabelece regras de quantidade e valor de dias-multa.
+
+Classifique cada número que aparece na pesquisa. Um percentual máximo pode ser teto. Um intervalo de anos pode ser a faixa prevista para uma conduta, sem fixar a pena. Um valor de dano precisa de exame do caso e de provas. Somar números dessas três categorias não revela quanto alguém deve.
+
+Imagine que um cadastro de clientes seja exposto. A autoridade pode examinar obrigações da LGPD e as sanções administrativas cabíveis. Uma pessoa que sofreu dano pode questionar a reparação por outra via, com análise do dano e de sua ligação com o tratamento. Dias-multa só entram se houver hipótese penal aplicável e decisão correspondente. Registre cada apuração com seu fundamento, órgão e situação. O teto da multa administrativa não indica quanto alguém receberá nem quanto será efetivamente cobrado.
+
+Referências cadastradas (não confirmam vigência):
+Lei 13.709/2018 · LGPD | art. 42  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 52  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Decreto-lei 2.848/1940 · Código Penal | art. 49  | https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm
+Lei 10.406/2002 · Código Civil | art. 927  | https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm
+Decreto-lei 2.848/1940 · Código Penal | art. 68  | https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm
+Câmara dos Deputados: Lei 13.709/2018 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
+Lei 13.709/2018 · LGPD | art. 43  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 42 reparação de dano decorrente do tratamento | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 43 hipóteses de exclusão | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 52 caput, II e § 1º | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 10.406/2002 · Código Civil | art. 927 dever de reparar | https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm
+Decreto-lei 2.848/1940 · Código Penal | art. 49 dias-multa | https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

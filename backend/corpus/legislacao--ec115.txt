@@ -1,0 +1,17 @@
+EC 115/2022 · Proteção de dados
+A Constituição passou a reconhecer expressamente a proteção de dados pessoais como direito fundamental, inclusive em meios digitais.
+Direito fundamental: A emenda acrescentou o inciso LXXIX ao art. 5º da Constituição.
+Por que a Constituição importa: O reconhecimento constitucional da proteção de dados reforça sua condição de direito fundamental, inclusive nos meios digitais. A LGPD detalha deveres e direitos relacionados ao tratamento. Para entender uma operação concreta, consulte as duas normas e a regulamentação aplicável.
+Exemplo de estudo: Ao planejar um cadastro, trate a privacidade como um direito da pessoa, não como um benefício opcional do serviço.
+Limites: A emenda não substitui as regras específicas da LGPD; a extensão de cada dever deve ser conferida na lei.
+Conferência documental do recorte indicado; revisão jurídica independente e integral pendente. Data do recorte: 2026-12-17
+
+extração local preliminar
+Não há explicação específica no acervo. Consulte a fonte oficial.
+Norma relacionada: Lei 13.709/2018 · LGPD — Regulamentação da proteção de dados pessoais | /legislacao/lgpd/index.html
+
+Referências cadastradas (não confirmam vigência):
+EC 115/2022 · Proteção de dados | art.   | https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc115.htm
+EC 115/2022 · Proteção de dados | art. 1  | https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc115.htm
+Lei 13.709/2018 · LGPD | art.   | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

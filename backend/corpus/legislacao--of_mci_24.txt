@@ -1,0 +1,17 @@
+Lei 12.965/2014 · Texto atualizado na Câmara
+O Marco Civil da Internet estabelece princípios, direitos e deveres para o uso da internet no Brasil. Ele aborda privacidade, registros de conexão e de acesso a aplicações, neutralidade de rede e responsabilidade de provedores. Para compreender a obrigação de um site ou aplicativo, identifique o serviço prestado e o tipo de informação ou conteúdo envolvido. A interpretação da responsabilidade por conteúdo de terceiros também exige observar decisões do STF e regulamentos posteriores.
+Direitos de quem usa a internet: A lei protege a privacidade e o sigilo das comunicações nos termos legais e prevê informação clara sobre o tratamento de dados.
+Registros não são todos iguais: Os registros de conexão e de acesso a aplicações têm regimes distintos. A guarda de registros de acesso prevista no art. 15 se aplica às condições descritas nele, e não indistintamente a todo site.
+Privacidade e registros de acesso: A guarda de registros e a divulgação de dados são questões diferentes. O Marco Civil estabelece regras para registros de conexão e de acesso a aplicações, além de requisitos para sua disponibilização. Confira a modalidade do serviço e as condições de cada dispositivo.
+Exemplo de estudo: Uma plataforma deve informar como trata dados e avaliar quais registros a lei exige que mantenha.
+Limites: A responsabilidade por conteúdo de terceiros exige a leitura da legislação e da jurisprudência aplicável, inclusive decisões posteriores do STF. Este resumo não determina responsabilidade.
+Conferência documental do recorte indicado; revisão jurídica independente e integral pendente. Data do recorte: 2026-12-17
+
+lei consolidada; jurisprudência em fonte separada
+Registros de conexão e de acesso a aplicações: O Marco Civil distingue registros da conexão à internet dos registros de acesso a uma aplicação. Identifique o serviço e o tipo de registro antes de aplicar um prazo.
+Norma relacionada: Lei 13.709/2018 · LGPD — Proteção de dados no ambiente digital | /legislacao/lgpd/index.html
+Norma relacionada: Lei 15.211/2025 · ECA Digital — Proteção de menores online | /legislacao/ecad/index.html
+
+Referências cadastradas (não confirmam vigência):
+Lei 12.965/2014 · Texto atualizado na Câmara | art.   | https://www2.camara.leg.br/legin/fed/lei/2014/lei-12965-23-abril-2014-778630-normaatualizada-pl.html
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

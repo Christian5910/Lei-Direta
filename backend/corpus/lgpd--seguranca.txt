@@ -1,0 +1,35 @@
+Segurança e resposta a incidentes
+Contenha o incidente, registre quando o controlador soube que dados pessoais foram afetados e avalie se há risco ou dano relevante para as pessoas.
+Exemplo: Se uma planilha de estudantes ficou pública, restrinja o acesso e preserve os registros sem republicá-la. Anote quais dados foram expostos e para quem estavam visíveis; esses fatos orientam a avaliação do controlador.
+
+Termos: Incidente de segurança: Evento adverso confirmado que compromete propriedades de segurança de dados pessoais, como sua confidencialidade, integridade, disponibilidade ou autenticidade.
+Registre quando soube que o incidente afetou dados pessoais, as categorias envolvidas, o alcance conhecido e as ações imediatas.
+Avalie se há risco ou dano relevante usando os critérios do art. 5º do regulamento. Se a comunicação for devida, confira separadamente o canal da ANPD e o aviso aos titulares (arts. 6º e 9º).
+Preserve o registro do incidente, mesmo quando não houver comunicação, nos termos e pelo prazo do art. 10 da resolução.
+A LGPD exige medidas técnicas e administrativas de segurança. A Resolução 15/2024 usa critérios para caracterizar risco ou dano relevante: considere o possível impacto significativo sobre interesses e direitos e verifique as categorias e circunstâncias do art. 5º. A norma inclui, por exemplo, dados sensíveis, financeiros e de autenticação.
+
+Quando cabe comunicar, o controlador informa à ANPD e aos titulares. A regra geral é de três dias úteis do conhecimento pelo controlador de que o incidente afetou dados pessoais. Confira exigências setoriais, condições aplicáveis a agentes de pequeno porte e o marco de cada comunicação. O art. 10 exige registro também dos incidentes não comunicados e guarda mínima de cinco anos a partir do registro, ressalvado prazo maior aplicável.
+
+O critério de comunicação combina duas perguntas: o incidente pode afetar significativamente interesses e direitos fundamentais, e envolve ao menos uma das categorias ou circunstâncias do art. 5º? A lista inclui dados de autenticação, financeiros, sensíveis, de menores ou idosos, protegidos por sigilo, e dados em larga escala. Uma exposição possível não basta para decidir sem examinar os fatos. Quando o dever se aplica, conte a regra geral de três dias úteis do conhecimento pelo controlador de que o incidente afetou dados pessoais, ressalvados prazos específicos. Anote esse marco e avalie separadamente o aviso à ANPD e aos titulares.
+
+Se ainda faltarem informações no aviso à ANPD, o regulamento prevê complementação fundamentada em até 20 dias úteis, contados da comunicação inicial, na regra geral. Isso não prorroga automaticamente o envio inicial. Prepare o aviso aos titulares em linguagem simples. Quando for possível identificá-los, comunique de forma direta e individualizada, conforme a resolução. Registre também a decisão de não comunicar quando for o caso: o art. 10 prevê registro de incidentes, inclusive dos não comunicados, com guarda mínima de cinco anos a partir do registro, salvo prazo maior aplicável. Para entidades do art. 23 da LGPD, consulte a regra própria do § 2º sobre documentos de guarda permanente.
+
+Referências cadastradas (não confirmam vigência):
+Lei 13.709/2018 · LGPD | art. 46  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 48  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Resolução CD/ANPD 15/2024 · Comunicação de incidentes | art. 5  | https://bibliotecadigital.mj.gov.br/bitstream/1/12879/2/RES_ANPD_2024_15.html
+Resolução CD/ANPD 15/2024 · Comunicação de incidentes | art. 6  | https://bibliotecadigital.mj.gov.br/bitstream/1/12879/2/RES_ANPD_2024_15.html
+Resolução CD/ANPD 15/2024 · Comunicação de incidentes | art. 9  | https://bibliotecadigital.mj.gov.br/bitstream/1/12879/2/RES_ANPD_2024_15.html
+Resolução CD/ANPD 15/2024 · Comunicação de incidentes | art. 10  | https://bibliotecadigital.mj.gov.br/bitstream/1/12879/2/RES_ANPD_2024_15.html
+ANPD · Comunicação de incidente de segurança | art.   | https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis
+ANPD: segurança para agentes de pequeno porte | art.   | https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte
+Câmara dos Deputados: Lei 13.709/2018 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
+Lei 13.709/2018 · LGPD | art. 48 caput e § 1º | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Resolução CD/ANPD 15/2024 · Comunicação de incidentes | art. 5 regulamento anexo, caput, incisos I a VI e § 1º | https://bibliotecadigital.mj.gov.br/bitstream/1/12879/2/RES_ANPD_2024_15.html
+Resolução CD/ANPD 15/2024 · Comunicação de incidentes | art. 6 regulamento anexo | https://bibliotecadigital.mj.gov.br/bitstream/1/12879/2/RES_ANPD_2024_15.html
+Resolução CD/ANPD 15/2024 · Comunicação de incidentes | art. 9 regulamento anexo | https://bibliotecadigital.mj.gov.br/bitstream/1/12879/2/RES_ANPD_2024_15.html
+Resolução CD/ANPD 15/2024 · Comunicação de incidentes | art. 10 regulamento anexo | https://bibliotecadigital.mj.gov.br/bitstream/1/12879/2/RES_ANPD_2024_15.html
+Resolução CD/ANPD 15/2024 · Comunicação de incidentes | art. 6 regulamento anexo, § 3º | https://bibliotecadigital.mj.gov.br/bitstream/1/12879/2/RES_ANPD_2024_15.html
+Resolução CD/ANPD 15/2024 · Comunicação de incidentes | art. 9 regulamento anexo, §§ 1º a 4º | https://bibliotecadigital.mj.gov.br/bitstream/1/12879/2/RES_ANPD_2024_15.html
+Resolução CD/ANPD 15/2024 · Comunicação de incidentes | art. 10 regulamento anexo, caput e § 2º | https://bibliotecadigital.mj.gov.br/bitstream/1/12879/2/RES_ANPD_2024_15.html
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

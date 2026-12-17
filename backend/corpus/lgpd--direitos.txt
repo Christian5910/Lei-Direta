@@ -1,0 +1,34 @@
+Direitos do titular e como fazer um pedido
+Você pode pedir acesso ou correção de dados, confirmar se eles são usados e exercer outros direitos da LGPD. Comece pelo canal do controlador.
+Exemplo: Para corrigir um e-mail antigo, indique qual serviço e qual informação estão errados. Guarde a data do pedido e a resposta para retomar o atendimento se a correção não aparecer.
+
+Termos: Titular de dados: Pessoa natural a quem a informação pessoal se refere. Um aluno é titular dos dados sobre sua matrícula; a escola pode ser a controladora do cadastro.
+Bloqueio: Suspensão temporária de operações de tratamento, mantendo o dado ou a base sob guarda nas condições da LGPD.
+Portabilidade: Transferência de dados a outro fornecedor mediante pedido expresso, nos termos da regulamentação e com os limites do art. 18 da LGPD.
+Especifique o dado e o que quer pedir. Procure o canal de privacidade.
+Guarde a data, o protocolo e a resposta.
+Se o pedido não for atendido, abra o guia de petição para verificar o próximo passo.
+O art. 18 também prevê informação sobre compartilhamento e sobre as consequências de não consentir, revogação do consentimento e portabilidade nas condições regulamentares, observado o segredo comercial e industrial. A eliminação tem hipóteses diferentes: o inciso IV trata de dados desnecessários, excessivos ou tratados em desconformidade; o VI trata dos tratados com consentimento, ressalvada a conservação do art. 16.
+
+Na confirmação e no acesso, o art. 19 prevê resposta imediata em formato simplificado ou declaração clara e completa em até 15 dias do requerimento. A declaração inclui finalidades, origem e critérios, observados os segredos comercial e industrial. Esse prazo não é uma regra geral para todo pedido. Identifique o dado e peça protocolo, sem anexar documentos que não sejam necessários.
+
+Procure o canal do controlador e diga qual dado está incompleto, inexato ou desatualizado. Se a data de nascimento está errada, informe onde está o erro e consulte a forma de confirmar sua identidade sem enviar dados que o canal não pediu. O titular ou representante legal pode fazer o requerimento expresso, sem custo. Quando a medida não puder ser tomada imediatamente, o art. 18, § 4º, prevê resposta com a razão de fato ou de direito, ou indicação do agente quando cabível. Se houve compartilhamento, o § 6º trata da comunicação da correção aos demais agentes, salvo impossibilidade comprovada ou esforço desproporcional.
+
+Na confirmação de tratamento e no acesso a dados, a resposta simplificada é imediata na regra geral; a declaração completa tem prazo de até 15 dias do pedido. Ela inclui origem, critérios e finalidade, com a ressalva dos segredos comercial e industrial. Isso não fixa 15 dias para qualquer direito. O regulamento de pequeno porte diferencia a declaração clara e completa e a forma simplificada; antes de contar prazo em dobro, confirme o enquadramento do agente e a hipótese do art. 14 da Resolução 2/2022.
+
+Referências cadastradas (não confirmam vigência):
+Lei 13.709/2018 · LGPD | art. 16  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 18  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 19  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+ANPD · Direitos dos titulares | art.   | https://www.gov.br/anpd/pt-br/assuntos/titular-de-dados-1/direito-dos-titulares
+Lei 13.709/2018 · LGPD | art. 20  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Câmara dos Deputados: Lei 13.709/2018 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
+Resolução CD/ANPD 2/2022 · Agentes de pequeno porte | art. 14  | https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022
+Resolução CD/ANPD 2/2022 · Agentes de pequeno porte | art. 15  | https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022
+Lei 13.709/2018 · LGPD | art. 18 III e §§ 3º a 6º | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+ANPD · Direitos dos titulares | art.  Direitos dos titulares | https://www.gov.br/anpd/pt-br/assuntos/titular-de-dados-1/direito-dos-titulares
+Lei 13.709/2018 · LGPD | art. 19 caput, I e II e §§ 1º e 2º | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 18 § 5º | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Resolução CD/ANPD 2/2022 · Agentes de pequeno porte | art. 14 inciso III | https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022
+Resolução CD/ANPD 2/2022 · Agentes de pequeno porte | art. 15 declaração simplificada | https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

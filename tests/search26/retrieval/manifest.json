@@ -1,0 +1,30 @@
+{
+  "benchmarkResultsEquivalent": true,
+  "corpus": "61ad8719bce006f433c17140539ee7f91d55ab06ed1d092aa869cdee76dfe57f",
+  "counts": {
+    "known162": {
+      "fixtures": 162,
+      "negatives": 43,
+      "positive": 88
+    },
+    "known209": {
+      "fixtures": 209,
+      "negatives": 47,
+      "positive": 118
+    },
+    "known225": {
+      "fixtures": 225,
+      "negatives": 42,
+      "positive": 171
+    }
+  },
+  "files": {
+    "benchmark-alpha-verified-denominators.json.gz": "d14f8bde5dade92360459b0d4d9886967e0af83f95a78d0bf055e1bdc0224d14",
+    "benchmark-fast.json.gz": "a237c5723ff86cc5957f5f3c6e60ed48285ba258074cecb127601d4e6378176a",
+    "benchmark-v24-control.json.gz": "65d1de0e59534a4df7cb085d830077ec8393768db56782e82dadecc6761e93d2",
+    "benchmark-v26.json.gz": "a4fdabb491c7aae0ffe87e15cbf54c4f800c636ad3b5962705e2fffcd21f9810",
+    "search-evidence-fast.js": "a066cddfa2e21d3567a69d0357873b84fc5f5f23a9c9eb6555c1d5f97bbb4ea4",
+    "search-evidence-v26.js": "5df3bb32db27a7b41e36e2050606f8c796791f42a2bd99dfcd92c40aefdd84fd"
+  },
+  "runtime": "v24.24.0 linux x64"
+}

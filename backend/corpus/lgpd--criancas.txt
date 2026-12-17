@@ -1,0 +1,21 @@
+Dados de crianças e adolescentes
+Em qualquer tratamento de dados de crianças ou adolescentes, avalie o que atende ao melhor interesse deles. A finalidade e os riscos mudam conforme os dados e a idade.
+Exemplo: Um site com exercícios que funcionam sem conta pode deixar a criação de perfil para quando o aluno realmente precisar salvar o progresso em outro aparelho. Antes de ativar isso, a equipe revê o que precisaria passar ao servidor.
+
+
+O Enunciado CD/ANPD 1/2023 admite as bases dos arts. 7º e 11, conforme o tipo de dado, desde que o melhor interesse prevaleça. Se a hipótese escolhida para tratar dados de criança for consentimento, o art. 14, § 1º, exige consentimento específico e em destaque de pelo menos um dos pais ou do responsável legal. Confira as demais hipóteses e condições do artigo.
+
+O art. 14 também exige que as informações sobre tratamento sejam simples, claras e acessíveis. Em um produto digital, verifique separadamente o escopo do ECA Digital. Um aviso escrito para adultos não explica a uma criança por que certa informação é pedida nem como pedir ajuda.
+
+Compare a função com uma alternativa que trate menos dados. Num jogo de palavras, permitir que uma criança pratique sem preencher perfil reduz a coleta. A participação em jogos, aplicativos ou outras atividades não pode ser condicionada a fornecer dados além dos estritamente necessários, nos termos do art. 14, § 4º. O § 3º prevê situações restritas de coleta sem consentimento para contato com responsáveis ou para proteção, com condições de uso, guarda e repasse. Se o serviço estiver no alcance do ECA Digital, examine seus deveres em separado.
+
+Referências cadastradas (não confirmam vigência):
+Lei 13.709/2018 · LGPD | art. 14  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Enunciado CD/ANPD 1/2023 · Crianças e adolescentes | art.   | https://bibliotecadigital.mj.gov.br/bitstream/1/10215/2/Enunciado_ANPD_2023_1.html
+Lei 15.211/2025 · ECA Digital | art. 1  | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm
+ANPD · Escopo e obrigações gerais do ECA Digital | art.   | https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-que-esclarece-quem-deve-cumprir-e-quais-sao-as-responsabilidades-das-plataformas-na-protecao-de-criancas-e-adolescentes
+Câmara dos Deputados: Lei 13.709/2018 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
+Lei 13.709/2018 · LGPD | art. 14 caput e §§ 1º, 3º, 4º e 6º | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Enunciado CD/ANPD 1/2023 · Crianças e adolescentes | art.  Enunciado nº 1/2023 | https://bibliotecadigital.mj.gov.br/bitstream/1/10215/2/Enunciado_ANPD_2023_1.html
+Lei 15.211/2025 · ECA Digital | art. 1 alcance do estatuto | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

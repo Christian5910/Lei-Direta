@@ -1,0 +1,33 @@
+Programas de computador
+Descubra como a lei protege o código. Confira o vínculo com clientes e colaboradores, as permissões das dependências e os documentos de cada versão.
+Proteção autoral e prazo do software: O código tem proteção autoral específica, mesmo sem registro. Dois programas podem realizar a mesma tarefa de formas independentes.
+Software no trabalho, por encomenda e em equipe: Para saber quem tem direitos sobre um programa, examine o vínculo, a tarefa contratada e os recursos que foram usados. Leia também o que as partes combinaram.
+Licenças de código, dependências e distribuição: Leia a licença da versão que vai copiar, modificar ou distribuir. Um repositório público permite ver o código; isso não concede por si só permissão para redistribuí-lo.
+Registro no INPI: e-Software e resumo digital: O INPI oferece registro eletrônico de programa de computador. A documentação fica sob guarda do titular; o pedido usa um resumo digital da versão.
+Uso sem licença e apuração de cópia do programa: Separe semelhança de funções, uso de um componente com licença e possível cópia não autorizada. Depois confira o que a Lei do Software prevê para aquele uso.
+Provas de versão e cadeia de titularidade: Guarde a versão que vendeu, distribuiu ou entregou. Ligue esse arquivo à data, à lista de colaboradores e aos documentos que permitem usá-lo.
+Licença de uso e transferência de tecnologia: Uma licença de uso permite utilizar o programa nas condições acordadas. Um contrato de transferência de tecnologia pode envolver documentação técnica e regras distintas.
+Cópias de segurança, citação e integração de software: O art. 6º da Lei do Software admite usos limitados, como uma cópia de salvaguarda de um exemplar adquirido legitimamente. Leia as condições de cada caso antes de usar o programa de outra pessoa.
+
+Referências cadastradas (não confirmam vigência):
+Lei 9.609/1998 · Software | art. 1  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 2  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 3  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.279/1996 · Propriedade industrial | art. 10  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Câmara · Lei nº 9.609/1998 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1998/lei-9609-19-fevereiro-1998-364738-normaatualizada-pl.html
+Câmara · Lei nº 9.279/1996 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1996/lei-9279-14-maio-1996-374644-normaatualizada-pl.html
+Lei 9.609/1998 · Software | art. 4  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 5  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 9  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 6  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.610/1998 · Direitos autorais | art. 31  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Câmara · Lei nº 9.610/1998 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1998/lei-9610-19-fevereiro-1998-365399-normaatualizada-pl.html
+INPI · Guia de software | art.   | https://www.gov.br/inpi/pt-br/servicos/programas-de-computador/guia-basico
+INPI · Solicitar o registro de programa de computador | art.   | https://www.gov.br/pt-br/servicos/solicitar-o-registro-de-programa-de-computador
+INPI · Perguntas frequentes sobre programas de computador | art.   | https://www.gov.br/inpi/pt-br/acesso-a-informacao/perguntas-frequentes/programas-de-computador
+Lei 9.609/1998 · Software | art. 12  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 14  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 11  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+INPI · Guia básico de contratos de tecnologia | art.   | https://www.gov.br/inpi/pt-br/servicos/contratos-de-tecnologia-e-de-franquia/guia-basico
+Lei 9.609/1998 · Software | art. 7  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

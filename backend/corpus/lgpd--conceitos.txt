@@ -1,0 +1,22 @@
+Dados pessoais e tratamento
+Dados pessoais são informações sobre uma pessoa que já foi identificada ou pode ser identificada. Coletar, consultar, guardar, compartilhar e apagar são formas de tratamento.
+Exemplo: A escola entrega ao professor uma planilha de notas com códigos e guarda a chave em outro arquivo. Restringir a chave ajuda a proteger os alunos. A escola ainda consegue identificar cada um deles.
+
+Termos: Dado sensível: Dado de uma das categorias do art. 5º, II, como saúde, origem racial ou étnica ou biometria vinculada a uma pessoa. Tem regras próprias de tratamento.
+Anonimização: Emprego de meios técnicos razoáveis e disponíveis para impedir a associação direta ou indireta à pessoa. Trocar o nome por um código reversível não basta.
+Dado anonimizado: Dado que não permite identificar o titular pelos meios técnicos razoáveis e disponíveis na ocasião, observadas as condições da LGPD.
+
+Uma lista de endereços de e-mail pode identificar pessoas mesmo sem uma coluna de nomes. O mesmo vale para informações que só identificam alguém quando cruzadas com outra base. Veja quem tem acesso aos dados, o que essa pessoa consegue cruzar e com que meios. Dados de saúde e biometria vinculada a uma pessoa estão entre os dados sensíveis do art. 5º, II. As hipóteses de tratamento para essa categoria estão no art. 11.
+
+Trocar nomes por códigos reduz a exposição, mas a informação continua identificável para quem pode refazer a ligação. O art. 12 leva em conta os meios técnicos próprios e os esforços razoáveis para reverter a anonimização. Num relatório por turma, até um número agregado pode revelar algo sobre alguém se o grupo for muito pequeno.
+
+Uma sequência de cliques associada sempre ao mesmo identificador pode ser informação sobre uma pessoa identificável. Um perfil derivado dessa sequência também pode ser dado pessoal se estiver ligado a uma pessoa identificada. Antes de chamar a base de anônima, veja se a equipe consegue recuperar a identidade usando outros arquivos ou meios razoavelmente disponíveis. Para dados sensíveis, confira as categorias do art. 5º, II: o cuidado exigido não depende apenas do campo se chamar “nome” ou “saúde”.
+
+Referências cadastradas (não confirmam vigência):
+Lei 13.709/2018 · LGPD | art. 5  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 11  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 12  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Câmara dos Deputados: Lei 13.709/2018 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
+Lei 13.709/2018 · LGPD | art. 5 I, II, III e XI | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 12 caput e §§ 1º e 2º | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

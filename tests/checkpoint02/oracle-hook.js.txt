@@ -1,0 +1,3 @@
+      oracle:(o,role,ids)=>{const cfg=config('hybrid'),d=literal(o);const rec=role.kind==='unavailable'||role.kind==='outside'||role.kind==='individual'?{scope:{mode:role.kind},records:[],ranked:[]}:recover(o,role,cfg,d,false);
+        if(Array.isArray(ids)&&!['unavailable','outside','individual'].includes(role.kind)){rec.records=ids.flatMap(id=>g.SEARCH_INDEX.records.filter(r=>r.id===id));rec.ranked=rec.records;if(rec.records.length&&!d)rec.scope={mode:'results'};}
+        return {recovered:rec.records.map(r=>R.group(r)),part:compose(o,role,rec,cfg,d,'',false)};},

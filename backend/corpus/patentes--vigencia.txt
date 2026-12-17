@@ -1,0 +1,27 @@
+Vigência, anuidades e extinção
+A patente de invenção tem prazo geral de 20 anos do depósito. Para modelo de utilidade, são 15 anos. Consulte o processo para saber se o título permanece vigente.
+Exemplo: Uma patente de invenção depositada em 2020 tem 2040 como referência do prazo geral. Se houve extinção antes disso, a situação do processo prevalece sobre a conta.
+
+
+O STF declarou inconstitucional o antigo parágrafo único do art. 40, que previa prazo mínimo a partir da concessão. A decisão modulou seus efeitos para títulos antigos. Há ressalvas, entre outras, para patentes com extensão ligadas a produtos e processos farmacêuticos e a equipamentos ou materiais de saúde. Consulte a ADI 5529 e o histórico do processo antes de usar essa regra em títulos antigos.
+
+Anuidades mantêm pedido ou patente e começam no terceiro ano do depósito. Não estendem o limite legal. O art. 78 prevê extinção também por causas como renúncia ou falta de pagamento, conforme a situação. Extinta a patente, seu objeto cai em domínio público, sem eliminar direitos distintos sobre o mesmo produto.
+
+O antigo prazo mínimo contado da concessão não serve para projetar a vigência de um pedido novo. Para título antigo que recebeu extensão, o STF adotou em regra efeito não retroativo para títulos já concedidos. Para ações propostas até 7 de abril de 2021 e patentes com extensão ligadas a produtos e processos farmacêuticos ou a equipamentos ou materiais de saúde, determinou efeito retroativo, resguardando efeitos concretos já produzidos nas condições da decisão. Abra a decisão e o histórico do título antes de concluir. Em separado, confira as anuidades e as publicações sobre a situação do processo: o não pagamento tem consequências diferentes antes e depois da concessão.
+
+Referências cadastradas (não confirmam vigência):
+Lei 9.279/1996 · Propriedade industrial | art. 40  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 78  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 84  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+INPI · Guia básico de patentes | art.   | https://www.gov.br/inpi/pt-br/servicos/patentes/guia-basico
+STF · ADI 5529, prazo de patentes | art.   | https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=5529
+INPI · Guia rápido de anuidades | art.   | https://www.gov.br/inpi/pt-br/servicos/patentes/novos-guias-rapidos/guia-rapido-de-anuidades
+Câmara · Lei nº 9.279/1996 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1996/lei-9279-14-maio-1996-374644-normaatualizada-pl.html
+Lei 9.279/1996 · Propriedade industrial | art. 86  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+STF · Modulação da ADI 5529 em patentes | art.   | https://noticias.stf.jus.br/postsnoticias/patentes-ja-concedidas-de-farmacos-e-equipamentos-de-saude-nao-terao-mais-prazo-estendido/
+Lei 9.279/1996 · Propriedade industrial | art. 40 caput e nota de inconstitucionalidade | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 78 IV e parágrafo único | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 84 caput e §§ 1º e 2º | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 86 arquivamento ou extinção | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+STF · Modulação da ADI 5529 em patentes | art.  modulação anunciada pelo STF: ações até 07/04/2021 e patentes de saúde nas condições descritas | https://noticias.stf.jus.br/postsnoticias/patentes-ja-concedidas-de-farmacos-e-equipamentos-de-saude-nao-terao-mais-prazo-estendido/
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

@@ -1,0 +1,42 @@
+Responsabilidade e consequências jurídicas
+Use esta página para distinguir sanção administrativa, pena e reparação. Aprenda a ler valores e faixas sem atribuir uma condenação a um caso de estudo.
+Multa, pena e indenização: Uma multa administrativa, uma pena criminal e uma indenização têm finalidades e regras diferentes. Identifique qual regime está em discussão antes de calcular valores.
+Teto da multa simples da LGPD: Na hipótese do art. 52, II, a multa simples tem teto de até 2% do faturamento elegível, limitado a R$ 50 milhões por infração.
+Edição sem autorização, responsabilidade civil e pena: O art. 103 da Lei de Direitos Autorais trata de edição sem autorização. A referência a 3.000 exemplares tem uma hipótese específica.
+Infrações industriais e lucros cessantes: Na infração de um direito industrial, o valor do registro não mede a reparação. O art. 210 estabelece critérios para lucros cessantes.
+Ato ilícito, dano e dever de reparar: Um pedido de reparação exige identificar o dano, a conduta e a ligação entre eles. As condições mudam conforme o regime que se aplica.
+Faixa penal e cálculo em dias-multa: A faixa penal publicada na lei indica limites da hipótese. Dias-multa são uma forma de calcular multa penal, distinta da indenização e da multa administrativa.
+
+Referências cadastradas (não confirmam vigência):
+Lei 13.709/2018 · LGPD | art. 42  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 52  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Decreto-lei 2.848/1940 · Código Penal | art. 49  | https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm
+Lei 10.406/2002 · Código Civil | art. 927  | https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm
+Decreto-lei 2.848/1940 · Código Penal | art. 68  | https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm
+Câmara dos Deputados: Lei 13.709/2018 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
+Lei 13.709/2018 · LGPD | art. 43  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Resolução CD/ANPD 4/2023 · Dosimetria | art.   | https://www.in.gov.br/web/dou/-/resolucao-cd/anpd-n-4-de-24-de-fevereiro-de-2023-466146077
+ANPD · Regulamentações | art.   | https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/
+Resolução CD/ANPD 4/2023 · Dosimetria, espelho oficial | art. 1  | https://bibliotecadigital.mj.gov.br/bitstream/1/9179/2/RES_ANPD_2023_4.html
+Lei 9.610/1998 · Direitos autorais | art. 102  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.610/1998 · Direitos autorais | art. 103  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Decreto-lei 2.848/1940 · Código Penal | art. 184  | https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm
+Lei 9.610/1998 · Direitos autorais | art. 105  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Câmara · Lei nº 9.610/1998 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1998/lei-9610-19-fevereiro-1998-365399-normaatualizada-pl.html
+Lei 9.610/1998 · Direitos autorais | art. 104  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.279/1996 · Propriedade industrial | art. 183  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 189  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 209  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 210  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 195  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Câmara · Lei nº 9.279/1996 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1996/lei-9279-14-maio-1996-374644-normaatualizada-pl.html
+Lei 10.406/2002 · Código Civil | art. 186  | https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm
+Lei 10.406/2002 · Código Civil | art. 187  | https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm
+Lei 13.709/2018 · LGPD | art. 45  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 10.406/2002 · Código Civil | art. 944  | https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm
+Lei 13.709/2018 · LGPD | art. 44  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Decreto-lei 2.848/1940 · Código Penal | art. 59  | https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm
+Decreto-lei 2.848/1940 · Código Penal | art. 60  | https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm
+TJPR · Calculadora de dosimetria penal | art.   | https://portal.tjpr.jus.br/e-mandado/calculadora/calculadora_dosimetria_penal/calculadora_dosimetria_penal.html
+Código Penal · Edição do Senado Federal | art.   | https://www2.senado.leg.br/bdsf/bitstream/handle/id/608973/Codigo_penal_6ed.pdf?isAllowed=y&sequence=1#page=26
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

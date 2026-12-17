@@ -1,0 +1,48 @@
+Lei 9.279/1996 · Propriedade industrial
+A Lei de Propriedade Industrial estabelece regras para marcas, patentes, desenhos industriais e outras formas de proteção. Cada modalidade protege um objeto diferente: a marca distingue produtos e serviços; a patente se refere a uma solução técnica; o desenho industrial pode proteger aspectos ornamentais. O INPI examina pedidos e administra registros e títulos. A mera apresentação de um pedido não confirma a concessão. Antes de pagar uma taxa, identifique a modalidade e confira seus requisitos, prazos e procedimentos.
+Marca e distintividade: Um sinal visual distintivo pode ser registrável, desde que não incida em proibição legal. Consulte os impedimentos e as classes pertinentes antes de preparar o pedido.
+Direitos sobre a marca: A propriedade é adquirida pelo registro validamente expedido. Há regras específicas, inclusive direito de precedência nas condições do art. 129.
+Patente de invenção: Novidade, atividade inventiva e aplicação industrial são requisitos cumulativos da patente de invenção. É preciso examinar também exclusões e procedimentos pertinentes.
+Escolher entre marca e patente: A marca distingue produtos ou serviços; a patente protege uma solução técnica que atende aos requisitos legais. Um aplicativo pode ter marca, código protegido por direito autoral e outros elementos distintos. Cada modalidade tem seu próprio procedimento.
+Do depósito à manutenção da patente: O depósito não significa concessão. Acompanhe a publicação, o exame e as exigências; confira também as anuidades. O prazo geral é contado do depósito, mas a situação concreta do título depende dos atos e decisões do processo.
+Exemplo de estudo: Um projeto digital pode ter nome e logotipo, código e uma possível solução técnica. Examine cada ativo separadamente em vez de pressupor que um único registro protege todo o projeto.
+Limites: Pedido protocolado não é concessão. Busca prévia, registro de marca e patenteabilidade têm requisitos e impedimentos próprios. A ferramenta não consulta disponibilidade nem prevê deferimento.
+Conferência documental dos dispositivos indicados; revisão jurídica independente pendente. Data do recorte: 2026-12-17
+
+extração local preliminar
+O que é uma patente?: Patente é o título concedido para proteger uma invenção ou um modelo de utilidade que atenda aos requisitos da lei. O depósito inicia o pedido; o INPI ainda precisa examiná-lo.
+Requisitos e o que não pode ser patenteado: Uma invenção exige novidade, atividade inventiva e aplicação industrial. O modelo de utilidade tem critérios próprios para objeto de uso prático ou parte dele.
+Pesquisa, depósito, publicação e exame: Pesquise soluções anteriores antes de depositar. O pedido segue etapas próprias de publicação, requerimento de exame, decisão e eventual concessão.
+Vigência, anuidades e extinção: A patente de invenção tem prazo geral de 20 anos do depósito. Para modelo de utilidade, são 15 anos. Consulte o processo para saber se o título permanece vigente.
+Licenciamento, cessão e infração: Licenciar uma patente autoriza usos definidos; ceder transfere direitos sobre o pedido ou a patente. Confira titular, reivindicações e situação do título.
+Antes de divulgar uma possível invenção: Uma página pública, uma demonstração ou uma apresentação pode revelar a solução e afetar a novidade. Planeje a divulgação antes de mostrar detalhes.
+Pedido de exame e anuidades: O exame verifica se o pedido pode ser concedido. A anuidade mantém o pedido ou título. Cada ato tem sua data e sua retribuição.
+Exigência, recurso e nulidade de patente: Uma exigência durante o exame, o indeferimento de um pedido e a discussão sobre uma patente já concedida pedem providências diferentes.
+Marca: o que o nome ou logotipo identifica: A marca identifica produtos ou serviços. Para pesquisar um nome ou logotipo, comece definindo o que ele vai distinguir.
+Pedido, oposição e recurso de marca: Siga o pedido pela Revista da Propriedade Industrial. Oposição, resposta à oposição e recurso acontecem em fases diferentes.
+Concessão, renovação e extinção de marca: O registro de marca dura dez anos da concessão e pode ser renovado por períodos iguais. Confira qual é a janela de renovação do seu processo.
+Desenho industrial: aparência e manutenção: O desenho industrial pode proteger a aparência ornamental de um produto. Uma forma que precisa ser daquele jeito para funcionar exige outra análise.
+Questionar um registro de marca já concedido: Para questionar uma marca já concedida, verifique se a dúvida é sobre a validade do registro ou sobre um uso que alguém está fazendo do sinal.
+Busca prévia e classificação de marca: Pesquise sinais semelhantes e descreva os produtos ou serviços que a marca vai identificar. A classe ajuda a organizar o pedido; ela não decide sozinha se há conflito.
+Indicação geográfica: procedência e origem: Indicação geográfica distingue a origem de um produto ou serviço. Não é a marca de uma única empresa nem um selo para qualquer produto de uma região.
+Proteção autoral e prazo do software: O código tem proteção autoral específica, mesmo sem registro. Dois programas podem realizar a mesma tarefa de formas independentes.
+Antes de registrar: Liste o que seu projeto tem: nome, código, textos, imagens, produto ou solução técnica. Descubra quem detém os direitos de cada item antes de escolher um serviço.
+Acompanhar decisões e prazos oficiais: Acompanhe o processo pelo número oficial. Quando aparecer uma decisão, localize a publicação e o despacho que definem o próximo ato.
+Defesa: primeiro identifique o problema: Primeiro descubra o que quer discutir: um pedido em tramitação, uma decisão do órgão, a validade de um título concedido ou possível uso indevido.
+Averbação e registro de contratos no INPI: Identifique se o acordo permite usar uma marca ou patente, transfere direitos ou envolve transferência de tecnologia. Cada objeto pode exigir procedimento próprio.
+Infrações industriais e lucros cessantes: Na infração de um direito industrial, o valor do registro não mede a reparação. O art. 210 estabelece critérios para lucros cessantes.
+Norma relacionada: Lei 9.610/1998 · Direitos autorais — Proteções diferentes para criação e sinais distintivos | /legislacao/autor/index.html
+Norma relacionada: Lei 9.609/1998 · Software — Proteção do código e limites da patenteabilidade | /legislacao/soft/index.html
+
+Referências cadastradas (não confirmam vigência):
+Lei 9.279/1996 · Propriedade industrial | art.   | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 122  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 124  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 129  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 8  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 33  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 40  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 84  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.610/1998 · Direitos autorais | art.   | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.609/1998 · Software | art.   | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

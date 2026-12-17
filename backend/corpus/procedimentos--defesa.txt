@@ -1,0 +1,29 @@
+Defesa: primeiro identifique o problema
+Primeiro descubra o que quer discutir: um pedido em tramitação, uma decisão do órgão, a validade de um título concedido ou possível uso indevido.
+Exemplo: Se um terceiro se opõe ao nome do projeto, a equipe confere o procedimento de marca. Se o problema é um manual redistribuído sem permissão, ela examina autoria, licença e as medidas da Lei de Direitos Autorais.
+
+Termos: Recurso: Forma de pedir revisão de uma decisão quando a regra admite. No INPI, confira o tipo de decisão e o prazo do serviço.
+
+Oposição e recurso são atos em fases diferentes. Nulidade examina um título já concedido nas condições da lei. Por outro lado, uma alegação de cópia, uso sem licença ou violação de patente exige identificar titularidade, uso e prova. A via pode envolver canal de plataforma, negociação ou medidas judiciais, conforme os fatos e o direito invocado.
+
+Guarde a publicação, o contrato ou a página com data. Anote o que cada prova mostra e quais questões permanecem abertas. O registro de software no INPI, por exemplo, ajuda a identificar uma versão; não converte uma alegação de cópia em recurso ao órgão.
+
+Se o aviso chegou pela RPI, localize processo, despacho e ato previsto antes de preparar a resposta. Se alguém publicou sua ilustração, guarde as informações do uso, a autoria e as permissões que você concedeu. A primeira situação pode exigir ato no INPI; a segunda não se resolve recorrendo de um pedido de registro. Se a controvérsia envolver prazo curto, titularidade discutida ou medida judicial, leve a cronologia e os documentos a profissional habilitado. Um protocolo confirma envio, não a procedência do pedido.
+
+Referências cadastradas (não confirmam vigência):
+Lei 9.279/1996 · Propriedade industrial | art. 158  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 169  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 212  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.610/1998 · Direitos autorais | art. 102  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.609/1998 · Software | art. 14  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+INPI · Manual de Marcas | art.   | https://manualdemarcas.inpi.gov.br/
+INPI: recorrer do indeferimento de patente | art.   | https://www.gov.br/pt-br/servicos/apresentar-recurso-administrativo-contra-decisao-de-indeferimento-de-pedido-de-patente-ou-de-certificado-de-adicao-de-invencao
+Câmara · Lei nº 9.279/1996 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1996/lei-9279-14-maio-1996-374644-normaatualizada-pl.html
+Câmara · Lei nº 9.610/1998 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1998/lei-9610-19-fevereiro-1998-365399-normaatualizada-pl.html
+Câmara · Lei nº 9.609/1998 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1998/lei-9609-19-fevereiro-1998-364738-normaatualizada-pl.html
+Lei 9.279/1996 · Propriedade industrial | art. 158 oposição ao pedido | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 169 processo de nulidade do registro de marca | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 212 recurso geral e exceções | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.610/1998 · Direitos autorais | art. 102 suspensão ou apreensão | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.609/1998 · Software | art. 14 ação civil independente | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

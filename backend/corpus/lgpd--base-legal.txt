@@ -1,0 +1,32 @@
+Bases legais e legítimo interesse
+Escolha a hipótese legal para cada uso do dado. Uma mesma ficha pode reunir informações usadas para fins diferentes.
+Exemplo: Usar o e-mail para enviar um recibo e inscrevê-lo no boletim da escola são operações diferentes. Avalie a hipótese e a transparência de cada uma antes de juntar as duas no formulário.
+
+Termos: Consentimento: Manifestação livre, informada e inequívoca para tratar dados pessoais com uma finalidade determinada. Quem consentiu pode revogar nos termos da LGPD.
+Base legal: Hipótese da lei que autoriza tratar dados em condições definidas. Aplique a cada finalidade e confira as regras próprias para dados sensíveis.
+Legítimo interesse: Hipótese do art. 7º para dados pessoais não sensíveis. Exige examinar interesse legítimo, necessidade e o efeito sobre os direitos e expectativas das pessoas.
+Escreva o uso de cada dado em uma frase específica.
+Procure uma alternativa que resolva o problema com menos dados.
+Guarde a hipótese escolhida e explique o motivo.
+O art. 7º inclui, entre outras bases, consentimento, cumprimento de obrigação legal, execução de contrato quando presentes seus requisitos e legítimo interesse. Para dados sensíveis, consulte o art. 11: legítimo interesse não aparece entre suas bases. Se usar consentimento, explique a finalidade e prepare uma forma de revogar. Um campo obrigatório para todo uso futuro não permite essa escolha.
+
+Para legítimo interesse, o guia da ANPD orienta avaliar a finalidade, a necessidade e o balanceamento com salvaguardas. Registre o interesse concreto, o que o titular esperaria daquele uso, possíveis impactos e como reduzir riscos. Se uma contagem sem identificação responde à pergunta, explique por que seria necessário manter dados pessoais antes de adicioná-los.
+
+Use o e-mail de inscrição para a finalidade que justificou a coleta. Antes de aproveitar o mesmo endereço para ofertas, examine essa finalidade em separado. A hipótese de execução de contrato exige necessidade para o contrato ou procedimentos preliminares relacionados, a pedido do titular; não torna toda ação de marketing necessária. Se considerar legítimo interesse para dados não sensíveis, registre o que o titular poderia esperar, o impacto, os dados estritamente necessários e as salvaguardas. Se a base for consentimento, dê uma escolha específica e um meio gratuito e facilitado de revogar.
+
+Referências cadastradas (não confirmam vigência):
+Lei 13.709/2018 · LGPD | art. 6  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 7  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 10  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 11  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+ANPD · Guia de legítimo interesse | art.   | https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-lanca-guia-orientativo-sobre-legitimo-interesse
+Lei 13.709/2018 · LGPD | art. 8  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Câmara dos Deputados: Lei 13.709/2018 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
+Guia ANPD: hipóteses legais e legítimo interesse | art.   | https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia_orientativo_hipoteses_legais_tratamento_de_dados_pessoais_legitimo_interesse
+Lei 13.709/2018 · LGPD | art. 6 I a III e VI | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 7 V e IX | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 8 §§ 4º e 5º | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 10 caput e §§ 1º e 2º | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 11 caput | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Guia ANPD: hipóteses legais e legítimo interesse | art.  Seções sobre etapas do teste de balanceamento | https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia_orientativo_hipoteses_legais_tratamento_de_dados_pessoais_legitimo_interesse
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

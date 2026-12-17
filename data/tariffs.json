@@ -1,0 +1,305 @@
+{
+  "version": "INPI-tabela-2026-12-12.3",
+  "source": "inpi_software_tarifas",
+  "effective": "2025-08-07",
+  "checked": "2026-12-12",
+  "currency": "BRL",
+  "items": [
+    {
+      "code": "730",
+      "label": "Pedido eletrônico de registro de programa de computador",
+      "cents": 21000,
+      "unit": "por pedido"
+    },
+    {
+      "code": "704",
+      "label": "Transferência de titularidade de registro de software",
+      "cents": 21000,
+      "unit": "por solicitação"
+    },
+    {
+      "code": "824-6",
+      "label": "Cópia digital em registro de software",
+      "cents": 1000,
+      "unit": "por solicitação"
+    },
+    {
+      "code": "389",
+      "label": "Pedido de marca com especificação pré-aprovada",
+      "cents": 88000,
+      "unit": "por classe",
+      "group": "Marcas",
+      "source": "inpi_tabela25",
+      "effective": "2025-09-20",
+      "condition": "Selecione itens da lista do INPI. O valor se repete por classe.",
+      "discountCents": 44000,
+      "exemptionCents": 0
+    },
+    {
+      "code": "394",
+      "label": "Pedido de marca com especificação de livre preenchimento",
+      "cents": 172000,
+      "unit": "por classe",
+      "group": "Marcas",
+      "source": "inpi_tabela25",
+      "effective": "2025-09-20",
+      "condition": "Use somente se a descrição for de livre preenchimento. Não acumule com o 389 para a mesma classe.",
+      "discountCents": 86000,
+      "exemptionCents": 0
+    },
+    {
+      "code": "332",
+      "label": "Oposição a pedido de marca",
+      "cents": 52000,
+      "unit": "por classe",
+      "group": "Marcas",
+      "source": "inpi_tabela25",
+      "effective": "2025-12-20",
+      "condition": "Oposição ordinária; não é o código 3022, com alegações restritas.",
+      "discountCents": 26000
+    },
+    {
+      "code": "374",
+      "label": "Prorrogação de registro de marca no prazo ordinário",
+      "cents": 100000,
+      "unit": "por classe",
+      "group": "Marcas",
+      "source": "inpi_tabela25",
+      "effective": "2025-12-20",
+      "condition": "Apenas prorrogação ordinária. A tabela prevê outro valor para o prazo extraordinário.",
+      "discountCents": 50000
+    },
+    {
+      "code": "200",
+      "label": "Depósito eletrônico de pedido nacional de patente ou modelo de utilidade",
+      "cents": 26000,
+      "unit": "por pedido",
+      "group": "Patentes",
+      "source": "inpi_tabela25",
+      "effective": "2025-08-07",
+      "condition": "Somente depósito eletrônico neste catálogo. Exame e anuidades não incluídos.",
+      "discountCents": 13000,
+      "exemptionCents": 0
+    },
+    {
+      "code": "204",
+      "label": "Pedido de exame de modelo de utilidade",
+      "cents": 56000,
+      "unit": "por pedido",
+      "group": "Patentes",
+      "source": "inpi_tabela25",
+      "effective": "2025-12-20",
+      "condition": "Não use para exame de patente de invenção, inclusive pedidos com mais de dez reivindicações.",
+      "discountCents": 28000
+    },
+    {
+      "code": "220",
+      "label": "Anuidade de pedido de patente de invenção no prazo ordinário",
+      "cents": 40000,
+      "unit": "por anuidade",
+      "group": "Patentes",
+      "source": "inpi_tabela25",
+      "effective": "2025-12-20",
+      "condition": "Pedido em tramitação, não patente concedida. Use somente no prazo ordinário.",
+      "discountCents": 20000
+    },
+    {
+      "code": "222",
+      "label": "Anuidade de patente de invenção do 3º ao 6º ano, no prazo ordinário",
+      "cents": 100000,
+      "unit": "por anuidade",
+      "group": "Patentes",
+      "source": "inpi_tabela25",
+      "effective": "2025-12-20",
+      "condition": "Patente concedida; confira o intervalo de anos e o prazo.",
+      "discountCents": 50000
+    },
+    {
+      "code": "100",
+      "label": "Pedido de registro de desenho industrial",
+      "cents": 35000,
+      "unit": "por pedido",
+      "group": "Desenho industrial",
+      "source": "inpi_tabela25",
+      "effective": "2025-08-07",
+      "condition": "Depósito do pedido; não inclui manutenção.",
+      "discountCents": 17500,
+      "exemptionCents": 0
+    },
+    {
+      "code": "129",
+      "label": "Manutenção do segundo quinquênio de desenho industrial no prazo ordinário",
+      "cents": 63000,
+      "unit": "por registro",
+      "group": "Desenho industrial",
+      "source": "inpi_tabela25",
+      "effective": "2025-12-20",
+      "condition": "Apenas segundo quinquênio em prazo ordinário.",
+      "discountCents": 31500
+    },
+    {
+      "code": "131",
+      "label": "Prorrogação de desenho industrial no prazo ordinário",
+      "cents": 84000,
+      "unit": "por registro",
+      "group": "Desenho industrial",
+      "source": "inpi_tabela25",
+      "effective": "2025-12-20",
+      "condition": "Apenas a prorrogação ordinária; confirme a etapa correta.",
+      "discountCents": 42000
+    },
+    {
+      "code": "622",
+      "label": "Recurso de indicação geográfica",
+      "cents": 40000,
+      "unit": "por recurso",
+      "group": "Indicação geográfica",
+      "source": "inpi_tabela25",
+      "effective": "2025-12-20",
+      "condition": "Não é depósito inicial. Verifique a decisão e se o recurso é cabível.",
+      "discountCents": 20000
+    },
+    {
+      "group": "Marcas",
+      "code": "338",
+      "label": "Exigência formal em pedido de registro de marca",
+      "cents": 18000,
+      "unit": "por ato",
+      "condition": "Confira se o despacho é de exame formal do pedido; não confunda com exigência em petição.",
+      "source": "inpi_tabela25",
+      "effective": "2025-12-20",
+      "discountCents": 9000
+    },
+    {
+      "group": "Marcas",
+      "code": "339",
+      "label": "Manifestação de marca",
+      "cents": 18000,
+      "unit": "por ato",
+      "condition": "Confira no manual se a situação corresponde a manifestação, não a oposição de terceiro.",
+      "source": "inpi_tabela25",
+      "effective": "2025-12-20",
+      "discountCents": 9000
+    },
+    {
+      "group": "Marcas",
+      "code": "340",
+      "label": "Cumprimento de exigência de marca",
+      "cents": 18000,
+      "unit": "por ato",
+      "condition": "Use somente quando a orientação do despacho corresponder ao código 340.",
+      "source": "inpi_tabela25",
+      "effective": "2025-12-20",
+      "discountCents": 9000
+    },
+    {
+      "group": "Marcas",
+      "code": "3022",
+      "label": "Oposição de marca com alegações restritas",
+      "cents": 36000,
+      "unit": "por classe",
+      "condition": "Somente proteção de marca registrada de terceiro nos termos do art. 124, XIX, da LPI; não equivale à oposição geral.",
+      "source": "inpi_tabela25",
+      "effective": "2025-12-20",
+      "discountCents": 18000
+    },
+    {
+      "group": "Marcas",
+      "code": "3000",
+      "label": "Recurso contra indeferimento de pedido de registro de marca",
+      "cents": 70000,
+      "unit": "por classe",
+      "condition": "Só contra indeferimento de pedido. O código 333 trata de outros recursos de marca.",
+      "source": "inpi_tabela25",
+      "effective": "2025-12-20",
+      "discountCents": 35000
+    },
+    {
+      "group": "Marcas",
+      "code": "336",
+      "label": "Nulidade administrativa de registro de marca",
+      "cents": 85000,
+      "unit": "por classe",
+      "condition": "Pressupõe registro concedido; não equivale a oposição a pedido publicado.",
+      "source": "inpi_tabela25",
+      "effective": "2025-12-20",
+      "discountCents": 42500
+    },
+    {
+      "group": "Marcas",
+      "code": "375",
+      "label": "Prorrogação de marca no prazo extraordinário",
+      "cents": 200000,
+      "unit": "por classe",
+      "condition": "Só se ainda couber prorrogação no prazo extraordinário. Não some com o código 374 para a mesma classe.",
+      "source": "inpi_tabela25",
+      "effective": "2025-12-20",
+      "discountCents": 100000
+    },
+    {
+      "group": "Patentes",
+      "code": "206",
+      "label": "Cumprimento de exigência de exame formal de patente",
+      "cents": 9000,
+      "unit": "por ato",
+      "condition": "Leia o despacho para distinguir exigência formal, geral ou técnica.",
+      "source": "inpi_tabela25",
+      "effective": "2025-12-20",
+      "discountCents": 4500
+    },
+    {
+      "group": "Patentes",
+      "code": "207",
+      "label": "Cumprimento de exigência em patente",
+      "cents": 13000,
+      "unit": "por ato",
+      "condition": "Use apenas quando o despacho indicar a modalidade correspondente.",
+      "source": "inpi_tabela25",
+      "effective": "2025-12-20",
+      "discountCents": 6500
+    },
+    {
+      "group": "Patentes",
+      "code": "214",
+      "label": "Recurso de patente de invenção, modelo de utilidade ou certificado de adição",
+      "cents": 158000,
+      "unit": "por ato",
+      "condition": "Confirme que a decisão admite recurso. Pedido, patente e certificado não são a mesma etapa.",
+      "source": "inpi_tabela25",
+      "effective": "2025-12-20",
+      "discountCents": 79000
+    },
+    {
+      "group": "Patentes",
+      "code": "224",
+      "label": "Anuidade de patente de invenção do 7º ao 10º ano, no prazo ordinário",
+      "cents": 160000,
+      "unit": "por anuidade",
+      "condition": "Patente concedida; confirme ano, prazo e etapa. Não use para o pedido em tramitação.",
+      "source": "inpi_tabela25",
+      "effective": "2025-12-20",
+      "discountCents": 80000
+    },
+    {
+      "group": "Desenho industrial",
+      "code": "153",
+      "label": "Recurso contra indeferimento de pedido de registro de desenho industrial",
+      "cents": 56000,
+      "unit": "por ato",
+      "condition": "Não use para outras modalidades de recurso nem para nulidade.",
+      "source": "inpi_tabela25",
+      "effective": "2025-12-20",
+      "discountCents": 28000
+    },
+    {
+      "group": "Software",
+      "code": "747",
+      "label": "Correção de dados do certificado por falha do interessado",
+      "cents": 21000,
+      "unit": "por solicitação",
+      "condition": "Software, com erro atribuído ao interessado. A tabela consultada não informa valor reduzido para este código.",
+      "source": "inpi_software_tarifas",
+      "effective": "2025-12-20"
+    }
+  ]
+}

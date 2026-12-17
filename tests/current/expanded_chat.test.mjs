@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';import {handler,select} from '../../netlify/functions/chat.mjs';
+const settings={LEI_CHAT_ENABLED:'1',GROQ_API_KEY:'synthetic'};
+const request=d=>new Request('https://test.invalid/api/chat',{method:'POST',headers:{origin:'https://test.invalid','content-type':'application/json'},body:JSON.stringify(d)});
+let calls=0,body;const mock=async(_,o)=>{calls++;body=JSON.parse(o.body);return new Response(JSON.stringify({choices:[{message:{content:'Texto simulado, não jurídico.'}}]}));};
+const q={consent:true,knowledge_mode:'expanded',question:'Usucapião extrajudicial'};
+let r=await handler(request(q),{},settings,mock),data=await r.json();assert.equal(r.status,200);assert.equal(data.basis,'general');assert.deepEqual(data.readings,[]);assert.deepEqual(JSON.parse(body.messages[1].content).evidence,[]);assert.match(body.messages[0].content,/Conhecimento geral da IA/);
+r=await handler(request({...q,question:'Quanto custa uma patente?'}),{},settings,mock);data=await r.json();assert.equal(data.basis,'mixed');assert.deepEqual(data.readings.map(x=>x.id),['procedimentos/custos','patentes/exame-anuidades','ferramentas/custos']);
+assert.equal(select('Explique esta norma em palavras simples.','legislacao/lai')[0].id,'legislacao/lai');
+r=await handler(request({...q,question:'Qual o resultado do meu processo?'}),{},settings,mock);assert.equal((await r.json()).mode,'local-limit');assert.equal(calls,2);
+r=await handler(request({...q,knowledge_mode:'grounded'}),{},settings,mock);assert.equal((await r.json()).mode,'local-limit');assert.equal(calls,2);
+r=await handler(request({...q,consent:false}),{},settings,mock);assert.equal(r.status,400);assert.equal(calls,2);
+console.log('OK: conhecimento geral, contexto, custos, limites factuais, consentimento e compatibilidade do contrato (mock).');

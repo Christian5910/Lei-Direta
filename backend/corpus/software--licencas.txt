@@ -1,0 +1,25 @@
+Licenças de código, dependências e distribuição
+Leia a licença da versão que vai copiar, modificar ou distribuir. Um repositório público permite ver o código; isso não concede por si só permissão para redistribuí-lo.
+Exemplo: Antes de enviar o ZIP de um aplicativo, a equipe confere as bibliotecas incluídas e separa as licenças que precisam acompanhar o instalador. Faz o mesmo com fontes e ícones.
+
+Liste dependências diretas, transitivas e recursos visuais presentes na entrega.
+Confira a versão e as condições aplicáveis à forma de distribuição.
+Leve os avisos e arquivos exigidos junto do programa.
+As condições variam. Algumas licenças pedem avisos e crédito; outras podem exigir entrega de código-fonte em certas formas de distribuição. Confira qual versão e qual arquivo receberam a licença. Veja também dependências indiretas, bibliotecas incluídas no pacote e os recursos visuais que acompanham o programa.
+
+Monte a lista a partir do arquivo que o usuário recebe, não apenas da lista de instalação do desenvolvimento. Anote origem, versão e obrigações para cada item. Se não encontrar uma permissão aplicável, procure autorização ou substitua o componente antes de publicar. A orientação jurídica geral vem da Lei do Software; a condição particular vem do documento daquela licença.
+
+Varrer a pasta de desenvolvimento não basta para saber o que o usuário recebe. Abra o instalador e confira bibliotecas empacotadas, arquivos de aviso, fontes, imagens e versões. Registre se uma dependência só roda no servidor ou se seu código entra no pacote distribuído. A regra aplicável ao componente vem da licença dele e do tipo de uso. Se ela faltar, visibilidade pública não substitui permissão para copiar, distribuir ou modificar.
+
+Referências cadastradas (não confirmam vigência):
+Lei 9.609/1998 · Software | art. 2  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 9  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Câmara · Lei nº 9.609/1998 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1998/lei-9609-19-fevereiro-1998-364738-normaatualizada-pl.html
+Lei 9.609/1998 · Software | art. 6  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.610/1998 · Direitos autorais | art. 31  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Câmara · Lei nº 9.610/1998 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1998/lei-9610-19-fevereiro-1998-365399-normaatualizada-pl.html
+Lei 9.609/1998 · Software | art. 2 regime de proteção | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 6 limitações | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 9 contrato de licença | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.610/1998 · Direitos autorais | art. 31 uso em modalidades distintas | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

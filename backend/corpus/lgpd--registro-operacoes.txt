@@ -1,0 +1,26 @@
+Como registrar as operações de tratamento
+O registro das operações descreve atividades como matrícula, cadastro ou suporte. Ele não precisa conter a lista real das pessoas atendidas.
+Exemplo: Para confirmação de presença, registre que a secretaria usa nome e contato durante o ciclo de inscrição. Basta indicar as categorias; não copie nomes e telefones para o mapa.
+
+Termos: Relatório de impacto (RIPD): Documento que descreve tratamentos que podem gerar riscos e as medidas para reduzi-los. Tem função diferente do inventário de operações.
+Registro das operações: Descrição das atividades que usam dados pessoais. Inclui a finalidade e pode registrar quem recebe os dados sem copiar os cadastros reais.
+Abra uma ficha para cada atividade.
+Registre papéis, acessos e prazo de descarte. Marque o que falta confirmar com o fornecedor.
+Controladores e operadores registram as operações que realizam conforme o art. 37. Para cada atividade, anote finalidade, categorias de dados, papéis, destinatários, prazo de retenção e medidas de segurança. Se o projeto muda de ferramenta ou passa a compartilhar dados, atualize o registro. Use o modelo simplificado da ANPD apenas quando o enquadramento permitir.
+
+O relatório de impacto tem outra função: examinar tratamento capaz de gerar riscos e descrever salvaguardas e medidas de mitigação. A ANPD pode determiná-lo ao controlador. O mapa do site ajuda a reunir informações, mas não substitui o relatório nem as demais providências.
+
+Dê a cada operação uma ficha que alguém da equipe consiga atualizar. Numa matrícula, anote quem recebe os dados, por que a escola usa cada categoria, quem guarda a lista e quando a elimina. Se o fornecedor muda e a lista passa a ficar fora do país, reabra a mesma ficha e reveja a transferência; assim o aviso de privacidade e o registro não passam a contar histórias diferentes. O modelo simplificado da ANPD ajuda agentes de pequeno porte sujeitos ao respectivo regulamento.
+
+Referências cadastradas (não confirmam vigência):
+Lei 13.709/2018 · LGPD | art. 37  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 38  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+ANPD · Modelo de registro simplificado de operações | art.   | https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-divulga-modelo-de-registro-simplificado-de-operacoes-com-dados-pessoais-para-agentes-de-tratamento-de-pequeno-porte-atpp
+Resolução CD/ANPD 2/2022 · Agentes de pequeno porte | art.   | https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022
+ANPD · Relatório de impacto à proteção de dados | art.   | https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/relatorio-de-impacto-a-protecao-de-dados-pessoais-ripd
+Câmara dos Deputados: Lei 13.709/2018 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
+Lei 13.709/2018 · LGPD | art. 39  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 37 caput | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 39 caput | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+ANPD · Modelo de registro simplificado de operações | art.  Modelo de registro simplificado de operações de tratamento | https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-divulga-modelo-de-registro-simplificado-de-operacoes-com-dados-pessoais-para-agentes-de-tratamento-de-pequeno-porte-atpp
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

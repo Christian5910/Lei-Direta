@@ -1,0 +1,15 @@
+Resolução CD/ANPD 2/2022 · Agentes de pequeno porte
+Regras para organizações de pequeno porte
+O regulamento estabelece condições diferenciadas para agentes de pequeno porte. O porte, por si só, não elimina a LGPD nem as obrigações de segurança e atendimento aos titulares. Verifique os critérios de enquadramento, o risco do tratamento e as alterações do regulamento.
+Norma relacionada: Lei 13.709/2018 · LGPD | /legislacao/lgpd/index.html
+regulamento; consultar alteração e texto vigente
+Direitos do titular e como fazer um pedido: Você pode pedir acesso ou correção de dados, confirmar se eles são usados e exercer outros direitos da LGPD. Comece pelo canal do controlador.
+Controlador, operador e encarregado: O controlador decide por que e como os dados serão tratados. O operador age em seu nome. O encarregado tem funções de comunicação e orientação.
+Como registrar as operações de tratamento: O registro das operações descreve atividades como matrícula, cadastro ou suporte. Ele não precisa conter a lista real das pessoas atendidas.
+Encarregado e canal de atendimento: O encarregado recebe comunicações de titulares e da ANPD e orienta quem atua no tratamento. O controlador deve verificar a obrigação de indicação e as dispensas.
+Relatório de impacto à proteção de dados (RIPD): O controlador usa o RIPD para registrar como uma operação com dados pessoais pode afetar as pessoas e o que fará para reduzir os riscos.
+
+Referências cadastradas (não confirmam vigência):
+Resolução CD/ANPD 2/2022 · Agentes de pequeno porte | art.   | https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022
+Lei 13.709/2018 · LGPD | art.   | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

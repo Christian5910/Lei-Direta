@@ -1,0 +1,19 @@
+Revisão de decisões automatizadas
+Você pode pedir revisão de uma decisão tomada unicamente com base em tratamento automatizado de dados pessoais que afete seus interesses.
+Exemplo: Um sistema recusa um cadastro sem intervenção humana. Na solicitação, informe a data, qual cadastro foi recusado e peça revisão e explicação dos critérios usados, sem divulgar credenciais.
+
+Termos: Decisão automatizada: Para o art. 20 da LGPD, decisão tomada unicamente por tratamento automatizado de dados pessoais que afeta interesses do titular.
+
+O art. 20 inclui decisões que definem perfis pessoais, profissionais, de consumo e de crédito. Primeiro, identifique a decisão, o efeito e se ela foi tomada apenas pelo processo automatizado. Um ranking que ajuda alguém a decidir e uma recusa inteiramente automatizada não descrevem necessariamente a mesma situação.
+
+Quando solicitado, o controlador deve apresentar informações claras e adequadas sobre os critérios e procedimentos usados, observados os segredos comercial e industrial. O texto vigente não assegura, de forma geral, que a revisão seja obrigatoriamente feita por uma pessoa. Guarde o resultado exibido e indique claramente o que você quer revisar.
+
+Informe qual resultado afetou você e por que parece ter sido decidido só por tratamento automatizado. Você pode pedir a revisão e informações claras sobre os critérios e procedimentos, observados os segredos comercial e industrial. Isso não inclui um direito geral de receber o código do sistema. Se o controlador não oferece as informações alegando segredo comercial ou industrial, o § 2º prevê que a ANPD pode auditar o tratamento para verificar aspectos discriminatórios. O § 3º foi vetado.
+
+Referências cadastradas (não confirmam vigência):
+Lei 13.709/2018 · LGPD | art. 20  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+ANPD · Direitos dos titulares | art.   | https://www.gov.br/anpd/pt-br/assuntos/titular-de-dados-1/direito-dos-titulares
+Câmara dos Deputados: Lei 13.709/2018 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
+Lei 13.709/2018 · LGPD | art. 20 caput e §§ 1º a 3º | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Câmara dos Deputados: Lei 13.709/2018 atualizada | art.  Art. 20 e redação consolidada | https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

@@ -1,0 +1,28 @@
+Relatório de impacto à proteção de dados (RIPD)
+O controlador usa o RIPD para registrar como uma operação com dados pessoais pode afetar as pessoas e o que fará para reduzir os riscos.
+Exemplo: Uma rede de escolas considera usar reconhecimento facial para controlar a entrada de estudantes. No relatório, pode identificar o risco de barrar um aluno por erro, comparar alternativas sem biometria e justificar se a coleta é mesmo necessária.
+
+Descreva a operação, a finalidade e quais pessoas seriam afetadas.
+Para cada risco importante, registre o dano possível e a medida para reduzi-lo.
+Revise o relatório se mudar a operação ou surgir um risco relevante.
+O registro do art. 37 ajuda a saber quais operações existem. O relatório de impacto estuda como elas podem afetar direitos e liberdades. O art. 38 pede, no mínimo, a descrição dos tipos de dados coletados, como a coleta e a segurança são feitas e a análise do controlador sobre as medidas para reduzir os riscos. O relatório pode levar a equipe a mudar a operação antes de iniciá-la.
+
+A ANPD recomenda avaliar a elaboração do RIPD antes de começar um tratamento de alto risco. Seu FAQ aponta o art. 4º do regulamento de pequeno porte como referência, quando couber: o dispositivo combina ao menos um critério geral e um específico. Um caso possível é usar dados sensíveis em larga escala. O FAQ ressalva que também pode haver alto risco fora dos exemplos listados. Se o risco só for percebido depois do início, a recomendação é elaborar o relatório assim que ele for identificado.
+
+A ANPD pode determinar a elaboração do relatório, inclusive para operações com dados sensíveis (art. 38). Quando o fundamento é o legítimo interesse, o art. 10, § 3º, também prevê que a Agência pode solicitá-lo. O FAQ afasta a ideia de protocolar automaticamente todo relatório. Se houver requisição da ANPD, o controlador deve encaminhá-lo. Há regras específicas para publicação de relatórios do Poder Público (art. 32 e orientações no FAQ).
+
+Compare o risco da operação prevista com o de uma alternativa que colete menos dados. Para cada risco, descreva quem pode ser afetado, qual dano pode ocorrer, quais medidas serão tomadas e o que permanece depois delas. Separe o relatório de impacto da lista de operações. Uma lista diz, por exemplo, que há formulário de matrícula; um relatório explica por que determinada pergunta cria risco e se retirar a pergunta reduz esse risco.
+
+Referências cadastradas (não confirmam vigência):
+Lei 13.709/2018 · LGPD | art. 5  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 10  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 32  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 37  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 38  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+ANPD · Relatório de impacto à proteção de dados | art.   | https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/relatorio-de-impacto-a-protecao-de-dados-pessoais-ripd
+Resolução CD/ANPD 2/2022 · Agentes de pequeno porte | art. 4  | https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022
+Câmara dos Deputados: Lei 13.709/2018 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
+Lei 13.709/2018 · LGPD | art. 38 caput e parágrafo único | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 10 § 3º | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+ANPD · Relatório de impacto à proteção de dados | art.  Quando elaborar e quais elementos incluir no RIPD | https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/relatorio-de-impacto-a-protecao-de-dados-pessoais-ripd
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

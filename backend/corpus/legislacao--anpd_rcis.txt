@@ -1,0 +1,11 @@
+Resolução CD/ANPD 15/2024 · Comunicação de incidentes
+Quando comunicar um incidente
+Quando um incidente com dados pessoais pode causar risco ou dano relevante, o controlador deve avaliar a comunicação à ANPD e aos titulares. A regra geral da resolução prevê três dias úteis, ressalvadas regras específicas e disposições para agentes de pequeno porte. Registre a descoberta, os dados afetados e as medidas adotadas.
+Norma relacionada: Lei 13.709/2018 · LGPD | /legislacao/lgpd/index.html
+regulamento
+Segurança e resposta a incidentes: Contenha o incidente, registre quando o controlador soube que dados pessoais foram afetados e avalie se há risco ou dano relevante para as pessoas.
+
+Referências cadastradas (não confirmam vigência):
+Resolução CD/ANPD 15/2024 · Comunicação de incidentes | art.   | https://bibliotecadigital.mj.gov.br/bitstream/1/12879/2/RES_ANPD_2024_15.html
+Lei 13.709/2018 · LGPD | art.   | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

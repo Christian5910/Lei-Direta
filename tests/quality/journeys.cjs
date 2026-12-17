@@ -1,0 +1,67 @@
+/* Local real-browser checks for changes that must work without a router. */
+const {spawn}=require('node:child_process');
+const assert=require('node:assert/strict');
+const engines=require('playwright');
+const driver=process.env.QUALITY_BROWSER||'chromium';
+const server=spawn(process.env.PYTHON||'python',['server.py','--port','0']);
+const base=new Promise((res,rej)=>{server.stdout.once('data',d=>res(d.toString().trim()));server.once('exit',code=>rej(Error('Servidor: '+code)));});
+let br;
+async function main(){
+  const root=await base;
+  br=await engines[driver].launch(driver==='chromium'?{executablePath:process.env.PORTAL_CHROMIUM,args:['--no-sandbox','--disable-dev-shm-usage'],timeout:12000}:{timeout:12000});
+  const ctx=await br.newContext({viewport:{width:390,height:750},reducedMotion:'reduce',serviceWorkers:'block',hasTouch:true});
+  const page=await ctx.newPage(),issues=[];
+  page.on('pageerror',e=>issues.push(e.message));
+  page.on('console',m=>{if(/Content Security Policy|violates the following.*policy/i.test(m.text()))issues.push(m.text());});
+  await page.goto(root);
+  const menu=page.locator('#mobile-menu'),nav=page.locator('#main-nav');
+  assert(await menu.isVisible());assert(await nav.isHidden());
+  await menu.focus();await page.keyboard.press('Enter');assert(await nav.isVisible());
+  await page.keyboard.press('Tab');assert(await nav.locator('a').first().evaluate(el=>el===document.activeElement));
+  await page.keyboard.press('Escape');assert(await nav.isHidden());assert(await menu.evaluate(el=>el===document.activeElement));
+  await menu.tap();await nav.getByText('Legislação').tap();
+  await page.locator('#source-kind').selectOption('decisao');
+  assert.equal(await page.locator('.source-tile:visible').count(),3);
+  await page.locator('#local-filter').fill('marco');
+  assert.equal(await page.locator('.source-tile:visible').count(),2);
+  await page.locator('#local-filter').fill('sem-correspondencia-123');
+  assert.equal(await page.locator('.source-tile:visible').count(),0);
+  assert.match(await page.locator('#filter-total').innerText(),/Nenhuma/);
+  await page.locator('#filter-reset').tap();assert(await page.locator('#local-filter').evaluate(el=>el===document.activeElement));
+  assert(await page.locator('.source-tile:visible').count()>70);
+  await page.goto(root+'temas/lgpd/direitos/index.html');
+  await page.locator('.local-nav-mobile summary').tap();
+  const local=page.getByRole('navigation',{name:'Nesta página'});
+  await local.getByRole('link',{name:'Fontes oficiais'}).tap();
+  await page.waitForURL('**/index.html#fontes');
+  const Bounds=await page.locator('#fontes').boundingBox(),Head=await page.locator('.site-header').boundingBox();
+  assert(Bounds.y>=Head.height,'Once jumped, heading must not be covered');
+  assert(await page.locator('#fontes').evaluate(el=>el===document.activeElement));
+  await page.goBack();
+  await page.goto(root+'busca/index.html#q=Artigo+999+LGPD');
+  await page.getByRole('heading',{name:'Dispositivo não localizado no acervo'}).waitFor();
+  assert.equal(await page.getByText('Abrir dispositivo no leitor').count(),0);
+  await page.goto(root+'busca/index.html#q=Artigo+52+LGPD');
+  await page.getByText('Abrir dispositivo no leitor').click();
+  await page.locator('#law-52').waitFor();
+  for(const id of ['anonimizacao','ripd']){
+    await page.goto(root+'temas/lgpd/'+id+'/index.html');
+    assert(await page.getByText(/Conferência de fontes:/).isVisible());
+  }
+  await page.goto(root+'ferramentas/multas/index.html');
+  assert(await page.locator('#amount').isVisible());
+  assert.equal(await page.locator('script[src$="/data/laws.js"]').count(),0);
+  await page.setViewportSize({width:1440,height:850});
+  assert(await nav.isVisible());assert(await menu.isHidden());
+  const jsless=await br.newContext({javaScriptEnabled:false,viewport:{width:390,height:750}});
+  const staticPage=await jsless.newPage();
+  await staticPage.goto(root+'temas/lgpd/direitos/index.html');
+  assert(await staticPage.locator('#search-fallback').isVisible());assert(await staticPage.locator('#search-form').isHidden());
+  assert(await staticPage.locator('#main-nav').isVisible());
+  assert(await staticPage.locator('[data-save]').isHidden());
+  await staticPage.locator('.local-nav-mobile summary').click();assert(await staticPage.getByRole('navigation',{name:'Nesta página'}).isVisible());
+  await jsless.close();
+  assert.deepEqual(issues,[]);
+  console.log(br.version()+': menu toque/teclado e recuperação; filtro fonte; âncora sem obstrução; artigo não localizado e art.52; curadoria; carga seletiva; HTML sem JS.');
+}
+main().catch(e=>{console.error(e);process.exitCode=1;}).finally(async()=>{await br?.close();server.kill();});

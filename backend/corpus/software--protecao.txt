@@ -1,0 +1,22 @@
+Proteção autoral e prazo do software
+O código tem proteção autoral específica, mesmo sem registro. Dois programas podem realizar a mesma tarefa de formas independentes.
+Exemplo: Dois aplicativos de cartões de revisão exibem frente e verso e contam acertos. A finalidade em comum não prova que um aproveitou a implementação do outro.
+
+
+O art. 2º equipara a proteção do programa à das obras literárias, com regras próprias. A proteção dura 50 anos contados de 1º de janeiro do ano subsequente à publicação ou, na falta dela, à criação. Quanto aos direitos morais, a lei preserva a reivindicação de autoria e a oposição a certas alterações não autorizadas quando prejudicam a honra ou reputação do autor.
+
+O registro é facultativo. Ele ajuda a documentar uma versão, mas não protege toda solução que realize a mesma função. O art. 10 da Lei de Propriedade Industrial trata do programa de computador em si; se alguém alega uma invenção técnica implementada por computador, avalie essa hipótese separadamente.
+
+O prazo da proteção do programa é de 50 anos a contar de 1º de janeiro do ano seguinte à publicação, ou à criação quando não houve publicação. O registro não cria essa proteção. Anote a versão para identificar o programa, não para reservar a função que ele desempenha. Se a equipe alega uma invenção implementada por computador, separe o código enquanto expressão do que seria uma solução técnica; o programa em si fica fora da noção de invenção no art. 10, V, da LPI.
+
+Referências cadastradas (não confirmam vigência):
+Lei 9.609/1998 · Software | art. 1  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 2  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 3  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.279/1996 · Propriedade industrial | art. 10  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Câmara · Lei nº 9.609/1998 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1998/lei-9609-19-fevereiro-1998-364738-normaatualizada-pl.html
+Câmara · Lei nº 9.279/1996 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1996/lei-9279-14-maio-1996-374644-normaatualizada-pl.html
+Lei 9.609/1998 · Software | art. 2 caput e §§ 1º a 3º | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 3 registro | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.279/1996 · Propriedade industrial | art. 10 inciso V | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

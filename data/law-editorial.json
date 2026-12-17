@@ -1,0 +1,1034 @@
+{
+  "lgpd": {
+    "title": "Lei Geral de Proteção de Dados (LGPD)",
+    "summary": "A LGPD estabelece regras para coletar, usar, guardar, compartilhar e eliminar dados pessoais. Ela se aplica a informações que identificam ou podem identificar uma pessoa, inclusive quando o tratamento é feito em papel. Quem usa esses dados precisa ter uma finalidade legítima, identificar a hipótese legal aplicável, limitar a coleta ao necessário e adotar medidas de segurança. A lei também garante direitos a quem fornece ou tem seus dados tratados. Para entender uma situação, comece identificando quem decide sobre o uso dos dados, quais informações são necessárias e como a pessoa pode exercer seus direitos.",
+    "example": "Em um site educacional, identifique por que cada dado de cadastro é necessário, quem recebe os dados e como o titular pode exercer seus direitos.",
+    "limit": "Consentimento não é a única hipótese legal. Dados sensíveis, menores, retenção e exceções exigem análise própria; uma lista de cuidados não certifica conformidade.",
+    "aliases": "lgpd lei geral proteção dados pessoais privacidade consentimento titular controlador 13709 13.709/2018",
+    "points": [
+      {
+        "title": "Identifique a finalidade e a necessidade",
+        "text": "Antes de coletar dados, estabeleça o propósito e limite a coleta ao necessário. Depois identifique a hipótese que autoriza a operação.",
+        "articles": [
+          "6",
+          "7"
+        ],
+        "topic": "lgpd/base-legal"
+      },
+      {
+        "title": "Entenda o consentimento",
+        "text": "Quando essa hipótese é utilizada, ela deve corresponder a finalidades determinadas; o titular pode revogá-la. A existência de um campo de aceite não substitui os demais requisitos.",
+        "articles": [
+          "8"
+        ],
+        "topic": "lgpd/principios"
+      },
+      {
+        "title": "Exerça direitos perante o controlador",
+        "text": "O titular pode solicitar confirmação de tratamento, acesso e correção, entre outros direitos. A eliminação tem hipóteses e ressalvas legais.",
+        "articles": [
+          "18",
+          "16"
+        ],
+        "topic": "lgpd/direitos"
+      },
+      {
+        "title": "Saiba quando a lei se aplica",
+        "text": "A aplicação depende das condições territoriais e da finalidade do tratamento. Há exclusões no art. 4º; não presuma que todo uso pessoal ou acadêmico esteja inteiramente fora da lei.",
+        "articles": [
+          "3",
+          "4"
+        ],
+        "topic": "lgpd/alcance"
+      },
+      {
+        "title": "Identifique dados e responsáveis",
+        "text": "Dados pessoais identificam ou podem identificar uma pessoa. Dados sensíveis têm regras especiais; controlador e operador desempenham funções distintas.",
+        "articles": [
+          "5",
+          "11"
+        ],
+        "topic": "lgpd/agentes"
+      },
+      {
+        "title": "Proteja crianças e adolescentes",
+        "text": "Considere o melhor interesse de crianças e adolescentes e as condições específicas de tratamento, inclusive consentimento quando aplicável. Não exija dados além do necessário para participar.",
+        "articles": [
+          "14"
+        ],
+        "topic": "lgpd/criancas"
+      },
+      {
+        "title": "Guarde apenas pelo tempo necessário",
+        "text": "O término do tratamento não significa sempre apagar imediatamente: a lei prevê hipóteses de conservação. Defina e documente a retenção.",
+        "articles": [
+          "15",
+          "16"
+        ],
+        "topic": "lgpd/retencao"
+      },
+      {
+        "title": "Decisões automatizadas",
+        "text": "O titular pode solicitar revisão de decisões tomadas exclusivamente com tratamento automatizado que afetem seus interesses. A lei prevê informações sobre critérios e procedimentos, respeitados segredos protegidos.",
+        "articles": [
+          "20"
+        ],
+        "topic": "lgpd/decisoes-automatizadas"
+      },
+      {
+        "title": "Documente operações e responsabilidades",
+        "text": "Controlador e operador devem manter registros das operações nos termos legais. Avalie a necessidade de relatório de impacto e de um canal de atendimento.",
+        "articles": [
+          "37",
+          "38",
+          "41"
+        ],
+        "topic": "lgpd/registro-operacoes"
+      },
+      {
+        "title": "Segurança e incidentes",
+        "text": "Adote medidas técnicas e administrativas de segurança. O controlador deve comunicar incidentes que possam causar risco ou dano relevante, observada a regulamentação aplicável.",
+        "articles": [
+          "46",
+          "48"
+        ],
+        "topic": "lgpd/seguranca"
+      },
+      {
+        "title": "Transferência internacional",
+        "text": "Enviar dados para outro país exige verificar as hipóteses e garantias legais de transferência. O uso de serviço externo não dispensa a análise.",
+        "articles": [
+          "33"
+        ],
+        "topic": "lgpd/transferencia"
+      },
+      {
+        "title": "Consequências do descumprimento",
+        "text": "A lei prevê responsabilidade civil e sanções administrativas. O teto legal de multa não é previsão do valor a aplicar em um caso.",
+        "articles": [
+          "42",
+          "52"
+        ],
+        "topic": "lgpd/sancoes"
+      },
+      {
+        "title": "O que são dados pessoais na prática",
+        "text": "Um endereço de e-mail, um identificador de conta ou uma informação de matrícula podem identificar uma pessoa, isoladamente ou em conjunto com outros dados. Antes de criar um formulário, liste o que será coletado, por que cada campo existe e quem poderá acessar as respostas. Dados sensíveis, como informações de saúde, seguem requisitos próprios.",
+        "articles": [
+          "5",
+          "6",
+          "11"
+        ],
+        "topic": "lgpd/conceitos"
+      },
+      {
+        "title": "Como pedir acesso e correção",
+        "text": "Comece pelo canal de privacidade da organização. Explique qual informação deseja consultar ou corrigir e guarde o comprovante do pedido. A confirmação e o acesso podem ser fornecidos de forma simplificada imediatamente ou por declaração completa em até 15 dias, conforme o art. 19. Confira as regras específicas da operação e do responsável.",
+        "articles": [
+          "18",
+          "19"
+        ],
+        "topic": "lgpd/direitos"
+      },
+      {
+        "title": "Cookies, estatísticas e publicidade",
+        "text": "Um site pode usar recursos de terceiros para funcionar, medir audiência ou divulgar anúncios. Cada finalidade precisa ser analisada separadamente, inclusive quando a mesma ferramenta realiza várias operações. Informe as pessoas sobre o uso e, quando o consentimento for a base escolhida, ofereça uma escolha real e um meio de revogação.",
+        "articles": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "topic": "lgpd/cookies"
+      },
+      {
+        "title": "Anonimização e pseudonimização",
+        "text": "Substituir um nome por um código ajuda a limitar a exposição, mas não torna necessariamente o dado anônimo. Se a pessoa puder ser identificada com informações adicionais, considere as obrigações da LGPD. A lei disciplina a avaliação dos meios razoáveis de reversão.",
+        "articles": [
+          "5",
+          "12",
+          "13"
+        ],
+        "topic": "lgpd/anonimizacao"
+      },
+      {
+        "title": "Antes de colocar um site no ar",
+        "text": "Uma página de privacidade não resolve sozinha o tratamento de dados. Confira os formulários, a hospedagem, as bibliotecas externas e as permissões de acesso. Registre as finalidades e os responsáveis; defina como atender pedidos e lidar com incidentes.",
+        "articles": [
+          "6",
+          "37",
+          "46"
+        ],
+        "topic": "lgpd/publicar-projeto"
+      },
+      {
+        "title": "Relatório de impacto",
+        "text": "O relatório de impacto descreve operações que podem gerar riscos às pessoas e as medidas para reduzir esses riscos. A ANPD pode exigir sua elaboração nos termos da lei. Uma lista de campos de cadastro ajuda a começar, mas não substitui a análise de impacto.",
+        "articles": [
+          "5",
+          "38"
+        ],
+        "topic": "lgpd/ripd"
+      }
+    ],
+    "verified_url": "https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",
+    "checked": "2026-12-17",
+    "review": "Conferência documental dos dispositivos indicados; revisão jurídica independente pendente.",
+    "relations": [
+      {
+        "source": "eca",
+        "reason": "Proteção integral de menores"
+      },
+      {
+        "source": "ecad",
+        "reason": "Deveres específicos no ambiente digital"
+      },
+      {
+        "source": "lgpd_15352",
+        "reason": "Estrutura institucional da ANPD"
+      },
+      {
+        "source": "ec115",
+        "reason": "Proteção de dados como direito fundamental"
+      }
+    ]
+  },
+  "soft": {
+    "title": "Lei do Software",
+    "summary": "A Lei do Software protege programas de computador no Brasil. Ela aplica o regime autoral às criações de software, com regras próprias de prazo, titularidade e uso. A proteção independe de registro, embora o registro facultativo possa ajudar a documentar a criação. Quem desenvolve um aplicativo também precisa conferir contratos de trabalho, encomendas e licenças de bibliotecas utilizadas. A proteção do código não substitui eventual registro de marca nem autoriza o uso de conteúdo de terceiros.",
+    "example": "Uma equipe que desenvolve um aplicativo deve documentar versões, contratos e permissões das dependências. Guardar essas evidências ajuda a demonstrar a origem do código.",
+    "limit": "Registrar o programa não cria automaticamente direitos sobre código de terceiros, nem equivale a registrar uma marca ou obter patente. Titularidade e licenças precisam ser examinadas separadamente.",
+    "aliases": "software programa computador código aplicativo registro inpi 9609 9.609/1998",
+    "points": [
+      {
+        "title": "Proteção e contagem do prazo",
+        "text": "A proteção dura 50 anos, contados a partir de 1º de janeiro do ano seguinte ao da publicação ou, quando não houver publicação, da criação.",
+        "articles": [
+          "2"
+        ],
+        "topic": "software/protecao"
+      },
+      {
+        "title": "Registro e prova de criação",
+        "text": "A proteção não depende de registro. O registro facultativo é uma via de documentação, não uma condição para a existência do direito autoral.",
+        "articles": [
+          "2",
+          "3"
+        ],
+        "topic": "software/registro"
+      },
+      {
+        "title": "Verifique a titularidade e organize as provas",
+        "text": "Salvo estipulação em contrário, os direitos sobre programa desenvolvido nas condições de vínculo previstas no art. 4º pertencem ao empregador, contratante de serviços ou órgão público. Verifique o contrato e as condições de criação; preserve o histórico de versões.",
+        "articles": [
+          "4"
+        ],
+        "topic": "software/titularidade"
+      },
+      {
+        "title": "Licenças e bibliotecas de terceiros",
+        "text": "Um programa próprio pode incorporar componentes de outras pessoas. Antes de distribuir, confira a licença de cada dependência, os avisos exigidos e as condições de redistribuição. Registrar o código que você criou não concede direitos sobre componentes alheios.",
+        "articles": [
+          "2",
+          "9"
+        ],
+        "topic": "software/licencas"
+      },
+      {
+        "title": "Quando um cliente encomenda um programa",
+        "text": "A titularidade pode depender da finalidade do contrato e da relação com o trabalho. Guarde os contratos, a descrição do serviço e a identificação das versões entregues. A regra do art. 4º possui condições e exceções.",
+        "articles": [
+          "4"
+        ],
+        "topic": "software/titularidade"
+      }
+    ],
+    "verified_url": "https://planalto.gov.br/ccivil_03/leis/l9609.htm",
+    "checked": "2026-12-17",
+    "review": "Conferência documental dos dispositivos indicados; revisão jurídica independente pendente.",
+    "relations": [
+      {
+        "source": "autor",
+        "reason": "Proteção autoral e regras específicas do software"
+      },
+      {
+        "source": "pi",
+        "reason": "Distinção entre registro de software e propriedade industrial"
+      }
+    ]
+  },
+  "autor": {
+    "title": "Lei de Direitos Autorais",
+    "summary": "A Lei de Direitos Autorais protege obras intelectuais, como textos, músicas, fotografias e ilustrações. Ela trata de quem cria uma obra, dos direitos de autoria e das permissões necessárias para reproduzir, distribuir ou transformar o material. Existem situações em que a lei permite determinados usos sem autorização, mas elas têm condições específicas. A existência de uma obra na internet não significa que ela esteja em domínio público. Ao organizar um acervo, verifique cada obra e a forma como pretende utilizá-la.",
+    "example": "Ao montar um catálogo de livros, diferencie indicar uma página oficial de copiar capas ou sinopses. Registre a licença, a origem e o uso pretendido para cada arquivo.",
+    "limit": "O caráter educacional ou gratuito não é uma autorização geral. As limitações legais dependem da finalidade, da extensão e das condições previstas; outras normas podem ser aplicáveis.",
+    "aliases": "direitos autorais lda copyright obras imagens capas citação licença 9610 9.610/1998",
+    "points": [
+      {
+        "title": "Obras e autorizações",
+        "text": "A exploração patrimonial da obra cabe ao titular. Modalidades como reprodução e adaptação estão sujeitas à autorização, ressalvadas as hipóteses legais aplicáveis.",
+        "articles": [
+          "28",
+          "29"
+        ],
+        "topic": "direitos-autorais/uso"
+      },
+      {
+        "title": "Citação e outros limites",
+        "text": "A citação para estudo, crítica ou polêmica tem condições: extensão justificada pela finalidade, identificação do autor e origem da obra. Não confunda citação com reprodução integral de um acervo.",
+        "articles": [
+          "46"
+        ],
+        "topic": "direitos-autorais/citacao"
+      },
+      {
+        "title": "Prazo e domínio público",
+        "text": "O prazo patrimonial geral é de 70 anos após a morte, contados desde o início do ano seguinte, mas coautoria, obras anônimas, audiovisuais e fotografias seguem critérios próprios.",
+        "articles": [
+          "41",
+          "42",
+          "43",
+          "44",
+          "45"
+        ],
+        "topic": "direitos-autorais/vigencia"
+      },
+      {
+        "title": "Usar materiais de outras pessoas em um site",
+        "text": "Encontrar uma capa, fotografia ou texto na internet não significa receber autorização para copiá-lo. Confira quem detém os direitos, qual licença permite o uso e se a finalidade cabe em uma limitação legal. Um link para a página de origem é uma operação diferente de hospedar uma cópia.",
+        "articles": [
+          "28",
+          "29",
+          "46"
+        ],
+        "topic": "direitos-autorais/catalogo"
+      },
+      {
+        "title": "A autoria continua importante",
+        "text": "Os direitos morais incluem o reconhecimento da autoria e a proteção da integridade da obra. Diferencie esses direitos da autorização de exploração econômica. Documentar a licença ajuda a saber o que foi permitido.",
+        "articles": [
+          "24",
+          "27",
+          "28"
+        ],
+        "topic": "direitos-autorais/autoria"
+      }
+    ],
+    "verified_url": "https://www.planalto.gov.br/ccivil_03/leis/l9610.htm",
+    "checked": "2026-12-17",
+    "review": "Conferência documental dos dispositivos indicados; revisão jurídica independente pendente.",
+    "relations": [
+      {
+        "source": "soft",
+        "reason": "Regime específico dos programas de computador"
+      },
+      {
+        "source": "pi",
+        "reason": "Diferença entre direitos autorais e propriedade industrial"
+      }
+    ]
+  },
+  "pi": {
+    "title": "Lei de Propriedade Industrial (LPI)",
+    "summary": "A Lei de Propriedade Industrial estabelece regras para marcas, patentes, desenhos industriais e outras formas de proteção. Cada modalidade protege um objeto diferente: a marca distingue produtos e serviços; a patente se refere a uma solução técnica; o desenho industrial pode proteger aspectos ornamentais. O INPI examina pedidos e administra registros e títulos. A mera apresentação de um pedido não confirma a concessão. Antes de pagar uma taxa, identifique a modalidade e confira seus requisitos, prazos e procedimentos.",
+    "example": "Um projeto digital pode ter nome e logotipo, código e uma possível solução técnica. Examine cada ativo separadamente em vez de pressupor que um único registro protege todo o projeto.",
+    "limit": "Pedido protocolado não é concessão. Busca prévia, registro de marca e patenteabilidade têm requisitos e impedimentos próprios. A ferramenta não consulta disponibilidade nem prevê deferimento.",
+    "aliases": "lpi propriedade industrial marca logotipo patente desenho inpi 9279 9.279/1996",
+    "points": [
+      {
+        "title": "Marca e distintividade",
+        "text": "Um sinal visual distintivo pode ser registrável, desde que não incida em proibição legal. Consulte os impedimentos e as classes pertinentes antes de preparar o pedido.",
+        "articles": [
+          "122",
+          "124"
+        ],
+        "topic": "marcas/marca"
+      },
+      {
+        "title": "Direitos sobre a marca",
+        "text": "A propriedade é adquirida pelo registro validamente expedido. Há regras específicas, inclusive direito de precedência nas condições do art. 129.",
+        "articles": [
+          "129"
+        ],
+        "topic": "marcas/busca-classificacao"
+      },
+      {
+        "title": "Patente de invenção",
+        "text": "Novidade, atividade inventiva e aplicação industrial são requisitos cumulativos da patente de invenção. É preciso examinar também exclusões e procedimentos pertinentes.",
+        "articles": [
+          "8"
+        ],
+        "topic": "patentes/requisitos"
+      },
+      {
+        "title": "Escolher entre marca e patente",
+        "text": "A marca distingue produtos ou serviços; a patente protege uma solução técnica que atende aos requisitos legais. Um aplicativo pode ter marca, código protegido por direito autoral e outros elementos distintos. Cada modalidade tem seu próprio procedimento.",
+        "articles": [
+          "8",
+          "122",
+          "129"
+        ],
+        "topic": "marcas/marca"
+      },
+      {
+        "title": "Do depósito à manutenção da patente",
+        "text": "O depósito não significa concessão. Acompanhe a publicação, o exame e as exigências; confira também as anuidades. O prazo geral é contado do depósito, mas a situação concreta do título depende dos atos e decisões do processo.",
+        "articles": [
+          "33",
+          "40",
+          "84"
+        ],
+        "topic": "patentes/exame-anuidades"
+      }
+    ],
+    "verified_url": "https://planalto.gov.br/ccivil_03/leis/l9279.htm",
+    "checked": "2026-12-17",
+    "review": "Conferência documental dos dispositivos indicados; revisão jurídica independente pendente.",
+    "relations": [
+      {
+        "source": "autor",
+        "reason": "Proteções diferentes para criação e sinais distintivos"
+      },
+      {
+        "source": "soft",
+        "reason": "Proteção do código e limites da patenteabilidade"
+      }
+    ]
+  },
+  "ecad": {
+    "title": "Estatuto Digital da Criança e do Adolescente",
+    "summary": "O ECA Digital estabelece regras de proteção de crianças e adolescentes em ambientes digitais. A norma trata de serviços destinados a esse público ou de acesso provável por ele, com deveres relacionados à prevenção de riscos, proteção de dados, adequação etária e supervisão. Ela complementa o ECA e precisa ser interpretada com a LGPD e os regulamentos pertinentes. Entrou em vigor em 17 de março de 2026; consulte também o Decreto 12.880/2026 e os atos posteriores da ANPD.",
+    "example": "Em um serviço educacional que pode ser utilizado por menores, examine os riscos, as configurações de privacidade e as informações fornecidas aos responsáveis antes de publicar.",
+    "limit": "Não é uma obrigação uniforme para todo site. O enquadramento, a regulamentação e os deveres por tipo de serviço precisam ser conferidos, inclusive em conjunto com a LGPD.",
+    "aliases": "eca digital menores criança adolescente internet proteção idade supervisão parental 15211 15.211/2025 lei felca felca adultização vigência março 2026",
+    "points": [
+      {
+        "title": "Proteção prioritária",
+        "text": "Serviços abrangidos devem considerar o melhor interesse e adotar medidas proporcionais de privacidade, proteção de dados e segurança.",
+        "articles": [
+          "3"
+        ],
+        "topic": "internet/infancia"
+      },
+      {
+        "title": "Aferição de idade",
+        "text": "Informações coletadas para verificar a idade não podem ser reaproveitadas para outros propósitos. A lei prevê deveres técnicos específicos para serviços abrangidos.",
+        "articles": [
+          "13",
+          "14"
+        ],
+        "topic": "internet/infancia"
+      },
+      {
+        "title": "Supervisão e informação",
+        "text": "Serviços abrangidos devem oferecer informações acessíveis sobre riscos e medidas de segurança e recursos para apoiar a supervisão parental, conforme o tipo de serviço.",
+        "articles": [
+          "16",
+          "17"
+        ],
+        "topic": "lgpd/criancas"
+      },
+      {
+        "title": "Vigência e regulamentação",
+        "text": "A Lei 15.352/2026 fixou a entrada em vigor em 17 de março de 2026. O Decreto 12.880, de 18 de março de 2026, regulamenta o ECA Digital. Confira os atos da ANPD e os requisitos aplicáveis ao tipo de serviço.",
+        "articles": [
+          "41-A"
+        ],
+        "topic": "internet/infancia"
+      },
+      {
+        "title": "Serviços usados por crianças e adolescentes",
+        "text": "Avalie a finalidade do produto e a probabilidade de acesso por menores, além das regras específicas do ECA Digital. Um ambiente educacional deve considerar a proteção da privacidade e a adequação de recursos à idade. A lei possui obrigações próprias, que precisam ser lidas junto ao regulamento.",
+        "articles": [
+          "1",
+          "2",
+          "3"
+        ],
+        "topic": "internet/infancia"
+      }
+    ],
+    "verified_url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm",
+    "checked": "2026-12-17",
+    "review": "Conferência documental dos dispositivos indicados; revisão jurídica independente pendente.",
+    "relations": [
+      {
+        "source": "eca",
+        "reason": "Proteção integral e direitos fundamentais"
+      },
+      {
+        "source": "lgpd",
+        "reason": "Privacidade e tratamento de dados"
+      },
+      {
+        "source": "eca_decreto",
+        "reason": "Regulamentação de 18/03/2026"
+      },
+      {
+        "source": "lgpd_15352",
+        "reason": "Vigência a partir de 17/03/2026"
+      },
+      {
+        "source": "cdc",
+        "reason": "Proteção nas relações de consumo"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "17/09/2025",
+        "text": "Publicação do ECA Digital, Lei 15.211/2025 (Lei Felca).",
+        "source": "ecad"
+      },
+      {
+        "date": "25/02/2026",
+        "text": "Lei 15.352/2026 fixa a vigência do ECA Digital.",
+        "source": "lgpd_15352"
+      },
+      {
+        "date": "17/03/2026",
+        "text": "Entrada em vigor do ECA Digital.",
+        "source": "ecad"
+      },
+      {
+        "date": "18/03/2026",
+        "text": "Decreto 12.880 regulamenta o ECA Digital.",
+        "source": "eca_decreto"
+      },
+      {
+        "date": "15/09/2026",
+        "text": "Lei 15.504/2026 acrescenta o art. 36-A: destinação das multas por cinco anos ao Fundo Nacional para a Criança e o Adolescente, para políticas e projetos de proteção. Publicada em 15/09/2026.",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15504.htm"
+      }
+    ]
+  },
+  "lgpd_15352": {
+    "title": "Alterações de 2026: Agência Nacional de Proteção de Dados",
+    "summary": "A Lei 15.352/2026 altera a LGPD para dispor sobre a Agência Nacional de Proteção de Dados, além de alterar outras normas, inclusive o início da vigência do ECA Digital.",
+    "example": "Se uma explicação anterior usa a denominação Autoridade Nacional de Proteção de Dados, confira se está descrevendo a instituição atual ou uma redação histórica.",
+    "limit": "Esta página não substitui a leitura das alterações na LGPD compilada e do Estatuto Digital. Não se presume que todos os atos anteriores tenham sido revogados ou alterados.",
+    "aliases": "anpd agência autoridade proteção dados alteração 2026 15352 15.352/2026",
+    "points": [
+      {
+        "title": "Nome e organização institucional",
+        "text": "A denominação atual é Agência Nacional de Proteção de Dados (ANPD), conforme as alterações da LGPD. Confira a redação compilada antes de usar definições anteriores.",
+        "articles": [
+          "1"
+        ],
+        "topic": "lgpd/encarregado"
+      },
+      {
+        "title": "Relação com o ECA Digital",
+        "text": "O art. 19 acrescenta o art. 41-A ao Estatuto Digital, fixando o início da sua vigência em 17 de março de 2026. Consulte também os regulamentos pertinentes.",
+        "articles": [
+          "19"
+        ],
+        "topic": "internet/infancia"
+      },
+      {
+        "title": "O que muda para quem usa o site",
+        "text": "A lei altera a estrutura institucional da ANPD. Para exercer direitos de proteção de dados, comece pelo controlador e use os canais oficiais da Agência quando cabíveis. Uma mudança institucional não elimina os deveres previstos na LGPD.",
+        "articles": [
+          "1"
+        ],
+        "topic": "lgpd/encarregado"
+      }
+    ],
+    "verified_url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15352.htm",
+    "checked": "2026-12-17",
+    "review": "Conferência documental dos dispositivos indicados; revisão jurídica independente pendente.",
+    "relations": [
+      {
+        "source": "lgpd",
+        "reason": "Alterações na organização da ANPD"
+      },
+      {
+        "source": "ecad",
+        "reason": "Data de início da vigência"
+      }
+    ]
+  },
+  "lai": {
+    "title": "Lei de Acesso à Informação (LAI)",
+    "summary": "A Lei de Acesso à Informação permite solicitar informações públicas aos órgãos e entidades abrangidos pela norma. O pedido deve identificar a informação desejada e observar o canal de atendimento adequado. Não é preciso justificar o interesse em receber a informação. Quando o acesso imediato não for possível, a lei prevê prazos e possibilidade de recurso. Informações pessoais e outras informações protegidas podem ter restrições específicas.",
+    "example": "Um cidadão pode pedir os critérios usados por um órgão público para contratar um serviço digital, sem explicar por que deseja a informação.",
+    "limit": "O pedido não dá acesso irrestrito aos dados pessoais de outras pessoas. Não confunda acesso a informações públicas com o exercício dos direitos da LGPD.",
+    "aliases": "lai acesso informação transparência 12527 12.527/2011",
+    "points": [
+      {
+        "title": "Como pedir",
+        "text": "Identifique-se e descreva a informação que pretende obter. Não é necessário justificar um pedido de informação de interesse público.",
+        "articles": [
+          "10"
+        ],
+        "topic": "internet/acesso"
+      },
+      {
+        "title": "Quando chega a resposta",
+        "text": "O acesso à informação disponível deve ser imediato. Se não for possível, a resposta deve ocorrer em até 20 dias, com possibilidade de prorrogação por mais 10 dias mediante justificativa expressa.",
+        "articles": [
+          "11"
+        ],
+        "topic": "internet/prazo-lai"
+      },
+      {
+        "title": "Respeito à privacidade",
+        "text": "O acesso a informações pessoais obedece às regras específicas do artigo 31. Transparência pública não significa exposição irrestrita de dados de terceiros.",
+        "articles": [
+          "31"
+        ],
+        "topic": "lgpd/direitos"
+      },
+      {
+        "title": "Informação pública e dados pessoais",
+        "text": "Uma pessoa pode solicitar informações públicas sem precisar explicar por que deseja recebê-las. Isso não torna todos os dados mantidos pelo poder público de livre divulgação. A lei possui restrições para informações pessoais e prevê procedimentos próprios.",
+        "articles": [
+          "10",
+          "31"
+        ],
+        "topic": "internet/acesso"
+      }
+    ],
+    "verified_url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+    "checked": "2026-12-17",
+    "review": "Conferência documental do recorte indicado; revisão jurídica independente e integral pendente.",
+    "relations": [
+      {
+        "source": "lgpd",
+        "reason": "Acesso à informação e proteção de dados pessoais"
+      },
+      {
+        "source": "hd",
+        "reason": "Acesso e retificação de dados pessoais em hipóteses próprias"
+      }
+    ]
+  },
+  "mci": {
+    "title": "Marco Civil da Internet",
+    "summary": "O Marco Civil da Internet estabelece princípios, direitos e deveres para o uso da internet no Brasil. Ele aborda privacidade, registros de conexão e de acesso a aplicações, neutralidade de rede e responsabilidade de provedores. Para compreender a obrigação de um site ou aplicativo, identifique o serviço prestado e o tipo de informação ou conteúdo envolvido. A interpretação da responsabilidade por conteúdo de terceiros também exige observar decisões do STF e regulamentos posteriores.",
+    "example": "Uma plataforma deve informar como trata dados e avaliar quais registros a lei exige que mantenha.",
+    "limit": "A responsabilidade por conteúdo de terceiros exige a leitura da legislação e da jurisprudência aplicável, inclusive decisões posteriores do STF. Este resumo não determina responsabilidade.",
+    "aliases": "marco civil internet privacidade registros conexão 12965",
+    "points": [
+      {
+        "title": "Direitos de quem usa a internet",
+        "text": "A lei protege a privacidade e o sigilo das comunicações nos termos legais e prevê informação clara sobre o tratamento de dados.",
+        "articles": [
+          "7"
+        ],
+        "topic": "internet/marco"
+      },
+      {
+        "title": "Registros não são todos iguais",
+        "text": "Os registros de conexão e de acesso a aplicações têm regimes distintos. A guarda de registros de acesso prevista no art. 15 se aplica às condições descritas nele, e não indistintamente a todo site.",
+        "articles": [
+          "10",
+          "13",
+          "15"
+        ],
+        "topic": "internet/registros"
+      },
+      {
+        "title": "Privacidade e registros de acesso",
+        "text": "A guarda de registros e a divulgação de dados são questões diferentes. O Marco Civil estabelece regras para registros de conexão e de acesso a aplicações, além de requisitos para sua disponibilização. Confira a modalidade do serviço e as condições de cada dispositivo.",
+        "articles": [
+          "10",
+          "13",
+          "15"
+        ],
+        "topic": "internet/registros"
+      }
+    ],
+    "verified_url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm",
+    "checked": "2026-12-17",
+    "review": "Conferência documental do recorte indicado; revisão jurídica independente e integral pendente.",
+    "relations": [
+      {
+        "source": "lgpd",
+        "reason": "Proteção de dados no ambiente digital"
+      },
+      {
+        "source": "ecad",
+        "reason": "Proteção de menores online"
+      }
+    ]
+  },
+  "hd": {
+    "title": "Lei do Habeas Data",
+    "summary": "O habeas data é uma via judicial para conhecer informações sobre si em registros públicos ou de caráter público, retificar dados ou, em situações previstas, registrar contestação.",
+    "example": "Uma pessoa que encontra informação incorreta a seu respeito pode pedir a correção à entidade que guarda o registro e preservar a prova do pedido.",
+    "limit": "Não serve para obter indiscriminadamente informações de terceiros. As condições processuais e provas do pedido anterior devem ser avaliadas.",
+    "aliases": "habeas data dados próprios retificação 9507",
+    "points": [
+      {
+        "title": "Para que serve",
+        "text": "Permite acesso aos próprios dados, correção e anotação de contestação nas hipóteses da lei.",
+        "articles": [
+          "7"
+        ],
+        "topic": "internet/acesso"
+      },
+      {
+        "title": "Antes da ação",
+        "text": "O artigo 8 exige prova da recusa ou de que passou o prazo ali previsto sem decisão.",
+        "articles": [
+          "8"
+        ],
+        "topic": "internet/acesso"
+      },
+      {
+        "title": "Quando existe uma informação incorreta",
+        "text": "Se um cadastro de caráter público contém informação sobre você, procure o responsável e peça acesso ou correção. Guarde a resposta ou prova da recusa; a lei exige condições para o habeas data. Não é um meio de obter livremente dados de terceiros.",
+        "articles": [
+          "7",
+          "8"
+        ],
+        "topic": "internet/acesso"
+      }
+    ],
+    "verified_url": "https://www.planalto.gov.br/ccivil_03/leis/l9507.htm",
+    "checked": "2026-12-17",
+    "review": "Conferência documental do recorte indicado; revisão jurídica independente e integral pendente.",
+    "relations": [
+      {
+        "source": "lai",
+        "reason": "Acesso a informação pública"
+      },
+      {
+        "source": "lgpd",
+        "reason": "Direitos relativos a dados pessoais"
+      }
+    ]
+  },
+  "eca": {
+    "title": "Estatuto da Criança e do Adolescente (ECA)",
+    "summary": "O Estatuto da Criança e do Adolescente reúne regras para proteger crianças e adolescentes e assegurar seus direitos. A proteção integral abrange saúde, educação, dignidade, convivência familiar e comunitária, além da prevenção de violência e outras formas de violação. Família, sociedade e poder público têm responsabilidades na garantia desses direitos. Em ambientes digitais, o ECA deve ser lido em conjunto com o ECA Digital e a LGPD, especialmente quando serviços coletam dados, exibem imagens ou são acessados por menores.",
+    "example": "Uma plataforma educacional com fotos, contas e mensagens de alunos deve avaliar dignidade, imagem, finalidade dos dados, segurança e melhor interesse. O ECA orienta a proteção integral; a LGPD disciplina o tratamento de dados; o ECA Digital acrescenta deveres próprios para serviços abrangidos.",
+    "limit": "A aplicação conjunta do ECA, da LGPD e do ECA Digital depende da situação. Não basta uma autorização genérica.",
+    "aliases": "eca criança adolescente imagem 8069 estatuto infancia proteção integral lei felca eca digital 2026",
+    "points": [
+      {
+        "title": "Quem está protegido e o que significa prioridade",
+        "text": "Crianças e adolescentes são titulares de direitos; a proteção integral e a prioridade exigem atuação da família, sociedade e Estado, inclusive no acesso a políticas públicas.",
+        "articles": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "topic": "internet/infancia"
+      },
+      {
+        "title": "Respeito e dignidade",
+        "text": "A proteção da integridade física, psíquica e moral inclui a preservação da imagem e da identidade.",
+        "articles": [
+          "17",
+          "18"
+        ],
+        "topic": "internet/infancia"
+      },
+      {
+        "title": "Saúde, educação e convivência",
+        "text": "O estatuto assegura proteção à vida e à saúde, convivência familiar e comunitária e acesso à educação. A escola deve respeitar a dignidade do aluno; esses direitos não desaparecem quando a atividade é digital.",
+        "articles": [
+          "7",
+          "19",
+          "53"
+        ],
+        "topic": "internet/infancia"
+      },
+      {
+        "title": "Prevenir riscos e buscar proteção",
+        "text": "Prevenir ameaça ou violação de direitos é dever de todos. Quando direitos são ameaçados ou violados, a rede de proteção pode adotar medidas nos termos da lei; o Conselho Tutelar integra essa rede.",
+        "articles": [
+          "70",
+          "98",
+          "101",
+          "131"
+        ],
+        "topic": "internet/infancia"
+      },
+      {
+        "title": "Proteção no ambiente digital",
+        "text": "O ECA estabelece direitos gerais de crianças e adolescentes. Em serviços digitais, leia também a Lei 15.211/2025, que detalha obrigações específicas. Ao planejar um site para menores, avalie a exposição de dados, imagens e conteúdos, considerando o melhor interesse.",
+        "articles": [
+          "17",
+          "18",
+          "70"
+        ],
+        "topic": "internet/infancia"
+      }
+    ],
+    "verified_url": "https://www.planalto.gov.br/ccivil_03/leis/l8069compilado.htm",
+    "checked": "2026-12-17",
+    "review": "Conferência documental do recorte indicado; revisão jurídica independente e integral pendente.",
+    "relations": [
+      {
+        "source": "ecad",
+        "reason": "Proteção específica em ambientes digitais"
+      },
+      {
+        "source": "lgpd",
+        "reason": "Tratamento de dados de crianças e adolescentes, art. 14"
+      },
+      {
+        "source": "eca_decreto",
+        "reason": "Regulamentação do ECA Digital em 18/03/2026"
+      },
+      {
+        "source": "lgpd_15352",
+        "reason": "Vigência do ECA Digital e estrutura da ANPD"
+      },
+      {
+        "source": "cdc",
+        "reason": "Relações de consumo e publicidade"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "13/07/1990",
+        "text": "Instituição do ECA (Lei 8.069/1990).",
+        "source": "eca"
+      },
+      {
+        "date": "17/09/2025",
+        "text": "Publicação do ECA Digital, Lei 15.211/2025 (Lei Felca).",
+        "source": "ecad"
+      },
+      {
+        "date": "25/02/2026",
+        "text": "Lei 15.352/2026 fixa a vigência do ECA Digital.",
+        "source": "lgpd_15352"
+      },
+      {
+        "date": "17/03/2026",
+        "text": "Entrada em vigor do ECA Digital.",
+        "source": "ecad"
+      },
+      {
+        "date": "18/03/2026",
+        "text": "Decreto 12.880 regulamenta o ECA Digital.",
+        "source": "eca_decreto"
+      },
+      {
+        "date": "26/11/2026",
+        "text": "Lei 15.555/2026 altera os arts. 54, 56 e 57 do ECA: educação básica obrigatória e gratuita dos 4 aos 17 anos, programas suplementares e deveres de acompanhamento. Publicada e vigente em 27/11/2026.",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15555.htm"
+      }
+    ]
+  },
+  "ec115": {
+    "title": "Emenda Constitucional 115/2022",
+    "summary": "A Constituição passou a reconhecer expressamente a proteção de dados pessoais como direito fundamental, inclusive em meios digitais.",
+    "example": "Ao planejar um cadastro, trate a privacidade como um direito da pessoa, não como um benefício opcional do serviço.",
+    "limit": "A emenda não substitui as regras específicas da LGPD; a extensão de cada dever deve ser conferida na lei.",
+    "aliases": "constituição emenda 115 proteção dados fundamental",
+    "points": [
+      {
+        "title": "Direito fundamental",
+        "text": "A emenda acrescentou o inciso LXXIX ao art. 5º da Constituição.",
+        "articles": [
+          "1"
+        ],
+        "topic": "lgpd/alcance"
+      },
+      {
+        "title": "Por que a Constituição importa",
+        "text": "O reconhecimento constitucional da proteção de dados reforça sua condição de direito fundamental, inclusive nos meios digitais. A LGPD detalha deveres e direitos relacionados ao tratamento. Para entender uma operação concreta, consulte as duas normas e a regulamentação aplicável.",
+        "articles": [
+          "1"
+        ],
+        "topic": "lgpd/alcance"
+      }
+    ],
+    "verified_url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc115.htm",
+    "checked": "2026-12-17",
+    "review": "Conferência documental do recorte indicado; revisão jurídica independente e integral pendente.",
+    "relations": [
+      {
+        "source": "lgpd",
+        "reason": "Regulamentação da proteção de dados pessoais"
+      }
+    ]
+  },
+  "ling": {
+    "title": "Lei de Linguagem Simples",
+    "summary": "A Lei 15.263/2025 institui uma política para que a comunicação da administração pública seja fácil de encontrar, entender e usar. É também uma referência editorial útil para o Lei Direta.",
+    "example": "Uma instrução para solicitar informações deve começar pelo que a pessoa precisa fazer e explicar termos técnicos no próprio contexto.",
+    "limit": "A lei se dirige à administração pública. O Lei Direta adota seus princípios voluntariamente, sem se apresentar como órgão oficial.",
+    "aliases": "linguagem simples comunicação clara 15263",
+    "points": [
+      {
+        "title": "Escrever para quem usa",
+        "text": "Priorize as informações importantes, use frases diretas e explique jargões.",
+        "articles": [
+          "4",
+          "5"
+        ],
+        "topic": "internet/acesso"
+      },
+      {
+        "title": "Comunicação que permite agir",
+        "text": "Em um serviço público, uma instrução clara ajuda a pessoa a entender o que precisa fazer e quais documentos apresentar. Use palavras familiares, explique termos técnicos quando necessários e organize as etapas na ordem em que serão executadas.",
+        "articles": [
+          "4",
+          "5"
+        ],
+        "topic": "internet/acesso"
+      }
+    ],
+    "verified_url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15263.htm",
+    "checked": "2026-12-17",
+    "review": "Conferência documental do recorte indicado; revisão jurídica independente e integral pendente.",
+    "relations": [
+      {
+        "source": "lai",
+        "reason": "Comunicação compreensível no acesso a informações públicas"
+      },
+      {
+        "source": "lgpd",
+        "reason": "Transparência das informações aos titulares"
+      }
+    ]
+  },
+  "cdc": {
+    "title": "Código de Defesa do Consumidor (CDC)",
+    "summary": "O Código de Defesa do Consumidor estabelece regras para relações de consumo. O consumidor tem direito a informações claras sobre produtos e serviços e pode exigir o cumprimento de obrigações previstas na lei. Nas compras realizadas fora do estabelecimento comercial, existem regras específicas de arrependimento. Em um site de vendas, identifique o fornecedor, descreva a oferta, informe os custos e disponibilize os canais de atendimento aplicáveis. Confira também a regulamentação do comércio eletrônico.",
+    "example": "Uma loja online deve apresentar condições claras da compra e facilitar o acesso às informações sobre o serviço.",
+    "limit": "A incidência do CDC e as consequências jurídicas dependem da relação concreta e das condições legais.",
+    "aliases": "cdc consumidor comércio eletrônico 8078",
+    "points": [
+      {
+        "title": "Informação clara",
+        "text": "Entre os direitos básicos estão a informação adequada e clara e a proteção contra práticas abusivas.",
+        "articles": [
+          "6"
+        ],
+        "topic": "procedimentos/consumo-online"
+      },
+      {
+        "title": "Compra fora do estabelecimento",
+        "text": "O art. 49 prevê o direito de arrependimento em sete dias nas condições nele estabelecidas.",
+        "articles": [
+          "49"
+        ],
+        "topic": "procedimentos/consumo-online"
+      },
+      {
+        "title": "Antes de concluir uma compra online",
+        "text": "Confira a identidade do fornecedor, as características do produto, o preço e as condições da oferta. Guarde a confirmação da compra e o registro de eventual solicitação. A existência de um formulário de atendimento não afasta os direitos previstos na lei.",
+        "articles": [
+          "6",
+          "49"
+        ],
+        "topic": "procedimentos/consumo-online"
+      }
+    ],
+    "verified_url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "checked": "2026-12-17",
+    "review": "Conferência documental do recorte indicado; revisão jurídica independente e integral pendente.",
+    "relations": [
+      {
+        "source": "ecad",
+        "reason": "Proteção de crianças e adolescentes em serviços digitais"
+      },
+      {
+        "source": "eca",
+        "reason": "Proteção integral"
+      },
+      {
+        "source": "lgpd",
+        "reason": "Tratamento de dados em relações de consumo"
+      }
+    ]
+  },
+  "cc": {
+    "title": "Código Civil",
+    "summary": "O Código Civil disciplina relações privadas, contratos e responsabilidade civil. Em projetos digitais, ajuda a estudar danos, deveres e obrigações entre pessoas e organizações.",
+    "example": "Uma divulgação indevida de informações pode exigir a análise de dano, conduta e nexo entre ambos.",
+    "limit": "Nem todo descumprimento gera automaticamente indenização. É preciso verificar os requisitos da responsabilidade e as regras especiais aplicáveis.",
+    "aliases": "civil responsabilidade dano contrato 10406",
+    "points": [
+      {
+        "title": "Ato ilícito e reparação",
+        "text": "O Código trata da violação de direitos com dano, do abuso de direito e da obrigação de reparar.",
+        "articles": [
+          "186",
+          "187",
+          "927"
+        ],
+        "topic": "responsabilidade/dano-civil"
+      },
+      {
+        "title": "Quando um dano pode gerar responsabilidade",
+        "text": "A ocorrência de um prejuízo não permite calcular automaticamente a indenização. É preciso avaliar a conduta, o dano, a relação entre ambos e a regra de responsabilidade aplicável. Preserve documentos sobre os fatos sem divulgar informações privadas desnecessárias.",
+        "articles": [
+          "186",
+          "187",
+          "927"
+        ],
+        "topic": "responsabilidade/dano-civil"
+      }
+    ],
+    "verified_url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "checked": "2026-12-17",
+    "review": "Conferência documental do recorte indicado; revisão jurídica independente e integral pendente.",
+    "relations": [
+      {
+        "source": "eca",
+        "reason": "Direitos de personalidade e proteção de menores"
+      },
+      {
+        "source": "autor",
+        "reason": "Direitos e responsabilidade civil em relações envolvendo obras"
+      }
+    ]
+  },
+  "cp": {
+    "title": "Código Penal",
+    "summary": "O Código Penal define crimes e penas. Para o estudo de projetos digitais, é útil distinguir crimes contra direitos autorais, sigilo e outros bens jurídicos de consequências administrativas ou civis.",
+    "example": "Uma reclamação sobre o uso de uma obra não demonstra por si só que houve crime; é necessário conferir os elementos da norma penal.",
+    "limit": "Não use um simulador para prever condenação. Tipificação, autoria, circunstâncias e legislação aplicável precisam de avaliação específica.",
+    "aliases": "código penal crime pena direitos autorais 2848",
+    "points": [
+      {
+        "title": "Sigilo",
+        "text": "A divulgação de documento ou correspondência confidencial sem justa causa pode constituir crime quando preenchidos os requisitos da lei.",
+        "articles": [
+          "153",
+          "154"
+        ],
+        "topic": "responsabilidade/tipos"
+      },
+      {
+        "title": "Pena e reparação são diferentes",
+        "text": "As consequências penais dependem do tipo legal e da decisão competente; indenização e sanção administrativa seguem regras próprias.",
+        "articles": [
+          "184"
+        ],
+        "topic": "responsabilidade/autor"
+      },
+      {
+        "title": "Diferencie crime de infração administrativa",
+        "text": "Uma violação de direitos pode ter consequências em esferas distintas. O Código Penal descreve condutas e penas específicas; uma sanção administrativa da ANPD ou uma indenização civil segue outros requisitos. O enquadramento depende dos fatos e da legislação aplicável.",
+        "articles": [
+          "153",
+          "154",
+          "184"
+        ],
+        "topic": "responsabilidade/tipos"
+      }
+    ],
+    "verified_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "checked": "2026-12-17",
+    "review": "Conferência documental do recorte indicado; revisão jurídica independente e integral pendente.",
+    "relations": [
+      {
+        "source": "eca",
+        "reason": "Proteção de crianças e adolescentes e regras penais específicas"
+      },
+      {
+        "source": "mci",
+        "reason": "Direitos e responsabilidades no ambiente digital"
+      }
+    ]
+  }
+}

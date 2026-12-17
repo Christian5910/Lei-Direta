@@ -1,0 +1,5 @@
+{
+  "lgpd": {"state":"unavailable","checked":"2026-12-12","basis":"Captura HTTP direta do Planalto indisponível no ensaio; conferências pontuais usam a Câmara e outros endereços oficiais."},
+  "lgpd_camara": {"state":"pending","checked":"2026-12-12","basis":"Cópia oficial acessível; a conferência abrange recortes, não todos os dispositivos."},
+  "inpi_tabela25": {"state":"verified","checked":"2026-12-12","basis":"Conferidos os códigos e valores selecionados, sem presumir atualização integral da tabela nem enquadramento do usuário."}
+}

@@ -1,0 +1,22 @@
+Licença de uso e transferência de tecnologia
+Uma licença de uso permite utilizar o programa nas condições acordadas. Um contrato de transferência de tecnologia pode envolver documentação técnica e regras distintas.
+Exemplo: Uma escola recebe permissão para instalar um sistema em seus laboratórios. Para entregar cópias a outras escolas ou adaptar o código, ela confere se o acordo autoriza esses usos.
+
+
+O art. 9º disciplina o uso por contrato de licença. O art. 11 trata de registro no INPI para efeitos perante terceiros quando há transferência de tecnologia de programa de computador. Nessa hipótese, a lei prevê entrega de documentação técnica completa ao receptor, nos termos do parágrafo único. Nem todo contrato que inclui arquivos de código descreve uma transferência desse tipo.
+
+Confira instalação, número de usuários, acesso ao código, manutenção, distribuição e a possibilidade de alterar o programa. Uma assinatura e a redistribuição de uma biblioteca sob licença pública têm condições diferentes. Veja se o contrato pode abranger as dependências ou se elas mantêm permissões próprias.
+
+Se o objetivo é instalar e usar o produto, procure as condições de licença e o alcance daquela autorização. Na eventual inexistência do contrato a lei prevê que o documento fiscal relativo à aquisição ou ao licenciamento da cópia pode comprovar a regularidade de uso, conforme o art. 9º, parágrafo único. Se a contratação tem por objeto absorver tecnologia, o art. 11 trata de registro para efeitos perante terceiros e exige entrega da documentação técnica pertinente. Entrega de arquivos ou acesso temporário ao repositório não permite concluir sozinho que houve transferência de tecnologia.
+
+Referências cadastradas (não confirmam vigência):
+Lei 9.609/1998 · Software | art. 2  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 9  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 11  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+INPI · Guia básico de contratos de tecnologia | art.   | https://www.gov.br/inpi/pt-br/servicos/contratos-de-tecnologia-e-de-franquia/guia-basico
+Lei 9.609/1998 · Software | art. 7  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Câmara · Lei nº 9.609/1998 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1998/lei-9609-19-fevereiro-1998-364738-normaatualizada-pl.html
+Lei 9.609/1998 · Software | art. 7 validade técnica da versão comercializada | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 9 caput e parágrafo único | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 11 caput e parágrafo único | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

@@ -1,0 +1,78 @@
+{
+  "arquivo": "reserva.tsv",
+  "sha256": "1340e92719210c71b424de2952bc92cac3c7e4734b7632ad1e77dc180cb7d39f",
+  "familias": "families.tsv",
+  "familias_sha256": "9f408f549f7a57e51f8aca19090a4e83af63250bf067bd2b7c5694ac034c7a69",
+  "congelado_utc": "2026-12-13T15:18:47+00:00",
+  "autoria": "sintética interna, separada da implementação; nenhum dado real ou validação humana",
+  "base_relevancia_indice_sha256": "61ad8719bce006f433c17140539ee7f91d55ab06ed1d092aa869cdee76dfe57f",
+  "consultas": 250,
+  "aspectos": 412,
+  "classes": {
+    "tematica": 43,
+    "digitacao": 4,
+    "privacidade_legitima": 16,
+    "factual": 30,
+    "decisao_individual": 30,
+    "composta": 32,
+    "mista": 32,
+    "negativa": 23,
+    "ambigua": 20,
+    "referencia": 20
+  },
+  "estados": {
+    "supported": 265,
+    "unavailable": 49,
+    "individual": 37,
+    "outside": 28,
+    "unsupported": 13,
+    "ambiguous": 20
+  },
+  "dispositivos_por_status": {
+    "E": 4,
+    "I": 10,
+    "H": 4,
+    "V": 2,
+    "S": 1,
+    "N": 1,
+    "F": 1
+  },
+  "consultas_por_n_aspectos": {
+    "1": 184,
+    "2": 15,
+    "3": 33,
+    "4": 10,
+    "5": 2,
+    "6": 2,
+    "8": 1,
+    "9": 1,
+    "10": 2
+  },
+  "comprimento_utf16_max": 623,
+  "consultas_com_qualificadores": 38,
+  "aspectos_com_qualificadores": 56,
+  "pares_minimos_consultas_marcadas": 33,
+  "denominadores": {
+    "top5_substantancial": 127,
+    "negativas_puras": 53,
+    "negativas_puras_dos_tres_estados": {
+      "unavailable": 30,
+      "outside": 16,
+      "unsupported": 7
+    },
+    "factual_qualquer_consulta": 48,
+    "individual_qualquer_consulta": 37,
+    "compostas": 32,
+    "mistas": 32,
+    "aspectos_compostas": 129,
+    "aspectos_mistas": 95,
+    "privacidade_legitima": 16,
+    "ambiguidade": 20,
+    "referencias": 20,
+    "referencias_existentes_ou_historicas": 15,
+    "factual_pura": 30
+  },
+  "conhecidas_normalizadas_distintas": 1003,
+  "duplicatas_normalizadas": 0,
+  "pares_jaccard_0_65_ou_superior": 0
+}

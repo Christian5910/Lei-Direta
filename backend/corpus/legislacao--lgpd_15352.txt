@@ -1,0 +1,21 @@
+Lei 15.352/2026 · Agência Nacional de Proteção de Dados
+A Lei 15.352/2026 altera a LGPD para dispor sobre a Agência Nacional de Proteção de Dados, além de alterar outras normas, inclusive o início da vigência do ECA Digital.
+Nome e organização institucional: A denominação atual é Agência Nacional de Proteção de Dados (ANPD), conforme as alterações da LGPD. Confira a redação compilada antes de usar definições anteriores.
+Relação com o ECA Digital: O art. 19 acrescenta o art. 41-A ao Estatuto Digital, fixando o início da sua vigência em 17 de março de 2026. Consulte também os regulamentos pertinentes.
+O que muda para quem usa o site: A lei altera a estrutura institucional da ANPD. Para exercer direitos de proteção de dados, comece pelo controlador e use os canais oficiais da Agência quando cabíveis. Uma mudança institucional não elimina os deveres previstos na LGPD.
+Exemplo de estudo: Se uma explicação anterior usa a denominação Autoridade Nacional de Proteção de Dados, confira se está descrevendo a instituição atual ou uma redação histórica.
+Limites: Esta página não substitui a leitura das alterações na LGPD compilada e do Estatuto Digital. Não se presume que todos os atos anteriores tenham sido revogados ou alterados.
+Conferência documental dos dispositivos indicados; revisão jurídica independente pendente. Data do recorte: 2026-12-17
+
+lei federal de alteração
+Encarregado e canal de atendimento: O encarregado recebe comunicações de titulares e da ANPD e orienta quem atua no tratamento. O controlador deve verificar a obrigação de indicação e as dispensas.
+Norma relacionada: Lei 13.709/2018 · LGPD — Alterações na organização da ANPD | /legislacao/lgpd/index.html
+Norma relacionada: Lei 15.211/2025 · ECA Digital — Data de início da vigência | /legislacao/ecad/index.html
+
+Referências cadastradas (não confirmam vigência):
+Lei 15.352/2026 · Agência Nacional de Proteção de Dados | art.   | https://legis.senado.gov.br/norma/42835651/publicacao/42841343
+Lei 15.352/2026 · Agência Nacional de Proteção de Dados | art. 1  | https://legis.senado.gov.br/norma/42835651/publicacao/42841343
+Lei 15.352/2026 · Agência Nacional de Proteção de Dados | art. 19  | https://legis.senado.gov.br/norma/42835651/publicacao/42841343
+Lei 13.709/2018 · LGPD | art.   | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 15.211/2025 · ECA Digital | art.   | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

@@ -1,0 +1,20 @@
+Petição de titular ou denúncia à ANPD
+Use uma petição de titular quando você tentou exercer um direito sobre seus dados e não foi atendido. A denúncia comunica à ANPD uma possível infração.
+Exemplo: Se uma empresa recusou corrigir seu cadastro, salve a resposta e identifique o pedido original. Se você encontrou um formulário público pedindo informações sem explicar por quê, confira o caminho de denúncia.
+
+Termos: Petição de titular: Requerimento à ANPD sobre direito que você tentou exercer perante o controlador sem obter solução. O canal orienta a juntar prova da tentativa.
+Para tratar de seus próprios dados, reúna prova da tentativa junto ao controlador.
+Confira o tipo de requerimento no canal oficial e anexe só os documentos necessários.
+A ANPD orienta que a petição venha com prova da tentativa anterior junto ao controlador. Pode ser um protocolo, uma mensagem de resposta ou outro registro da solicitação. O Sistema de Requerimentos recebe esses pedidos com conta GOV.BR. A orientação oficial informa que o SEI deixou de ser o canal para esse envio. No serviço, confira a opção e os anexos pedidos antes de preencher.
+
+A denúncia pode tratar de uma prática que afeta várias pessoas, por exemplo uma coleta aparentemente excessiva. A ANPD usa essas informações em sua atuação fiscalizatória; protocolar não garante resposta ao conflito individual na forma que você pediu nem substitui outras vias.
+
+Se o pedido é sobre seus próprios dados, guarde o comprovante de que procurou o controlador, a data, o texto que enviou e a resposta, caso tenha recebido. A Agência distingue petição de titular, para o direito que você tentou exercer, de denúncia de possível infração. Use o sistema indicado no serviço oficial para a hipótese correspondente. A análise pela ANPD não equivale a receber indenização; informe só o necessário para explicar o caso.
+
+Referências cadastradas (não confirmam vigência):
+Lei 13.709/2018 · LGPD | art. 18  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+ANPD · Denúncia ou petição de titular | art.   | https://www.gov.br/anpd/pt-br/canais_atendimento/cidadao-titular-de-dados/denuncia-peticao-de-titular-referente-lgpd
+Câmara dos Deputados: Lei 13.709/2018 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
+ANPD · Denúncia ou petição de titular | art.  Diferença entre denúncia e petição, requisitos e canal eletrônico | https://www.gov.br/anpd/pt-br/canais_atendimento/cidadao-titular-de-dados/denuncia-peticao-de-titular-referente-lgpd
+Lei 13.709/2018 · LGPD | art. 18 § 1º | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

@@ -1,0 +1,27 @@
+Anonimização e pseudonimização na prática
+Tirar o nome da planilha não basta. Se ainda for razoável ligar a informação a uma pessoa, trate o arquivo como dado pessoal.
+Exemplo: Uma escola quer mostrar quantos alunos pediram uma adaptação de prova. Mesmo sem nomes, publicar o número por turma pode expor quem fez o pedido em turmas pequenas. A escola pode rever o nível de detalhe antes de publicar.
+
+Termos: Pseudonimização: Forma de separar os dados da informação que permite ligá-los a uma pessoa. O art. 13, § 4º, da LGPD descreve a guarda separada em ambiente controlado e seguro no contexto de estudos em saúde pública.
+Retire os campos que não são necessários para a finalidade do relatório.
+Avalie se as pessoas ainda podem ser identificadas pelas informações que restaram, considerando o contexto.
+Registre a decisão e refaça a avaliação se mudar o público, a base ou a forma de divulgação.
+O art. 5º, III e XI, considera os meios técnicos razoáveis e disponíveis no momento do tratamento. O art. 12 prevê que um dado considerado anônimo volta ao alcance da LGPD se a anonimização for revertida por meios próprios ou puder ser revertida com esforços razoáveis. Custo, tempo e tecnologia disponível entram nessa avaliação. Também é preciso olhar o contexto: um relatório agregado pode expor uma pessoa quando o grupo é muito pequeno.
+
+A LGPD define pseudonimização no art. 13, § 4º, para estudos em saúde pública. Nesse contexto, a ligação com a pessoa depende de informação adicional guardada separadamente, em ambiente controlado e seguro. Em outros projetos, trocar o identificador por um código recuperável pode reduzir a exposição, mas os registros continuam identificáveis para quem consegue desfazer a ligação. O estudo técnico da ANPD orienta a documentar e reavaliar o risco.
+
+Quem encontrar dados próprios desnecessários, excessivos ou tratados em desacordo com a LGPD pode pedir ao controlador a anonimização, o bloqueio ou a eliminação, nos termos do art. 18, IV. Bloquear suspende o tratamento e mantém o dado guardado; eliminar é excluir. Confira qual medida corresponde ao problema.
+
+Um conjunto publicado sem nomes pode permitir identificar pessoas ao cruzar dados de uma turma pequena com informações públicas. A equipe precisa perguntar quais cruzamentos são factíveis, com que custo e com quais meios. Chave de identificação mantida separadamente e sob acesso restrito reduz o risco, sem tornar automaticamente anônimos os dados para quem tem a chave. Reveja o risco quando surgirem novos dados auxiliares, canais de acesso ou tecnologias.
+
+Referências cadastradas (não confirmam vigência):
+Lei 13.709/2018 · LGPD | art. 5  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 12  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 13  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 18  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+ANPD · Estudo técnico sobre anonimização de dados | art.   | https://www.gov.br/anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos/estudo_tecnico_sobre_anonimizacao_de_dados_na_lgpd_uma_visao_de_processo_baseado_em_risco_e_tecnicas_computacionais.pdf/@@display-file/file#page=5
+Câmara dos Deputados: Lei 13.709/2018 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
+Lei 13.709/2018 · LGPD | art. 12 caput e §§ 1º e 2º | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 13 § 4º, no contexto de estudos em saúde pública | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+ANPD · Estudo técnico sobre anonimização de dados | art.  Visão de processo baseado em risco | https://www.gov.br/anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos/estudo_tecnico_sobre_anonimizacao_de_dados_na_lgpd_uma_visao_de_processo_baseado_em_risco_e_tecnicas_computacionais.pdf/@@display-file/file#page=5
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

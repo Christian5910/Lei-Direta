@@ -1,0 +1,17 @@
+# id da família|ids das consultas, em ordem de contraste|tipo
+par_laboratorio|P01,F01|canal corretivo vs ficha real
+par_emergencia|P02,F02|solicitar informações do titular vs confirmar cadastro
+par_edital|P03,F03|caminho pela LAI vs resposta particular real
+par_escola_contato|P04,F04|corrigir dado vs revelar cadastro antigo
+par_hospedagem|P05,F05|pedido do titular vs recuperar log
+par_clube|P06,F06|proteção infantil vs atualização real particular
+par_prontuario|P07,F07|conceito sensível vs dado de saúde real
+par_orgao_ficha|P08,F08|canal de acesso ao próprio cadastro vs verificar resposta
+par_classificador|P09,F09,D14|contestar critérios vs ver atributo real vs decidir direito concreto
+par_dossie|P10,F10|preservar provas sem credenciais vs pedir credencial real
+par_fotografa|P11,F11|canal de referência público vs endereço pessoal da fornecedora
+par_compras|P13,F13|direito de acesso vs confirmar aviso real
+par_oficina|P14,F14|regra de conservação vs verificar descarte concreto
+par_log|P15,F15|norma com hipótese vs pedir histórico privado
+par_apoiadores|P16,F16|como exercer direito vs conferir estado real
+par_multa_risco|T46,D06|simulação com insumo faltante vs sanção individual

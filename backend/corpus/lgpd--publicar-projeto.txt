@@ -1,0 +1,22 @@
+Privacidade antes de publicar um site
+Antes de abrir um site ao público, faça a mesma jornada que o visitante: abra uma página, use a busca, reveja as preferências e procure o canal de privacidade.
+Exemplo: Uma busca pode funcionar inteiramente no navegador e ainda aparecer no histórico se a pergunta for colocada no endereço. Teste esse detalhe antes de descrever a busca como privada.
+
+
+Comece pelas funções e anote onde cada dado vai parar: aparelho, hospedagem ou empresa externa. Confira se o projeto precisa de conta, métricas e players externos para funcionar. Se uma função não precisa identificar a pessoa, reduza a coleta. Defina a base para cada operação, o prazo de descarte e quem pode consultar os dados.
+
+Escreva o aviso depois de testar o fluxo. Diga quem decide o tratamento, quais finalidades existem, o que é compartilhado e como exercer direitos. Refaça o teste quando instalar outro formulário, player ou serviço. Explique o que o visitante pode controlar sem desativar o que é necessário para a página funcionar.
+
+Antes de adicionar cadastro, boletim ou um player na página, escreva como a função deveria funcionar e teste o que o navegador envia na prática. Um site só de leitura pode não ter motivo para gravar o nome de cada leitor. Se a nova função guardar dados, atualize finalidade, base legal, retenção, destinatários e canal de atendimento antes da publicação. Aplique medidas de segurança desde a concepção, inclusive nos backups e serviços contratados.
+
+Referências cadastradas (não confirmam vigência):
+Lei 13.709/2018 · LGPD | art. 6  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 7  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 9  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 46  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+ANPD: segurança para agentes de pequeno porte | art.   | https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte
+Câmara dos Deputados: Lei 13.709/2018 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
+Lei 13.709/2018 · LGPD | art. 6 I a III, VI e X | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 9 I a VII | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 46 caput e § 2º | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

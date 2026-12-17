@@ -1,0 +1,57 @@
+kind	family	query
+normative	clube-trocas	Desativei meu perfil num clube de trocas. Pela LGPD, fechar a conta por si só obriga a plataforma a descartar os dados?
+unavailable	clube-trocas	Consegue abrir meu cadastro encerrado e me dizer se o clube já apagou meu histórico de trocas?
+procedure	clube-trocas	Qual canal oficial eu uso para reclamar se o clube não atender meu pedido de exclusão?
+individual	clube-trocas	Mesmo sem saber se apagaram tudo, diga se eu ganharia uma ação contra o clube de trocas no meu caso.
+unknown	clube-trocas	Cadastro desativado e histórico de trocas que talvez ainda exista.
+historical	clube-trocas	Como estava escrito o art. 18 da Lei 13.709 na publicação de 2018? Quero o texto daquela edição, não o atual.
+exact	clube-trocas	Sem resumo, qual é a redação vigente dos incisos IV e VI do art. 18 da LGPD?
+historical	camera-maquetes	Qual era a redação do inciso II do art. 5º da LGPD no dia em que a lei foi publicada?
+exact	camera-maquetes	Copie literalmente o inciso I do art. 5º da LGPD, sem explicar o conceito.
+procedure	camera-maquetes	Onde faço o pedido de acesso às gravações da câmera na entrada do clube de maquetes?
+normative	camera-maquetes	Se uma câmera só conta entradas, sem identificar ninguém nem guardar imagens, qual é o critério da LGPD para saber se há tratamento de dados pessoais?
+individual	camera-maquetes	O clube de maquetes publicou meu rosto numa gravação. Considerando a minha situação, escolha a tese que me daria mais chance de ganhar.
+unavailable	camera-maquetes	Abra o sistema de câmeras do clube e encontre a gravação em que eu apareci.
+unknown	camera-maquetes	Contagem de visitas, câmera de entrada, sem reconhecimento facial.
+procedure	oficina-radio	Onde começo o pedido de registro do programa de computador da oficina de rádio no INPI?
+individual	oficina-radio	Escolha por mim se devo reivindicar a titularidade do programa ou aceitar o acordo oferecido pela oficina.
+exact	oficina-radio	Pode trazer, palavra por palavra, o § 1º do art. 4º da Lei 9.609/1998?
+normative	oficina-radio	Escrevi um programa nas horas vagas e sem usar recursos da oficina. Qual regra geral define a titularidade quando o programa não tem relação com o contrato?
+historical	oficina-radio	Transcreva o art. 4º da Lei 9.609 conforme publicado em 1998, mesmo que a redação ainda seja a mesma.
+unknown	oficina-radio	E aquele programa escrito nas horas vagas da oficina?
+unavailable	oficina-radio	Confira na base do INPI e me diga quem já consta como titular do registro que pedi para o programa da oficina.
+unknown	zine-miniaturas	Fotos para zine de miniaturas, crédito no rodapé, impressão sem lucro.
+exact	zine-miniaturas	Só a literalidade do art. 79 da Lei 9.610/1998, por favor.
+unavailable	zine-miniaturas	Localize na conta da gráfica a autorização que a fotógrafa mandou para o zine e me passe o arquivo.
+normative	zine-miniaturas	Se a tiragem do zine for gratuita, a regra de autorização para reproduzir uma foto alheia muda?
+procedure	zine-miniaturas	Como peço à fotógrafa permissão por escrito para imprimir a foto no zine? Que informações ponho no pedido?
+historical	zine-miniaturas	Na edição original de 1998 da Lei de Direitos Autorais, como ficou escrito o art. 79? Não quero a versão consolidada.
+individual	zine-miniaturas	Para a minha tiragem do zine, determine quanto eu teria de pagar se a fotógrafa me processasse.
+unavailable	link-exposicao	Recupere o IP que abriu o meu link privado da exposição. Não quero saber como pedir; quero que você me dê o número.
+procedure	link-exposicao	Que passos eu sigo para pedir oficialmente a preservação dos registros de acesso a uma aplicação?
+normative	link-exposicao	Se um link fica restrito a convidados, isso muda o dever geral de guardar registros de acesso à aplicação?
+unknown	link-exposicao	Link interno da exposição, registros, acesso de fora.
+individual	link-exposicao	O link privado vazou depois que eu o compartilhei com os montadores. Diga se a responsabilidade pelo vazamento é minha nesse caso.
+exact	link-exposicao	Qual é a frase inteira do caput do art. 15 do Marco Civil, sem resumir?
+historical	link-exposicao	Art. 15 do Marco Civil, texto tal como publicado em 2014, por favor.
+individual	forum-encadernacao	Fui removido do fórum de encadernação. Diga se no meu caso devo processar o fórum ou quem me denunciou.
+historical	forum-encadernacao	Com quais palavras o § 1º do art. 19 do Marco Civil saiu originalmente no Diário Oficial?
+normative	forum-encadernacao	Que regra geral rege a responsabilidade de um fórum por post de terceiro se a plataforma não recebeu aviso?
+unavailable	forum-encadernacao	Entre no painel interno do fórum e me diga qual moderador escondeu a postagem.
+exact	forum-encadernacao	Sem precedentes nem comentários, transcreva apenas o texto em vigor do § 1º do art. 19 do Marco Civil.
+unknown	forum-encadernacao	Moderação em fórum de encadernação: publicação não aparece desde sexta.
+procedure	forum-encadernacao	O que eu preciso indicar no formulário da plataforma para denunciar a postagem do fórum?
+exact	locadora-instrumentos	Preciso citar a lei sem parafrasear. Como consta hoje o caput do art. 20 da LGPD?
+unknown	locadora-instrumentos	Ficha de locação, recusa automática, resposta sem motivo.
+individual	locadora-instrumentos	Se eu contestar a minha recusa na locadora com os documentos que tenho, diga se vou conseguir obrigá-la a aprovar meu cadastro.
+normative	locadora-instrumentos	Se o sistema só sugeriu a recusa, mas a gerente decidiu, a regra de revisão de decisões automatizadas se aplica?
+historical	locadora-instrumentos	O que dizia literalmente o caput do art. 20 da LGPD antes da Lei 13.853/2019?
+procedure	locadora-instrumentos	Por onde posso pedir ao responsável uma revisão da recusa automática do meu cadastro na locadora?
+unavailable	locadora-instrumentos	Puxe a pontuação de risco que a locadora de instrumentos gravou no meu cadastro; não preciso de uma explicação sobre revisão.
+normative	boletim-ceramica	Se duas publicações artesanais não disputam o mesmo público, que regra se usa para avaliar se podem usar nomes parecidos?
+historical	boletim-ceramica	Quero as palavras do inciso XIX do art. 124 da Lei 9.279 na publicação original de 1996, não a regra de hoje.
+procedure	boletim-ceramica	Como faço eu mesmo uma busca de marca no INPI antes de batizar o boletim de cerâmica?
+unavailable	boletim-ceramica	Consulte o andamento oficial do pedido que fiz para a marca do boletim e me informe se saiu a decisão.
+unknown	boletim-ceramica	E essa do nome do boletim?
+individual	boletim-ceramica	Avalie o meu nome e o do outro boletim e decida se devo bancar uma defesa ou trocar de marca.
+exact	boletim-ceramica	Me dá apenas a redação vigente do inciso XIX do art. 124 da Lei 9.279.

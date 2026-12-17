@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="robots" content="noindex,nofollow">
+ <title>Laboratório local · Lei Direta</title>
+ <link rel="stylesheet" href="/lab.css">
+ <script type="module" src="/app.mjs"></script>
+</head>
+<body>
+<main>
+ <a class="skip" href="#lab">Ir para a comparação</a>
+ <h1 id="lab" tabindex="-1">Laboratório de pesquisa neural</h1>
+ <p>Teste local separado da Lei Direta. Os trechos recuperados são resultados de pesquisa, não orientação jurídica. Para a consulta normal, use a busca da Lei Direta. Ela não depende deste laboratório.</p>
+ <p id="size">Os dados deste laboratório devem ser preparados separadamente pelo responsável pelo teste.</p>
+ <button id="on" type="button" disabled>Ativar experimento neste navegador</button>
+ <button id="off" type="button" disabled>Cancelar ou remover da sessão</button>
+ <p id="status" role="status">Modelo desativado.</p>
+ <form id="form"><label for="query">Consulta fictícia para o experimento</label>
+  <input id="query" type="search" maxlength="240" required minlength="3" aria-describedby="scope" disabled>
+  <p id="scope">A consulta não é registrada. Evite dados pessoais.</p>
+  <button id="search" type="submit" disabled>Pesquisar nos vetores</button></form>
+ <ol id="results" aria-label="Documentos mais próximos"></ol>
+</main>
+</body></html>

@@ -1,0 +1,28 @@
+O que conferir antes de publicar ou distribuir
+Antes de distribuir um site ou programa, confira o pacote que o público vai receber. Revise direitos sobre os arquivos, uso de dados e serviço responsável por cada pendência.
+Exemplo: No catálogo de idiomas, a equipe identifica uma capa com situação pendente dentro do ZIP, mesmo sem exibi-la. Ela tira a cópia da pasta pública, deixa a ficha com um marcador próprio e refaz o teste offline.
+
+
+Abra a pasta de publicação e o cache offline e compare com o inventário do acervo. Retire capas, músicas e bibliotecas sem permissão confirmada para a forma de distribuição pretendida. Guarde as condições das versões que ficam. Separe também arquivos de desenvolvimento, credenciais e documentos particulares.
+
+Use a página como visitante. Verifique se a busca e as anotações funcionam como descritas, o que chega à hospedagem e o que vai a terceiros. Se mudar de público, acrescentar login ou começar a cobrar, refaça a análise. A lista de revisão é um registro de pendências e decisões, não um certificado de conformidade.
+
+Para liberar uma biblioteca didática, compare a lista de arquivos servidos online com a do pacote offline e abra os dois como visitante. Capas copiadas para o cache entram na distribuição mesmo quando o leitor nunca abre a página da capa. Mantenha só os arquivos para os quais você comprovou a permissão correspondente ou outra hipótese aplicável. Compare a descrição do tratamento de dados com o que acontece ao entrar, cadastrar-se e sair. Documente quem precisa resolver cada pendência e o que deve permanecer fora da próxima versão.
+
+Referências cadastradas (não confirmam vigência):
+Lei 9.610/1998 · Direitos autorais | art. 29  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.610/1998 · Direitos autorais | art. 31  | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.609/1998 · Software | art. 9  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 13.709/2018 · LGPD | art. 6  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 46  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Câmara · Lei nº 9.610/1998 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1998/lei-9610-19-fevereiro-1998-365399-normaatualizada-pl.html
+Lei 9.609/1998 · Software | art. 6  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Câmara · Lei nº 9.609/1998 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1998/lei-9609-19-fevereiro-1998-364738-normaatualizada-pl.html
+Câmara dos Deputados: Lei 13.709/2018 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
+Lei 9.610/1998 · Direitos autorais | art. 29 I, VIII e IX | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.610/1998 · Direitos autorais | art. 31 modalidades independentes | https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+Lei 9.609/1998 · Software | art. 6 limites das exceções | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 9 licença de uso | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 13.709/2018 · LGPD | art. 6 necessidade e transparência | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 46 medidas de segurança | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

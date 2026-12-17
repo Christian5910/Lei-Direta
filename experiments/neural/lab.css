@@ -1,0 +1,8 @@
+:root{font-family:system-ui,sans-serif;color:#17352a;background:#f3f6f1}
+body{margin:0}
+main{max-width:54rem;margin:auto;padding:1.5rem;overflow-wrap:anywhere}
+h1{font-family:Georgia,serif}
+button,input{font:inherit;padding:.65rem;max-width:100%;margin-block:.25rem}
+input,label{display:block}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #095b38;outline-offset:3px}
+.skip:not(:focus){position:absolute;inset-inline-start:-10000px}

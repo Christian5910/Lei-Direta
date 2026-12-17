@@ -1,0 +1,39 @@
+# Private documentation, source research, evidence and history
+/docs/
+# Machine-local toolchains and build transactions
+/.tools/
+/node_modules/
+/.venv/
+/venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+# QA and user data
+/validacao-local/
+/cp03-regression-local/
+/validation-references/
+/evidencias-*/
+/backups/
+/backup/
+/private/
+*.log
+*.tmp
+*.tmp.css
+*.download-*
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Generated packages and local publication output
+*.zip
+*.sha256.local
+# dist/ must be tracked for the prebuilt Netlify workflow.
+# Editor/OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

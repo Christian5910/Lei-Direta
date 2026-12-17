@@ -1,0 +1,23 @@
+Cookies, estatísticas e recursos de terceiros
+Veja o que o navegador guarda e quando faz conexões externas. Classifique cookies e tecnologias semelhantes pela finalidade, mesmo em páginas sem cadastro.
+Exemplo: Num catálogo de japonês, um botão pode abrir o vídeo no site de origem. Um player embutido pode fazer requisições antes que alguém dê play. Verifique o comportamento no navegador, não apenas o que aparece na tela.
+
+Faça uma primeira visita sem aceitar recursos opcionais.
+Teste de novo depois de escolher, revogar ou mudar preferências. Anote as conexões que aparecem.
+Separe uma preferência de tema que fica no aparelho de uma ferramenta que mede visitas, de um pixel de publicidade ou de um player que abre conexão assim que a página carrega. O nome técnico do recurso não define sua finalidade, necessidade ou base legal. O guia da ANPD recomenda escolhas claras para cookies não necessários e orienta sobre opções de rejeitar e revisar permissões.
+
+Teste com a página recém-aberta, antes e depois de permitir recursos opcionais. Em seguida, tente retirar a permissão. Confira se as conexões acompanham a escolha e descreva no aviso quem recebe os dados e por quanto tempo são guardados. Verifique o fluxo real antes de escrever que o site não compartilha dados.
+
+Abra o site em um perfil limpo e verifique que recursos entram antes de qualquer escolha. Compare a página depois de rejeitar e depois de aceitar cada categoria opcional. Quando o tratamento depende de consentimento, verifique se retirar a escolha interrompe os usos que dependiam dela. Um script de métricas e um player de terceiros podem usar seus próprios identificadores; registre também as conexões, não só o que aparece na lista de cookies.
+
+Referências cadastradas (não confirmam vigência):
+Lei 13.709/2018 · LGPD | art. 6  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 7  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 9  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+ANPD · Guia de cookies e proteção de dados | art.   | https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia_orientativo_cookies_e_protecao_de_dados_pessoais
+Lei 13.709/2018 · LGPD | art. 8  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Câmara dos Deputados: Lei 13.709/2018 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
+ANPD · Guia de cookies e proteção de dados | art.  Guia orientativo sobre cookies e proteção de dados | https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia_orientativo_cookies_e_protecao_de_dados_pessoais
+Lei 13.709/2018 · LGPD | art. 6 finalidade, necessidade e transparência | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 8 § 5º | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

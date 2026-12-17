@@ -1,0 +1,20 @@
+Teto da multa simples da LGPD
+Na hipótese do art. 52, II, a multa simples tem teto de até 2% do faturamento elegível, limitado a R$ 50 milhões por infração.
+Exemplo: Sobre faturamento elegível de R$ 1 milhão, 2% são R$ 20 mil. Sobre R$ 3 bilhões, 2% ultrapassam o limite legal; o simulador mostra o teto de R$ 50 milhões, não a multa aplicada.
+
+
+O inciso trata do faturamento da pessoa jurídica de direito privado, grupo ou conglomerado no Brasil no último exercício, excluídos os tributos. O exercício numérico usa essa base já definida. Ele não deduz tributos, determina qual faturamento deve entrar nem presume que todo agente está sujeito àquela multa.
+
+A Resolução 4/2023 disciplina a dosimetria e a aplicação de sanções, com critérios e etapas próprios. Consulte a regulamentação vigente; minuta em consulta pública não é nova regra. A multa efetiva depende da apuração e da decisão administrativa.
+
+Use faturamento, não lucro. Na hipótese geral da multa simples da LGPD, a base legal é o faturamento da pessoa jurídica de direito privado, grupo ou conglomerado no Brasil em seu último exercício, com exclusão dos tributos. A ferramenta só aplica o limite do art. 52, II, ao valor informado. Quando falta comprovação do faturamento, a lei prevê que a ANPD pode considerar ajustes pelos critérios do § 4º. O portal não imputa uma base faltante, soma regimes nem decide o valor de uma sanção.
+
+Referências cadastradas (não confirmam vigência):
+Lei 13.709/2018 · LGPD | art. 52  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Resolução CD/ANPD 4/2023 · Dosimetria | art.   | https://www.in.gov.br/web/dou/-/resolucao-cd/anpd-n-4-de-24-de-fevereiro-de-2023-466146077
+ANPD · Regulamentações | art.   | https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/
+Câmara dos Deputados: Lei 13.709/2018 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
+Resolução CD/ANPD 4/2023 · Dosimetria, espelho oficial | art. 1  | https://bibliotecadigital.mj.gov.br/bitstream/1/9179/2/RES_ANPD_2023_4.html
+Lei 13.709/2018 · LGPD | art. 52 II, III e §§ 1º e 4º | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Resolução CD/ANPD 4/2023 · Dosimetria, espelho oficial | art. 1 ato aprovador, consultar parâmetros do regulamento anexo | https://bibliotecadigital.mj.gov.br/bitstream/1/9179/2/RES_ANPD_2023_4.html
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

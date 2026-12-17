@@ -1,0 +1,24 @@
+Uso sem licença e apuração de cópia do programa
+Separe semelhança de funções, uso de um componente com licença e possível cópia não autorizada. Depois confira o que a Lei do Software prevê para aquele uso.
+Exemplo: Duas equipes usam a mesma biblioteca. Antes de concluir que uma copiou da outra, compare o trecho comum com a biblioteca e leia as permissões e os avisos usados na distribuição.
+
+
+O art. 6º admite situações específicas, como uma cópia de salvaguarda de exemplar legitimamente adquirido, dentro da hipótese legal. O art. 12 distingue a violação geral da reprodução para fins de comércio. A lei também prevê medidas civis. A aparência de uma tela ou a presença de uma função comum não permite enquadrar uma conduta por si só.
+
+Organize as versões, datas, contribuições e licenças. Se a comparação exigir acesso a material de terceiros ou a segredos, evite circular os arquivos e procure orientação sobre a forma adequada de preservar e examinar os documentos.
+
+Se dois sistemas usam o mesmo componente de terceiros, a coincidência pode decorrer da própria dependência ou de uma forma comum de resolver a tarefa. Identifique a versão, o titular indicado, a licença e o trecho usado antes de chamar a coincidência de cópia. Exporte só evidências que você pode conservar licitamente. O art. 14 prevê medida civil independente da ação penal; isso não torna toda disputa de licença um crime nem define reparação automática. Se houver documento sigiloso, descreva o arquivo e peça orientação sobre sua apresentação em vez de publicar o código da outra parte.
+
+Referências cadastradas (não confirmam vigência):
+Lei 9.609/1998 · Software | art. 2  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 6  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 12  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 14  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Câmara · Lei nº 9.609/1998 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1998/lei-9609-19-fevereiro-1998-364738-normaatualizada-pl.html
+Lei 9.609/1998 · Software | art. 9  | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 2 proteção do programa | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 6 III | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 9 contrato de licença | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 12 caput e §§ 1º a 3º | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Lei 9.609/1998 · Software | art. 14 medida civil independente da ação penal | https://www.planalto.gov.br/ccivil_03/leis/l9609.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

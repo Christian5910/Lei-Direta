@@ -1,0 +1,18 @@
+{
+  "schema": 2,
+  "repository": "h-ibaldo/Raleway_Fixed_Numerals",
+  "source_ref": "refs/heads/master",
+  "source": "https://codeload.github.com/h-ibaldo/Raleway_Fixed_Numerals/zip/refs/heads/master",
+  "commit": "be0e9077d2ae8140db4b2127ff7ba12daba46469",
+  "archive_sha256": "0c38d1baf192afde68f958e5bd70522b6d49be30d1c3719d5d4e240279d517ff",
+  "sha256": {
+    "rawline-400.woff2": "8e9d1aba37a102665016fffea61a124e6c385d6783d6cef869f9910c6115a401",
+    "rawline-500.woff2": "b27371e0d1c15bc18ad3ee3f2f68a51ca0d8f53ae9a92b651d3410aabe1fd92c",
+    "rawline-600.woff2": "306d87c0767afb29674ac486d69662c98ca2022ffb265427f0347a63b0de5038",
+    "rawline-700.woff2": "ff634420069ce898e30ab4d72b61c67ece52f12718dc06818367726292d8da7f",
+    "rawline-800.woff2": "c57d316f8a94ec93d748dc11c3a25b6dd58c0ca338c4d686e979ef60c51930dd",
+    "OFL-Rawline.txt": "8f0841465cc8731c0c63c775f3d41fa80bb93ebcf00f1a679c32638b6ae897f2",
+    "Copyright-Rawline.txt": "738c06709fc35948bb339f7c225a6517b78d604416b21af9a200a1ff073d5830"
+  },
+  "license": "OFL 1.1; upstream license and copyright preserved"
+}

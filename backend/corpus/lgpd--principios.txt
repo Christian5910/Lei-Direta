@@ -1,0 +1,27 @@
+Princípios e bases legais
+Defina para que o dado será usado. Colete só o necessário para essa finalidade e explique o tratamento a quem fornece as informações.
+Exemplo: Para avisar sobre uma aula cancelada, uma escola precisa de um meio de contato. Se o formulário também pede endereço residencial, a equipe deve explicar que finalidade exige essa informação, ou retirar o campo.
+
+Termos: Finalidade: Motivo específico para usar um dado. Enviar uma confirmação de matrícula e fazer propaganda são finalidades diferentes.
+Necessidade: Princípio que limita o tratamento aos dados pertinentes e proporcionais à finalidade. Pergunte o que deixa de funcionar se retirar um campo do formulário.
+Descreva o uso de cada campo antes de desenhar o formulário.
+Escolha a hipótese da lei e guarde a justificativa, inclusive para o tratamento feito por fornecedores.
+Informe a finalidade e deixe visível o canal para pedidos.
+O art. 6º reúne princípios aplicáveis ao tratamento, como finalidade, adequação e necessidade. Eles também orientam o que acontece depois da coleta: corrija dados inexatos, limite quem consegue acessá-los e prepare meios para atender o titular. Transparência inclui explicar o compartilhamento; prestação de contas inclui demonstrar as medidas tomadas.
+
+A base legal vem em outra etapa. Consulte o art. 7º para dados pessoais e o art. 11 para dados sensíveis. Um aceite genérico não conserta uma coleta excessiva. Se a base escolhida for consentimento, ele deve poder ser revogado. A seção sobre bases legais explica como avaliar a hipótese de legítimo interesse.
+
+Um aviso pode explicar o uso do e-mail para confirmar presença sem justificar o envio de promoções. Antes de mudar a finalidade, verifique se o novo uso é compatível com o que foi informado, reavalie a base legal e atualize o aviso. Se o tratamento se baseia em consentimento, a LGPD exige informar com destaque sobre alterações de finalidade, forma ou duração, identidade do controlador ou compartilhamento; o titular pode revogar o consentimento se discordar.
+
+Referências cadastradas (não confirmam vigência):
+Lei 13.709/2018 · LGPD | art. 6  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 7  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 8  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 9  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 10  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 11  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Câmara dos Deputados: Lei 13.709/2018 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
+Lei 13.709/2018 · LGPD | art. 6 I a VI e X | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 8 § 4º | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 9 § 2º | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

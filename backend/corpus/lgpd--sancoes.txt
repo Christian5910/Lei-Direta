@@ -1,0 +1,26 @@
+Fiscalização, sanções e responsabilidade civil
+A ANPD pode aplicar sanções em processo administrativo com direito de defesa. Um pedido de reparação de danos segue outra análise.
+Exemplo: Se a ferramenta mostra R$ 20 mil para um faturamento elegível de R$ 1 milhão, ela só aplica o limite percentual. A resposta não é uma previsão de multa nem o valor que a pessoa afetada receberia.
+
+
+A LGPD prevê advertência, diferentes multas e medidas sobre os dados ou a atividade, nas condições do art. 52. A escolha da sanção leva em conta, entre outros fatores, gravidade, reincidência, cooperação e medidas corretivas. A Resolução 4/2023 disciplina a dosimetria; a minuta submetida a consulta pública em 2026 não alterou a regra por si só. A página de regulamentações permite conferir o ato em vigor.
+
+O teto da multa simples é um limite para a hipótese do art. 52, II. Seu cálculo não informa se houve infração ou quanto a ANPD aplicaria. Um titular que pede reparação precisa examinar o dano e a responsabilidade pela operação segundo o regime aplicável.
+
+Para a multa simples do art. 52, II, o limite considera até 2% do faturamento da pessoa jurídica de direito privado, grupo ou conglomerado no Brasil, no último exercício, excluídos tributos, limitado a R$ 50 milhões por infração. A ANPD avalia os critérios de sanção no processo administrativo; o teto sozinho não dá a multa aplicada. Um pedido de reparação por dano segue o regime de responsabilidade civil. A consulta pública sobre dosimetria de 2026 é uma proposta e não substitui a resolução por si só.
+
+Referências cadastradas (não confirmam vigência):
+Lei 13.709/2018 · LGPD | art. 42  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 52  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Resolução CD/ANPD 4/2023 · Dosimetria | art.   | https://www.in.gov.br/web/dou/-/resolucao-cd/anpd-n-4-de-24-de-fevereiro-de-2023-466146077
+ANPD · Regulamentações | art.   | https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/
+ANPD · Consulta da revisão de dosimetria de 2026 | art.   | https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-consulta-publica-dosimetria-e-sancoes
+Lei 13.709/2018 · LGPD | art. 43  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 45  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Câmara dos Deputados: Lei 13.709/2018 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
+Resolução CD/ANPD 4/2023 · Dosimetria, espelho oficial | art. 1  | https://bibliotecadigital.mj.gov.br/bitstream/1/9179/2/RES_ANPD_2023_4.html
+Lei 13.709/2018 · LGPD | art. 42 caput e § 1º | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 52 II e § 1º | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Resolução CD/ANPD 4/2023 · Dosimetria, espelho oficial | art. 1 aprovação do regulamento, consulte o anexo | https://bibliotecadigital.mj.gov.br/bitstream/1/9179/2/RES_ANPD_2023_4.html
+ANPD · Consulta da revisão de dosimetria de 2026 | art.  consulta pública de 2026, não é norma | https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-consulta-publica-dosimetria-e-sancoes
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

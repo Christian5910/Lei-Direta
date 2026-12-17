@@ -1,0 +1,7 @@
+# Para reconstruir índice, ícones e acervo. A consulta não exige essas dependências.
+numpy>=1.26,<3
+scikit-learn>=1.5,<2
+beautifulsoup4>=4.12,<5
+Pillow>=10,<14
+# Optional automated browser tests:
+playwright>=1.48,<2

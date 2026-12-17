@@ -1,0 +1,27 @@
+O que é uma patente?
+Patente é o título concedido para proteger uma invenção ou um modelo de utilidade que atenda aos requisitos da lei. O depósito inicia o pedido; o INPI ainda precisa examiná-lo.
+Exemplo: Uma equipe propõe um mecanismo novo para travar uma tampa. A pesquisa se concentra na solução de travamento, e não na ideia ampla de vender recipientes com tampa.
+
+Termos: Reivindicações: Partes do documento de patente que delimitam a proteção, interpretadas com base no relatório descritivo e nos desenhos.
+
+A extensão da proteção decorre das reivindicações, interpretadas com base no relatório descritivo e nos desenhos, conforme o art. 41. As reivindicações descrevem o que se pretende proteger. Na patente concedida, o art. 42 permite impedir certos atos de terceiros sem consentimento, como fabricar, usar ou vender o objeto protegido, observados os limites e as exceções.
+
+Antes de falar em “patentear o projeto”, descreva a solução técnica específica. Num mesmo produto, o nome pode ser questão de marca e o código pode seguir a Lei do Software. Ter uma patente também não é permissão geral para explorar um produto que dependa de direitos de terceiros.
+
+Suponha que uma equipe desenvolva um suporte para segurar materiais didáticos. Uma nova disposição das peças que facilite ajustar a altura pode ser estudada como modelo de utilidade. Uma solução técnica de outra natureza pode pedir análise como invenção. Se a diferença for só ornamental, a equipe pode precisar entender o desenho industrial. O método de aula, enquanto método educativo, e o programa de computador em si não são considerados invenção. Descreva o que mudou no objeto e como a mudança funciona antes de escolher a modalidade.
+
+Referências cadastradas (não confirmam vigência):
+Lei 9.279/1996 · Propriedade industrial | art. 8  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 9  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 41  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 42  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 43  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Câmara · Lei nº 9.279/1996 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/1996/lei-9279-14-maio-1996-374644-normaatualizada-pl.html
+Lei 9.279/1996 · Propriedade industrial | art. 10  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 95  | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 8 requisitos de uma invenção | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 9 objeto de uso prático e melhoria funcional | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 10 III e V | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 41 extensão das reivindicações | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Lei 9.279/1996 · Propriedade industrial | art. 95 forma ornamental e resultado visual | https://www.planalto.gov.br/ccivil_03/leis/l9279.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

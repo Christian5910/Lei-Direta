@@ -1,0 +1,29 @@
+Controlador, operador e encarregado
+O controlador decide por que e como os dados serão tratados. O operador age em seu nome. O encarregado tem funções de comunicação e orientação.
+Exemplo: Uma secretaria decide o conteúdo e a lista de lembretes. A empresa de disparo segue as instruções nessa atividade. Quando conserva dados para cumprir obrigações fiscais próprias, a função pode ser outra.
+
+Termos: Controlador: Pessoa ou organização que toma as decisões sobre um tratamento. Identifique quem define a finalidade e as decisões relevantes de cada operação.
+Operador: Pessoa ou organização que trata dados em nome do controlador. Um prestador pode exercer esse papel num serviço e ser controlador em outra atividade.
+
+Olhe para cada operação. Um fornecedor pode seguir as instruções da escola no envio de lembretes e tomar decisões próprias no faturamento dos seus serviços. O papel da empresa pode mudar entre as duas atividades. Leia o contrato, mas compare o que está escrito com o fluxo real.
+
+O art. 37 exige registro das operações de controlador e operador, em especial das baseadas em legítimo interesse. O operador deve observar as instruções do controlador e as normas aplicáveis. A ANPD pode determinar ao controlador a elaboração do RIPD. Agentes de pequeno porte devem verificar o enquadramento e as dispensas: o tamanho não isenta a atividade da LGPD.
+
+Se uma organização escolhe a finalidade e as pessoas que vão receber avisos, e um prestador apenas faz o disparo segundo suas instruções, a primeira é controladora e o segundo atua como operador naquele envio. Se o prestador passa a usar o cadastro para finalidade própria, reexamine seu papel nessa outra operação. O operador deve seguir instruções do controlador e a lei. O art. 42, § 1º, I, prevê hipóteses de responsabilidade solidária do operador, por exemplo quando descumpre a legislação ou não segue instruções lícitas.
+
+Referências cadastradas (não confirmam vigência):
+Lei 13.709/2018 · LGPD | art. 5  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 37  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 38  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 39  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 41  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+ANPD · Regulamentações | art.   | https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/
+ANPD · Relatório de impacto à proteção de dados | art.   | https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/relatorio-de-impacto-a-protecao-de-dados-pessoais-ripd
+ANPD · Canais para agentes de tratamento | art.   | https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento
+Resolução CD/ANPD 2/2022 · Agentes de pequeno porte | art.   | https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022
+Câmara dos Deputados: Lei 13.709/2018 atualizada | art.   | https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
+Lei 13.709/2018 · LGPD | art. 42  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 5 VI e VII | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 39 caput | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 42 § 1º, I | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

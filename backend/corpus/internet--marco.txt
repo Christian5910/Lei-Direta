@@ -1,0 +1,22 @@
+Marco Civil: uso da internet e conteúdo de terceiros
+O Marco Civil reúne direitos dos usuários e deveres de quem presta serviços na internet. Para conteúdo de terceiros, identifique o provedor, o tipo de publicação e a regra aplicável.
+Exemplo: Se alguém republica sua foto, identifique a origem, a publicação e a autorização que existe. Antes de escolher o canal, separe a questão de autoria da de privacidade e da eventual responsabilidade da plataforma.
+
+
+O art. 7º trata de direitos como privacidade e sigilo. Já o art. 19 trata da responsabilização civil dos provedores de aplicações por conteúdo que outra pessoa publicou. O STF declarou essa regra parcialmente inconstitucional no Tema 987. Consulte a tese e a modulação: as condições variam com o conteúdo e a atividade do provedor. Uma notificação ou uma ordem judicial não é uma resposta universal.
+
+Há vias específicas. O art. 21 trata da divulgação não autorizada de imagens ou vídeos com nudez ou atos sexuais de caráter privado, nas condições do dispositivo. Direitos autorais têm disciplina própria. Pedir que a plataforma analise uma publicação é uma providência distinta de discutir sua responsabilidade por danos.
+
+Comece pelo tipo de conteúdo e pelo serviço que o recebeu. A tese do STF não transforma qualquer aviso em obrigação automática de remover, nem mantém ordem judicial como requisito universal. Para atos ilícitos contra a honra, a tese preserva a aplicação do art. 19, sem impedir a remoção após notificação extrajudicial. Outras hipóteses seguem condicionantes diferentes. Se o pedido é por direito autoral, observe o regime próprio. Abra a tese e a modulação no STF antes de aplicar ao caso, pois há detalhe e data que não cabem num aviso genérico.
+
+Referências cadastradas (não confirmam vigência):
+Lei 12.965/2014 · Marco Civil | art. 7  | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm
+Lei 12.965/2014 · Marco Civil | art. 19  | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm
+Lei 12.965/2014 · Marco Civil | art. 21  | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm
+STF · Tema 987, responsabilidade por conteúdo de terceiros | art.   | https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=5160549&numeroTema=987
+STF · Andamento do Tema 533 de repercussão geral | art.   | https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=5217273&numeroTema=533
+Lei 12.965/2014 · Marco Civil | art. 19 regra legal interpretada pelo STF | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm
+Lei 12.965/2014 · Marco Civil | art. 21 hipótese legal específica | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm
+STF · Tema 987, responsabilidade por conteúdo de terceiros | art.  Tema 987, tese, modulação e embargos | https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=5160549&numeroTema=987
+STF · Andamento do Tema 533 de repercussão geral | art.  Tema 533, tese e tramitação | https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=5217273&numeroTema=533
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.

@@ -1,0 +1,89 @@
+Lei 13.709/2018 · LGPD
+A LGPD estabelece regras para coletar, usar, guardar, compartilhar e eliminar dados pessoais. Ela se aplica a informações que identificam ou podem identificar uma pessoa, inclusive quando o tratamento é feito em papel. Quem usa esses dados precisa ter uma finalidade legítima, identificar a hipótese legal aplicável, limitar a coleta ao necessário e adotar medidas de segurança. A lei também garante direitos a quem fornece ou tem seus dados tratados. Para entender uma situação, comece identificando quem decide sobre o uso dos dados, quais informações são necessárias e como a pessoa pode exercer seus direitos.
+Identifique a finalidade e a necessidade: Antes de coletar dados, estabeleça o propósito e limite a coleta ao necessário. Depois identifique a hipótese que autoriza a operação.
+Entenda o consentimento: Quando essa hipótese é utilizada, ela deve corresponder a finalidades determinadas; o titular pode revogá-la. A existência de um campo de aceite não substitui os demais requisitos.
+Exerça direitos perante o controlador: O titular pode solicitar confirmação de tratamento, acesso e correção, entre outros direitos. A eliminação tem hipóteses e ressalvas legais.
+Saiba quando a lei se aplica: A aplicação depende das condições territoriais e da finalidade do tratamento. Há exclusões no art. 4º; não presuma que todo uso pessoal ou acadêmico esteja inteiramente fora da lei.
+Identifique dados e responsáveis: Dados pessoais identificam ou podem identificar uma pessoa. Dados sensíveis têm regras especiais; controlador e operador desempenham funções distintas.
+Proteja crianças e adolescentes: Considere o melhor interesse de crianças e adolescentes e as condições específicas de tratamento, inclusive consentimento quando aplicável. Não exija dados além do necessário para participar.
+Guarde apenas pelo tempo necessário: O término do tratamento não significa sempre apagar imediatamente: a lei prevê hipóteses de conservação. Defina e documente a retenção.
+Decisões automatizadas: O titular pode solicitar revisão de decisões tomadas exclusivamente com tratamento automatizado que afetem seus interesses. A lei prevê informações sobre critérios e procedimentos, respeitados segredos protegidos.
+Documente operações e responsabilidades: Controlador e operador devem manter registros das operações nos termos legais. Avalie a necessidade de relatório de impacto e de um canal de atendimento.
+Segurança e incidentes: Adote medidas técnicas e administrativas de segurança. O controlador deve comunicar incidentes que possam causar risco ou dano relevante, observada a regulamentação aplicável.
+Transferência internacional: Enviar dados para outro país exige verificar as hipóteses e garantias legais de transferência. O uso de serviço externo não dispensa a análise.
+Consequências do descumprimento: A lei prevê responsabilidade civil e sanções administrativas. O teto legal de multa não é previsão do valor a aplicar em um caso.
+O que são dados pessoais na prática: Um endereço de e-mail, um identificador de conta ou uma informação de matrícula podem identificar uma pessoa, isoladamente ou em conjunto com outros dados. Antes de criar um formulário, liste o que será coletado, por que cada campo existe e quem poderá acessar as respostas. Dados sensíveis, como informações de saúde, seguem requisitos próprios.
+Como pedir acesso e correção: Comece pelo canal de privacidade da organização. Explique qual informação deseja consultar ou corrigir e guarde o comprovante do pedido. A confirmação e o acesso podem ser fornecidos de forma simplificada imediatamente ou por declaração completa em até 15 dias, conforme o art. 19. Confira as regras específicas da operação e do responsável.
+Cookies, estatísticas e publicidade: Um site pode usar recursos de terceiros para funcionar, medir audiência ou divulgar anúncios. Cada finalidade precisa ser analisada separadamente, inclusive quando a mesma ferramenta realiza várias operações. Informe as pessoas sobre o uso e, quando o consentimento for a base escolhida, ofereça uma escolha real e um meio de revogação.
+Anonimização e pseudonimização: Substituir um nome por um código ajuda a limitar a exposição, mas não torna necessariamente o dado anônimo. Se a pessoa puder ser identificada com informações adicionais, considere as obrigações da LGPD. A lei disciplina a avaliação dos meios razoáveis de reversão.
+Antes de colocar um site no ar: Uma página de privacidade não resolve sozinha o tratamento de dados. Confira os formulários, a hospedagem, as bibliotecas externas e as permissões de acesso. Registre as finalidades e os responsáveis; defina como atender pedidos e lidar com incidentes.
+Relatório de impacto: O relatório de impacto descreve operações que podem gerar riscos às pessoas e as medidas para reduzir esses riscos. A ANPD pode exigir sua elaboração nos termos da lei. Uma lista de campos de cadastro ajuda a começar, mas não substitui a análise de impacto.
+Exemplo de estudo: Em um site educacional, identifique por que cada dado de cadastro é necessário, quem recebe os dados e como o titular pode exercer seus direitos.
+Limites: Consentimento não é a única hipótese legal. Dados sensíveis, menores, retenção e exceções exigem análise própria; uma lista de cuidados não certifica conformidade.
+Conferência documental dos dispositivos indicados; revisão jurídica independente pendente. Data do recorte: 2026-12-17
+
+extração local preliminar
+Dados pessoais e tratamento: Dados pessoais são informações sobre uma pessoa que já foi identificada ou pode ser identificada. Coletar, consultar, guardar, compartilhar e apagar são formas de tratamento.
+Quando a LGPD se aplica: A LGPD pode alcançar operações feitas no Brasil, ofertas a pessoas localizadas no país e dados coletados aqui. A sede da empresa, sozinha, não resolve a questão.
+Princípios e bases legais: Defina para que o dado será usado. Colete só o necessário para essa finalidade e explique o tratamento a quem fornece as informações.
+Por quanto tempo guardar os dados: Determine quando cada finalidade acaba. Nesse momento, verifique se ainda existe uma razão legal para conservar dados e quais informações ela alcança.
+Direitos do titular e como fazer um pedido: Você pode pedir acesso ou correção de dados, confirmar se eles são usados e exercer outros direitos da LGPD. Comece pelo canal do controlador.
+Petição de titular ou denúncia à ANPD: Use uma petição de titular quando você tentou exercer um direito sobre seus dados e não foi atendido. A denúncia comunica à ANPD uma possível infração.
+Controlador, operador e encarregado: O controlador decide por que e como os dados serão tratados. O operador age em seu nome. O encarregado tem funções de comunicação e orientação.
+Dados de crianças e adolescentes: Em qualquer tratamento de dados de crianças ou adolescentes, avalie o que atende ao melhor interesse deles. A finalidade e os riscos mudam conforme os dados e a idade.
+Cookies, estatísticas e recursos de terceiros: Veja o que o navegador guarda e quando faz conexões externas. Classifique cookies e tecnologias semelhantes pela finalidade, mesmo em páginas sem cadastro.
+Segurança e resposta a incidentes: Contenha o incidente, registre quando o controlador soube que dados pessoais foram afetados e avalie se há risco ou dano relevante para as pessoas.
+Transferência internacional de dados: Se dados pessoais saem do país ou ficam acessíveis a um destinatário no exterior, mapeie a operação. Analise a base do tratamento e o mecanismo da transferência separadamente.
+Fiscalização, sanções e responsabilidade civil: A ANPD pode aplicar sanções em processo administrativo com direito de defesa. Um pedido de reparação de danos segue outra análise.
+Bases legais e legítimo interesse: Escolha a hipótese legal para cada uso do dado. Uma mesma ficha pode reunir informações usadas para fins diferentes.
+Como registrar as operações de tratamento: O registro das operações descreve atividades como matrícula, cadastro ou suporte. Ele não precisa conter a lista real das pessoas atendidas.
+Encarregado e canal de atendimento: O encarregado recebe comunicações de titulares e da ANPD e orienta quem atua no tratamento. O controlador deve verificar a obrigação de indicação e as dispensas.
+Revisão de decisões automatizadas: Você pode pedir revisão de uma decisão tomada unicamente com base em tratamento automatizado de dados pessoais que afete seus interesses.
+Privacidade antes de publicar um site: Antes de abrir um site ao público, faça a mesma jornada que o visitante: abra uma página, use a busca, reveja as preferências e procure o canal de privacidade.
+Anonimização e pseudonimização na prática: Tirar o nome da planilha não basta. Se ainda for razoável ligar a informação a uma pessoa, trate o arquivo como dado pessoal.
+Relatório de impacto à proteção de dados (RIPD): O controlador usa o RIPD para registrar como uma operação com dados pessoais pode afetar as pessoas e o que fará para reduzir os riscos.
+Uso de imagens, textos, vídeos e músicas: Identifique o que você quer fazer com a obra: apontar um link, incorporar um player, copiar um arquivo ou fazer uma adaptação. Cada uso pede uma verificação diferente.
+Acesso à informação, dados próprios e habeas data: Use a Lei de Acesso à Informação para pedir informação pública. Para corrigir dados seus, identifique quem mantém o cadastro e veja qual procedimento cabe.
+Proteção de crianças e adolescentes na internet: O ECA Digital tem deveres próprios para serviços dirigidos a crianças e adolescentes ou de acesso provável por esse público. Verifique se seu produto tem essas características.
+Recursos de terceiros e privacidade no site: Um site estático também pode enviar dados para fora. Confira se ele carrega fontes, imagens, métricas ou players de empresas externas.
+Registros de conexão e de acesso a aplicações: O Marco Civil distingue registros da conexão à internet dos registros de acesso a uma aplicação. Identifique o serviço e o tipo de registro antes de aplicar um prazo.
+O que conferir antes de publicar ou distribuir: Antes de distribuir um site ou programa, confira o pacote que o público vai receber. Revise direitos sobre os arquivos, uso de dados e serviço responsável por cada pendência.
+Multa, pena e indenização: Uma multa administrativa, uma pena criminal e uma indenização têm finalidades e regras diferentes. Identifique qual regime está em discussão antes de calcular valores.
+Teto da multa simples da LGPD: Na hipótese do art. 52, II, a multa simples tem teto de até 2% do faturamento elegível, limitado a R$ 50 milhões por infração.
+Ato ilícito, dano e dever de reparar: Um pedido de reparação exige identificar o dano, a conduta e a ligação entre eles. As condições mudam conforme o regime que se aplica.
+Norma relacionada: Lei 8.069/1990 · ECA — Proteção integral de menores | /legislacao/eca/index.html
+Norma relacionada: Lei 15.211/2025 · ECA Digital — Deveres específicos no ambiente digital | /legislacao/ecad/index.html
+Norma relacionada: Lei 15.352/2026 · Agência Nacional de Proteção de Dados — Estrutura institucional da ANPD | /legislacao/lgpd_15352/index.html
+Norma relacionada: EC 115/2022 · Proteção de dados — Proteção de dados como direito fundamental | /legislacao/ec115/index.html
+
+Referências cadastradas (não confirmam vigência):
+Lei 13.709/2018 · LGPD | art.   | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 6  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 7  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 8  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 18  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 16  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 3  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 4  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 5  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 11  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 14  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 15  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 20  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 37  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 38  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 41  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 46  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 48  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 33  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 42  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 52  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 19  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 9  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 12  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 13.709/2018 · LGPD | art. 13  | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+Lei 8.069/1990 · ECA | art.   | https://www.planalto.gov.br/ccivil_03/leis/l8069.htm
+Lei 15.211/2025 · ECA Digital | art.   | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm
+Lei 15.352/2026 · Agência Nacional de Proteção de Dados | art.   | https://legis.senado.gov.br/norma/42835651/publicacao/42841343
+EC 115/2022 · Proteção de dados | art.   | https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc115.htm
+Revisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.
