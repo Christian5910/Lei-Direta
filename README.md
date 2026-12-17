@@ -1,22 +1,107 @@
-# Lei Direta — edição de entrega
+<div align="center">
+  <img src="assets/brand-mark.svg" alt="Logotipo do Lei Direta" width="128">
+  <h1>Lei Direta</h1>
+  <p><strong>A lei, em palavras comuns.</strong></p>
+  <p>Uma plataforma educacional brasileira para compreender a legislação, conhecer direitos e estudar situações do cotidiano digital.</p>
+  <img src="https://img.shields.io/badge/HTML5%20%26%20JavaScript-Local-123D2C?style=flat-square" alt="HTML5 e JavaScript">
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-3.4.19-123D2C?style=flat-square&amp;logo=tailwindcss" alt="Tailwind CSS 3.4.19">
+  <img src="https://img.shields.io/badge/Python-3.10%2B-123D2C?style=flat-square&amp;logo=python" alt="Python 3.10 ou superior">
+  <img src="https://img.shields.io/badge/PWA-Offline-FFDF53?style=flat-square" alt="PWA com suporte offline">
+  <img src="https://img.shields.io/badge/IA-GPT--OSS--120B-FFDF53?style=flat-square" alt="GPT-OSS-120B">
+</div>
 
-Biblioteca jurídica brasileira independente. Consulte a LGPD e outras leis em linguagem comum, pesquise o acervo no navegador, use ferramentas de estudo e, quando autorizado, converse com o assistente Groq. Christian de Oliveira Rodrigues — 2026.
+## Sobre o projeto
 
-## Abrir no Windows
+Entender uma lei nem sempre é fácil. O Lei Direta reúne explicações em português claro, exemplos, referências oficiais e ferramentas interativas para ajudar estudantes, desenvolvedores e demais interessados a compreender a legislação brasileira.
 
-- `ABRIR.cmd`: abre a distribuição pronta na porta 8010 (Python 3.10+).
-- `CONFIGURAR-E-ABRIR.cmd`: prepara Rawline e Tailwind 3.4.19, reconstrói e verifica a distribuição.
-- `VALIDAR-INTERFACE-WINDOWS.cmd --quick --current-only`: testes locais da interface, com Playwright instalado mediante autorização. Use `--full` para a matriz ampliada.
-- `DIAGNOSTICAR-GROQ.cmd`: diagnóstico opcional da API. Configure a chave local no `.env`, com base em `.env.example`.
+A Lei Geral de Proteção de Dados (LGPD) é o tema central da plataforma. O acervo também aborda direitos digitais, direitos autorais, proteção de software, marcas, patentes e propriedade intelectual. As normas são apresentadas com seus principais assuntos, limites e relações com outras leis.
 
-## Configurar o assistente
+## O que você encontra
 
-Crie `.env` na raiz (ao lado de `ABRIR.cmd`) copiando `.env.example`. A única linha necessária é `GROQ_API_KEY=sua_chave`. Sem chave, a IA fica indisponível e o acervo funciona normalmente. No Netlify, cadastre apenas `GROQ_API_KEY` nas variáveis de ambiente do painel, disponíveis para Functions. O modo online e o provedor Groq são selecionados automaticamente; a pesquisa externa ainda exige consentimento. Flags antigas são opcionais para testes; remova-as da instalação normal. Nunca publique `.env`.
+| Recurso | Finalidade |
+| --- | --- |
+| **Pesquisa global** | Encontre leis, artigos, conceitos e ferramentas por termos, números ou perguntas. |
+| **Assistente IA** | Tire dúvidas com o GPT-OSS-120B via Groq, com apoio do acervo e pesquisa externa opcional. |
+| **Biblioteca jurídica** | Estude temas, resumos legislativos, exemplos e fontes oficiais. |
+| **Glossário contextual** | Consulte o significado de termos jurídicos sem abandonar a leitura. |
+| **Ferramentas interativas** | Estude casos, organize acervos, compare modalidades de proteção e simule custos, prazos e consequências. |
+| **Meu espaço** | Salve favoritos, anotações, inventários e dossiês no próprio navegador. |
+| **PWA** | Instale a aplicação e acesse os recursos locais disponíveis offline após a preparação do cache. |
 
-## Publicar no Netlify
+A interface foi desenvolvida com abordagem mobile-first, navegação adaptativa, tipografia Rawline e temas claro, escuro e de alto contraste.
 
-Use o repositório privado com `netlify.toml` na raiz. Execute `PREPARAR-PUBLICACAO.cmd` no Windows e inclua `dist/` no Git. O Netlify verifica os arquivos com `python3 tools/check_prebuilt.py`, publica `dist` e empacota `netlify/functions`. Configure os segredos no painel, nunca no Git. **Não arraste a pasta completa para Netlify Drop.** Somente `dist/` é público, e deploy estático isolado não inclui a IA. Consulte [o guia de publicação](docs/manual/PUBLICAR-NETLIFY.md).
+## Tecnologias
 
-A distribuição entregue usa o Tailwind 3.4.19 compilado anteriormente, com CSS editorial atualizado e fonte de sistema até a preparação da Rawline. O build local recompila o Tailwind e recalcula os hashes da PWA; o Netlify verifica a distribuição sem recompilá-la. Não altere `dist/` após o build.
+- **Interface:** HTML semântico, JavaScript, Tailwind CSS 3.4.19 e Bootstrap Icons.
+- **Geração e desenvolvimento:** Python, PowerShell e Tailwind Standalone CLI.
+- **Inteligência artificial:** Groq API com o modelo `openai/gpt-oss-120b`.
+- **Dados:** arquivos JSON e TXT, índice de pesquisa local e armazenamento no navegador.
+- **PWA:** Web App Manifest, Service Worker e Cache Storage.
+- **Hospedagem:** Netlify e Netlify Functions.
 
-[Documentação](docs/INDEX.md) · [Verificações da entrega](docs/quality/ENTREGA.md)
+A arquitetura multipágina mantém a biblioteca, a pesquisa local e as ferramentas independentes da disponibilidade da IA.
+
+## Executar localmente
+
+Requisitos: Windows, Python 3.10 ou superior e conexão à internet na primeira configuração do compilador e das fontes.
+
+Na raiz do projeto, execute:
+
+```bat
+CONFIGURAR-E-ABRIR.cmd
+```
+
+Para abrir uma distribuição já compilada, use `ABRIR.cmd`. O servidor local utiliza o endereço [http://127.0.0.1:8010](http://127.0.0.1:8010).
+
+### Assistente IA (opcional)
+
+Crie um arquivo `.env` a partir de `.env.example` e informe sua chave obtida no [console do Groq](https://console.groq.com/keys):
+
+```env
+GROQ_API_KEY=sua_chave_aqui
+```
+
+Reinicie o servidor. Sem uma chave, os recursos locais continuam disponíveis. Nunca envie o arquivo `.env` ao GitHub.
+
+## Publicação no Netlify
+
+Execute `PREPARAR-PUBLICACAO.cmd` para compilar os estilos, gerar a distribuição e verificar os recursos da PWA. Envie o projeto ao GitHub, incluindo `dist/`, e conecte o repositório ao Netlify.
+
+O arquivo `netlify.toml` contém as configurações de publicação:
+
+| Configuração | Valor |
+| --- | --- |
+| Build command | `python3 tools/check_prebuilt.py` |
+| Publish directory | `dist` |
+| Functions directory | `netlify/functions` |
+
+Para habilitar o assistente, configure `GROQ_API_KEY` nas variáveis de ambiente do Netlify, disponíveis para as Functions. Um deploy exclusivamente estático de `dist/` não inclui o backend da IA.
+
+## Estrutura do projeto
+
+```text
+├── assets/       # Estilos, scripts, ícones e recursos visuais
+├── data/         # Conhecimento jurídico e índices locais
+├── design/       # Fonte do design system Tailwind
+├── backend/      # Backend e corpus do assistente
+├── netlify/      # Funções serverless
+├── tools/        # Geradores, build e automação
+├── tests/        # Testes e regressões
+├── dist/         # Distribuição pública pré-compilada
+└── netlify.toml  # Configuração de publicação
+```
+
+Para avaliar a interface no Windows, execute `VALIDAR-INTERFACE-WINDOWS.cmd`. O projeto utiliza o Web Quality Framework 2.0 e as diretrizes do Impeccable como referências para o desenvolvimento e a avaliação de qualidade.
+
+## Privacidade e responsabilidade
+
+Os favoritos, anotações e dossiês são armazenados localmente no navegador. O assistente envia a pergunta e o contexto necessário ao Groq mediante autorização do usuário. A pesquisa externa também depende de autorização.
+
+O Lei Direta é um projeto educacional independente, sem vínculo com órgãos governamentais. As explicações e simulações têm finalidade informativa e não substituem a consulta à legislação vigente ou a orientação de um profissional habilitado. Respostas da IA podem conter erros ou informações desatualizadas.
+
+---
+
+<div align="center">
+  <strong>Christian de Oliveira Rodrigues — 2026</strong><br>
+  Desenvolvido para tornar o conhecimento jurídico mais acessível.
+</div>
