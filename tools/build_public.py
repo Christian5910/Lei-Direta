@@ -16,5 +16,5 @@ for name in extras & legacy:(D/name).unlink()
 for name in sorted(PUBLIC):
  dest=D/name;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(ROOT/name,dest)
 (D/'_headers').write_text('/*\n'+''.join(f'  {k}: {v}\n' for k,v in SAFETY_HEADERS.items())+
-    ''.join(f'/{name}\n  Cache-Control: no-cache\n' for name in sorted(WORKER|{'manifest.json'})),encoding='utf-8')
+    ''.join(f'/{name}\n  Cache-Control: no-cache\n' for name in sorted(WORKER|{'manifest.json'})),encoding='utf-8',newline='\n')
 print(f'Publicação: {len(PUBLIC)} recursos mais _headers')

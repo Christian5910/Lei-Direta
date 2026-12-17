@@ -9,7 +9,7 @@ template=(ROOT/'tools/worker-template.js').read_text(encoding='utf-8')
 version=json.loads((ROOT/'data/knowledge.json').read_text(encoding='utf-8'))['edition']['edition']
 release=version+'-'+hashlib.sha256((pins+template).encode('utf-8')).hexdigest()[:16]
 script=f"const RELEASE={json.dumps(release)};\nconst ASSETS={pins};\n"+template
-(ROOT/'sw-version.txt').write_text(release+'\n'+'\n'.join(assets)+'\n',encoding='utf-8')
+(ROOT/'sw-version.txt').write_text(release+'\n'+'\n'.join(assets)+'\n',encoding='utf-8',newline='\n')
 for name in ('service-worker.js','sw.js'):
     (ROOT/name).write_bytes(script.encode('utf-8'))
 print(f'Offline: {release}; {len(assets)} recursos')

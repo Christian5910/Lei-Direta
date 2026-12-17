@@ -32,7 +32,7 @@ try:
     for required in ['.ld-section','.ld-mode','.ld-fine-result','.reading-grid','.sr-only','.grid','.lg\\:grid-cols-2']:
         if required not in css:raise RuntimeError('Contrato CSS ausente: '+required)
     if 'v4.1.10' in css or 'PREVIEW' in css:raise RuntimeError('Saída não canônica')
-    temp.write_text('/* CANONICAL: Tailwind CSS 3.4.19; local. */\n'+css,encoding='utf-8')
+    temp.write_text('/* CANONICAL: Tailwind CSS 3.4.19; local. */\n'+css,encoding='utf-8',newline='\n')
     if args.public:
         # Roll back prior public artifacts if publication assembly fails; no remote publication.
         with tempfile.TemporaryDirectory(prefix='ld-css-backup-') as directory:

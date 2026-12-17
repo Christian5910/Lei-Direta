@@ -16,7 +16,7 @@ def add(key,title,summary,keywords,route,refs,related_tools=(),parent='',index_s
         if source and {'title':source['title'],'url':source['url'],'article':r.get('article',''),'locator':r.get('locator','')} not in sources:
             sources.append({'title':source['title'],'url':source['url'],'article':r.get('article',''),'locator':r.get('locator','')})
     text=f'{title}\n{summary}\n\nReferências cadastradas (não confirmam vigência):\n'+'\n'.join(f"{s['title']} | art. {s['article']} {s['locator']} | {s['url']}" for s in sources)+'\nRevisão jurídica independente pendente. Não atribua extrapolações ao conteúdo do acervo.'
-    (out/name).write_text(text,encoding='utf8')
+    (out/name).write_text(text,encoding='utf8',newline='\n')
     records.append(dict(id=key,title=title,file=name,keywords=keywords,summary=(summary if index_summary is None else index_summary)[:700],route=route,sources=sources,tools=list(related_tools),parent=parent,sha256=hashlib.sha256((out/name).read_bytes()).hexdigest()))
 T={'lgpd':['mapa-dados','casos','multas'],'direitos-autorais':['acervo','prazos','violacao'],'software':['prazos','acervo','casos'],'marcas':['custos','prazos','comparar'],'patentes':['prazos','custos','comparar'],'internet':['mapa-dados','casos'],'procedimentos':['custos','casos'],'responsabilidade':['multas','violacao']}
 for p in K['pages']:
@@ -51,5 +51,5 @@ for id,title,desc in [('casos','Estudo de casos e projetos','Organize um projeto
     add('ferramentas/'+id,title,desc,title,f'ferramentas/{id}/index.html',[],[id])
 for f in out.glob('*.txt'):
     if f.name not in {x['file'] for x in records}:f.unlink()
-(out/'index.json').write_text(json.dumps(records,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
+(out/'index.json').write_text(json.dumps(records,ensure_ascii=False,indent=2)+'\n',encoding='utf8',newline='\n')
 print('Corpus privado:',len(records),'unidades TXT')
