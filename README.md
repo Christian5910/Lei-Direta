@@ -75,6 +75,8 @@ O arquivo `netlify.toml` contém as configurações de publicação:
 | Publish directory | `dist` |
 | Functions directory | `netlify/functions` |
 
+Os arquivos gerados usam finais de linha LF para manter os hashes iguais no Windows e no Linux. A licença `OFL-Rawline.txt` é uma exceção: as cópias em `assets/fonts/` e `dist/` preservam os bytes exatos da origem, sem conversão pelo Git.
+
 Para habilitar o assistente, configure `GROQ_API_KEY` nas variáveis de ambiente do Netlify, disponíveis para as Functions. Um deploy exclusivamente estático de `dist/` não inclui o backend da IA.
 
 ## Estrutura do projeto

@@ -50,7 +50,7 @@
       "multas"
     ],
     "parent": "lgpd",
-    "sha256": "83fc962df4d5887f470e4618cd995eed04b208114e708d12dcc6ce9bab68978e"
+    "sha256": "e9831b1ae352cd2bd27a2c8b35fcbf5ceefc57c66ba46a231b8c4ef97a4e8244"
   },
   {
     "id": "lgpd/alcance",
@@ -109,7 +109,7 @@
       "multas"
     ],
     "parent": "lgpd",
-    "sha256": "7bff4f06cea7b12348f5e1a8640538786a0cdfaf4992311525896500fc976a91"
+    "sha256": "f80c310a1c72a9f95046b5d750f210b58c383e7ec6c6b85f2c192e3463393739"
   },
   {
     "id": "lgpd/principios",
@@ -186,7 +186,7 @@
       "multas"
     ],
     "parent": "lgpd",
-    "sha256": "6115e23053e4a561a3f6265e36a575d8a3f348b49d2cf77a5e0624a4410db633"
+    "sha256": "178f8a85bda1a6bf84420fbf9ea6a55c36db6981cf03406f1cc66485291020ce"
   },
   {
     "id": "lgpd/retencao",
@@ -251,7 +251,7 @@
       "multas"
     ],
     "parent": "lgpd",
-    "sha256": "1b237259efb0d6b97b1b4c3cd4a362a26639b64f10ce8434d73432327e871241"
+    "sha256": "29ee18764db7ec55599af58ebcfc42e3452397789a383f6c20db3d12e2519c61"
   },
   {
     "id": "lgpd/direitos",
@@ -352,7 +352,7 @@
       "multas"
     ],
     "parent": "lgpd",
-    "sha256": "1867dcd3003ed6d568630278c4cb6d360e29b76907a5b19ab3b434f9562c6ffc"
+    "sha256": "b23923801b9febd13938696e335c7e70238ff9ba82d801d37454ef7649bcd552"
   },
   {
     "id": "lgpd/peticao",
@@ -399,7 +399,7 @@
       "multas"
     ],
     "parent": "lgpd",
-    "sha256": "a9690f15c10d528ff4f2280a576a8ae8238cb10ac3759de53fbe50990616e29e"
+    "sha256": "ff55e18b0a0f190b22634cecfa079584b4fb85ae293f52f0799cac1681c84387"
   },
   {
     "id": "lgpd/agentes",
@@ -500,7 +500,7 @@
       "multas"
     ],
     "parent": "lgpd",
-    "sha256": "47b09fc4722b2d60799c32bec0b691c267557473024d2dd26ea209277f6c90a0"
+    "sha256": "757fc203bfb3ba5159962bfb654a1c96933c89d735148b967df159eb9e1017da"
   },
   {
     "id": "lgpd/criancas",
@@ -565,7 +565,7 @@
       "multas"
     ],
     "parent": "lgpd",
-    "sha256": "654b6b4976a808960d798527782d489442e550d6f4bb1191d1b306697a5d3abe"
+    "sha256": "af6aa7d778214621033abc062915db207e015d015620412a18e9c0ab9901217c"
   },
   {
     "id": "lgpd/cookies",
@@ -636,7 +636,7 @@
       "multas"
     ],
     "parent": "lgpd",
-    "sha256": "9a317da464c22fb0fc7e355bae9e9733527ea2773588379145a14e7143afb5f4"
+    "sha256": "b89fc73bcea9c04b1d385618ff97c7cc1ad078a01f55377326f09025bb10171a"
   },
   {
     "id": "lgpd/seguranca",
@@ -755,7 +755,7 @@
       "multas"
     ],
     "parent": "lgpd",
-    "sha256": "ff8b2fe762effd7755401b8ddd20c10f5900f3de98bdf8add67a8afc00051f3e"
+    "sha256": "8d0c37f2ae56ba63aa7feb6dc51b95c1a3db15cd8aa462cb1c4f7d0c3ddff04a"
   },
   {
     "id": "lgpd/transferencia",
@@ -862,7 +862,7 @@
       "multas"
     ],
     "parent": "lgpd",
-    "sha256": "59116a563d82b6a9e31fee91cef00ceb1c1543882294f3341cb74ceccd1b7c8a"
+    "sha256": "9fc2af9e49ad1c2232719fe08c4ad056cb02ea62bc292da5f4ddf26687cc9347"
   },
   {
     "id": "lgpd/sancoes",
@@ -957,7 +957,7 @@
       "multas"
     ],
     "parent": "lgpd",
-    "sha256": "3d03a4a51406d4f77565f952415029b3f99115bc57bdc63cc364763a844d0a18"
+    "sha256": "ac9d55edb7e7dbfea60b758d1e5b47c6450a542b1559662374a51d0138369d4c"
   },
   {
     "id": "lgpd/base-legal",
@@ -1058,7 +1058,7 @@
       "multas"
     ],
     "parent": "lgpd",
-    "sha256": "075c704c821945e4d0dfb4f4e5edf4613e014279e7cdc00bb668efe567080575"
+    "sha256": "8a164a8537b4636117aa7b89038a8b0c7382754bacacc4af254c8e66a8197cf9"
   },
   {
     "id": "lgpd/registro-operacoes",
@@ -1135,7 +1135,7 @@
       "multas"
     ],
     "parent": "lgpd",
-    "sha256": "4aa45f7e0cb108e652a3fdcdfe8f78124d9583b6ec302ef4e51311b545360596"
+    "sha256": "358730c4fe01a706b245bc30ee0fc4b814dd6e6f357779928e2affbde2ac422d"
   },
   {
     "id": "lgpd/encarregado",
@@ -1248,7 +1248,7 @@
       "multas"
     ],
     "parent": "lgpd",
-    "sha256": "da43e2cd2e6d059c7eb18bfaa78074636e4ddca536dbfe2ac4c23be5372a7c78"
+    "sha256": "e69fff2ef93b9181b0cf1aec5b3c38227d7ba65d927b834867a93fe7a4e71f07"
   },
   {
     "id": "lgpd/decisoes-automatizadas",
@@ -1295,7 +1295,7 @@
       "multas"
     ],
     "parent": "lgpd",
-    "sha256": "b7992d501536e219691c79e91b65bd5ca3badef5f85d2f6d12c1b5dc67d282fe"
+    "sha256": "198363e29bfa9d504b03f88f8a8e01155e78d61091f93e620d57d3b09927bdc0"
   },
   {
     "id": "lgpd/publicar-projeto",
@@ -1366,7 +1366,7 @@
       "multas"
     ],
     "parent": "lgpd",
-    "sha256": "6588539eb5937573780fe9f607d719f5c1f889b5056068904dd61192d78b41ff"
+    "sha256": "ebc842777ce8eca6804516551cb8031e8a79a0e598b555506e071b74dea1c600"
   },
   {
     "id": "lgpd/anonimizacao",
@@ -1437,7 +1437,7 @@
       "multas"
     ],
     "parent": "lgpd",
-    "sha256": "0a6a53426990e7f1928a25bfb10f014cc838c7d52c65a5553128ad0908588bac"
+    "sha256": "5c75e3f329f6ecb3a71c15e4c79fd99087469b5f48bc737289ea6ba980323ac8"
   },
   {
     "id": "lgpd/ripd",
@@ -1520,7 +1520,7 @@
       "multas"
     ],
     "parent": "lgpd",
-    "sha256": "1310f7b142a99b6aa4a562aa21bbf1f475d9c5ed1388386739df97ae78c067b4"
+    "sha256": "4f632be0410c83db72f496842d50af50e6f31629e9d9bfd621b289bb173a68b8"
   },
   {
     "id": "capitulo/lgpd",
@@ -1945,7 +1945,7 @@
       "multas"
     ],
     "parent": "",
-    "sha256": "755428e2c1501d522c367e95df97a610a526cd2e7a1e931405cf9942079fc136"
+    "sha256": "e1ab1d50e03598f9ef70409bdcfdb97a68aea06debe7e1ff9c378c4551523db2"
   },
   {
     "id": "direitos-autorais/obras",
@@ -1992,7 +1992,7 @@
       "violacao"
     ],
     "parent": "direitos-autorais",
-    "sha256": "b32ed53cbb4f234865d3085fab698ce0d1f49e2acb44588cbc263b790730f7e9"
+    "sha256": "a984539a2eef89e3037586fcae02db00a304e6d782f05e73adbc771e3a75a655"
   },
   {
     "id": "direitos-autorais/autoria",
@@ -2099,7 +2099,7 @@
       "violacao"
     ],
     "parent": "direitos-autorais",
-    "sha256": "366f8bbd37e2eb08da36a57d196ef2bdc368a308bec29747a185645b65551770"
+    "sha256": "a9750d78b789065d5c844167838d018a2578c5681acd01b8d79c1d08579d783f"
   },
   {
     "id": "direitos-autorais/uso",
@@ -2206,7 +2206,7 @@
       "violacao"
     ],
     "parent": "direitos-autorais",
-    "sha256": "0c819b3f20a2c46da40008401d6b364fba93aab8b35e2b2ab0a3cab4c084314c"
+    "sha256": "640556d5f8b2b885675b6f60b8b8579fe22b12b55e043834ebf3ae3c9bf733f7"
   },
   {
     "id": "direitos-autorais/vigencia",
@@ -2319,7 +2319,7 @@
       "violacao"
     ],
     "parent": "direitos-autorais",
-    "sha256": "9ea92ef7e0246d0a1012c84439faefacfa1f3df2bd54966f4512cfb03fdc6a75"
+    "sha256": "15c0a8b12063058cadcb8ca0adbeaeb879873cf7eb9cc20f1adf6dec64a3b3b2"
   },
   {
     "id": "direitos-autorais/registro",
@@ -2396,7 +2396,7 @@
       "violacao"
     ],
     "parent": "direitos-autorais",
-    "sha256": "8bb7399b32977fdbaf23e31e32e320b1246ae27c082feb6342ab9b9cae3c456c"
+    "sha256": "a34445971b7563beb1437f2c0ae63b733893b68246f5d0792cef7b2c9770a883"
   },
   {
     "id": "direitos-autorais/violacao",
@@ -2479,7 +2479,7 @@
       "violacao"
     ],
     "parent": "direitos-autorais",
-    "sha256": "996a0dc5b60f58790c1e33f5515b7fa5e5821761eee5d350e74a656406560f1c"
+    "sha256": "ea815cbb018ba00d1c0121083d1835908211c14d34952f217316a39baeb9925f"
   },
   {
     "id": "direitos-autorais/licencas",
@@ -2574,7 +2574,7 @@
       "violacao"
     ],
     "parent": "direitos-autorais",
-    "sha256": "2a58f83dce6cfcb338509fc0dc49b8b27eaed1b888a7d0cb24b41064dfa7383d"
+    "sha256": "4123c92707ef2afc65659f4c8b16c9ee1940252b0ca0608479da91cde16f06bd"
   },
   {
     "id": "direitos-autorais/catalogo",
@@ -2651,7 +2651,7 @@
       "violacao"
     ],
     "parent": "direitos-autorais",
-    "sha256": "938c3f0f5cc764b8d4ecf7105c28b268b5de8aaadb8dd5600fcf835514938767"
+    "sha256": "47b5327194103726b4adc0178051f7b37a06a1643c31ac7b7d142d8ba4324e1a"
   },
   {
     "id": "direitos-autorais/contratos",
@@ -2746,7 +2746,7 @@
       "violacao"
     ],
     "parent": "direitos-autorais",
-    "sha256": "541347f906833dd19df87520b7752e009e0bf1369306ddf7097fa8469273de3c"
+    "sha256": "33ead1b42d76f88d013f1b4bc9e7f02b5db6fcd1aecab9ce83dac75c33a4e2cf"
   },
   {
     "id": "direitos-autorais/citacao",
@@ -2823,7 +2823,7 @@
       "violacao"
     ],
     "parent": "direitos-autorais",
-    "sha256": "94764a799af6ae053809a57da72edb3f6b4c2113434e16d1f55e3c61c0afba62"
+    "sha256": "89cbc22d19056f55b61da8348ec33cefbfa35b6acb6bde44edf9125be730fda7"
   },
   {
     "id": "direitos-autorais/musica",
@@ -2954,7 +2954,7 @@
       "violacao"
     ],
     "parent": "direitos-autorais",
-    "sha256": "cd59f5566c3a1086027ce70fdb6e6d3cfda88459571064720e53891799691b9e"
+    "sha256": "a923095ec6c904b1786dcbf2049ed4c31c9051b5736e587e427953d6903520a7"
   },
   {
     "id": "capitulo/direitos-autorais",
@@ -3241,7 +3241,7 @@
       "violacao"
     ],
     "parent": "",
-    "sha256": "02c2d1752ac964b2110ffec76ac5b9c109c009e74244a6cea9ee1eb75dfc272a"
+    "sha256": "188823d13e22953b41a9c848500c698fd242e1aed4347b8a3fcff5ec513fb26b"
   },
   {
     "id": "patentes/definicao",
@@ -3336,7 +3336,7 @@
       "comparar"
     ],
     "parent": "patentes",
-    "sha256": "152b8dea4e4b88a3d635d93e0dc9a1ee41198021a7596513bf52bf1373cf0416"
+    "sha256": "1fa792f6e3b04e2f250f40941e1b3e867cae966ec57c6316183c654b9c9db19d"
   },
   {
     "id": "patentes/requisitos",
@@ -3437,7 +3437,7 @@
       "comparar"
     ],
     "parent": "patentes",
-    "sha256": "fa95b36561c4eb68e6f152d3b6250abe8ddb9773934feabe03374f7599333651"
+    "sha256": "6cf9426ee44c8f10e8574e34e27d2aca36ac229f93aa7d37566abf7652464ee6"
   },
   {
     "id": "patentes/procedimento",
@@ -3574,7 +3574,7 @@
       "comparar"
     ],
     "parent": "patentes",
-    "sha256": "d5d126bd5c06f38adb0179fa67a6e286d5f42730689278552585107d1851ac52"
+    "sha256": "ea1a600102d782b3f766845098c928cf69b3f813ea409658563e90586d6d6c45"
   },
   {
     "id": "patentes/vigencia",
@@ -3675,7 +3675,7 @@
       "comparar"
     ],
     "parent": "patentes",
-    "sha256": "393fb6451a53b532b9d193e06c6b4c1a250f5bcba7233f66e43f2210ccca3f31"
+    "sha256": "51898f9d26004920ae4c1dfe33513572c0970a5c2a834a2cc4b632e413106fcb"
   },
   {
     "id": "patentes/licenca",
@@ -3812,7 +3812,7 @@
       "comparar"
     ],
     "parent": "patentes",
-    "sha256": "9903c83c51819496e1ab4f12ed5325dd05b8f33ba6a9a084329f8479c6a20230"
+    "sha256": "586b936bff7c79c4ef2f2f9077ad9135e82f7cba7d8bcd02bcfb93aa258e9f52"
   },
   {
     "id": "patentes/divulgacao",
@@ -3877,7 +3877,7 @@
       "comparar"
     ],
     "parent": "patentes",
-    "sha256": "efb4033f6ed10b1d9a8649a8b3d2cdbaab05044cc7fc69f5660f9bf9bdbc2e9b"
+    "sha256": "c09aeb10ddf23d0caed4f8012f4a3bfb606d0c455002940b0a3b544aea685452"
   },
   {
     "id": "patentes/exame-anuidades",
@@ -3966,7 +3966,7 @@
       "comparar"
     ],
     "parent": "patentes",
-    "sha256": "4bc39bb38480306c1b132c4a53c56f126e9b54dec604ba3c117b5e2550e8d2f0"
+    "sha256": "328738d2e80bf3290a38db83b3a81a87af6a167eadf4cb654b85da2f630f4f60"
   },
   {
     "id": "patentes/indeferimento-nulidade",
@@ -4085,7 +4085,7 @@
       "comparar"
     ],
     "parent": "patentes",
-    "sha256": "62c8ce26303f8ed7abfe2a0e763bdf742e35417244760293789853841866fc79"
+    "sha256": "591fffc5985b05b4e5276c791e7caf9285fffc1f0fc1a73ff385e334cdbff4f2"
   },
   {
     "id": "capitulo/patentes",
@@ -4402,7 +4402,7 @@
       "comparar"
     ],
     "parent": "",
-    "sha256": "660f7150449cde30b6a9ae900e7603e652b8e9c14beb98d80e9c8d5a5b19fc54"
+    "sha256": "cee5c1dc2cf8642f22c3c8d5605f62de3b1fdae9804529ed803e0558d51ac680"
   },
   {
     "id": "marcas/marca",
@@ -4503,7 +4503,7 @@
       "comparar"
     ],
     "parent": "marcas",
-    "sha256": "521e1f1dca039abe49828341df0e8c49a110259674f4454c160465c3006625be"
+    "sha256": "f325fd667211a85d9d586448b8de30edd1cc49a129d9a3bdc5c46a7e4f7f3c99"
   },
   {
     "id": "marcas/registro",
@@ -4592,7 +4592,7 @@
       "comparar"
     ],
     "parent": "marcas",
-    "sha256": "b55b28b1aa6dd5144f8aad6c1b8cf8bc8872edcbb91694d0def652b107f97b00"
+    "sha256": "e54e93967694322e64ec00f6545a087b492d13f63153f04172ebc581027902b6"
   },
   {
     "id": "marcas/vigencia",
@@ -4705,7 +4705,7 @@
       "comparar"
     ],
     "parent": "marcas",
-    "sha256": "a7f61100f2210a0d208197fe7e91765da43f60baf28aa1b7462189de9b02016e"
+    "sha256": "9b468ca126543bbaefed71620717dcac03171c1e6e705bc48bc6f9109a74faa4"
   },
   {
     "id": "marcas/desenho",
@@ -4812,7 +4812,7 @@
       "comparar"
     ],
     "parent": "marcas",
-    "sha256": "4769cd7125cc0f21827b164052475143f143d5ea64d9f79bdfae767496061ee7"
+    "sha256": "273e6911fd5afebb41c9b39768cf69ce66cba8c473fd8a909e656ec93eff2f57"
   },
   {
     "id": "marcas/nulidade",
@@ -4931,7 +4931,7 @@
       "comparar"
     ],
     "parent": "marcas",
-    "sha256": "02ed0b1a37f2ced064ca8f951da9738be421c607d3127fdec1b4443ea6acb358"
+    "sha256": "b2d24a1849ccaca4d0160db3988ffb0c72e95d6c3e922c3bb6cbcab0ccc8c815"
   },
   {
     "id": "marcas/busca-classificacao",
@@ -4996,7 +4996,7 @@
       "comparar"
     ],
     "parent": "marcas",
-    "sha256": "7ea83b1c8af860f3614409ec3d98396427c3fed7524dddae0d522d768601db23"
+    "sha256": "c64b68e84f52d54caf77b41ff3d9dccbfbe06627e695629a2cec4ec740da0d66"
   },
   {
     "id": "marcas/indicacoes-geograficas",
@@ -5091,7 +5091,7 @@
       "comparar"
     ],
     "parent": "marcas",
-    "sha256": "95ab8dd8db03d43a6a9c2cd3889169bb0c687a48beda1d930832ea465bfb0527"
+    "sha256": "ae5cfecf597f3f2ec72152f216513ec82b35f4707a8700060cea2be41742fa14"
   },
   {
     "id": "capitulo/marcas",
@@ -5390,7 +5390,7 @@
       "comparar"
     ],
     "parent": "",
-    "sha256": "1b6caca393bb8e4045709cd2154a2725e6ef9952a7608eb59f7b1c22617a77a0"
+    "sha256": "cd97b3d112b50511c567a2ba99a27ad4bd48d7c6d5720971e3bb0472a710dba9"
   },
   {
     "id": "software/protecao",
@@ -5461,7 +5461,7 @@
       "casos"
     ],
     "parent": "software",
-    "sha256": "6b287902fbd9e156b64c17b5cb96d7d69c1d2b1bed9d00bd5d1ad279a34fe96b"
+    "sha256": "411eaf731beee854feedfca104a5ef75c5c253d5e7868016e8334b418c87246d"
   },
   {
     "id": "software/titularidade",
@@ -5514,7 +5514,7 @@
       "casos"
     ],
     "parent": "software",
-    "sha256": "3dc7befad5d049218c9c91a84109ff91889f910132076c45c3422cefc7aae7a1"
+    "sha256": "d70443616ed88a0ea180e1deb3fd783fea01c2eb4f37f6566306a9a2f1e316b4"
   },
   {
     "id": "software/licencas",
@@ -5591,7 +5591,7 @@
       "casos"
     ],
     "parent": "software",
-    "sha256": "8521ba809209ff5d87d767779c45e8ff35376ac3b2e1bb0a3b9d560385565f77"
+    "sha256": "d1710fc56198bdcd2d250beb5548f9e1b07b2889005f555ddabcb2d17786dee0"
   },
   {
     "id": "software/registro",
@@ -5668,7 +5668,7 @@
       "casos"
     ],
     "parent": "software",
-    "sha256": "abf9b2607ccba0ec238f7bfa7c04674abfeda78aa288ca4587838e0c4d1e0eb9"
+    "sha256": "17d6f896d66d2ecc1d153614cf3f334519dd5e9464467f0113d31109e0a0b312"
   },
   {
     "id": "software/violacao",
@@ -5751,7 +5751,7 @@
       "casos"
     ],
     "parent": "software",
-    "sha256": "9727c4221b796543d321f5770564c4422fb1c2eee128a4e005960f52b1026fb8"
+    "sha256": "1544ed703dce7080ca39d4eeb39450c36370371848e60102a3b93ec8e5f259de"
   },
   {
     "id": "software/versoes",
@@ -5822,7 +5822,7 @@
       "casos"
     ],
     "parent": "software",
-    "sha256": "8e4d95918f6296ae2b75667c77e037ce5f269b3cd99e80182f51553ec3afb329"
+    "sha256": "830b0d79ab69a75c1ab936117207833e16ee7eef2c8161cead88e7ed9bd89085"
   },
   {
     "id": "software/licenca-contrato",
@@ -5893,7 +5893,7 @@
       "casos"
     ],
     "parent": "software",
-    "sha256": "54750b1437b1581a7a42224badde4a300f0c507fcdbe44a7a7748367149d0791"
+    "sha256": "5c147a59668d015280df2adf90787b6ae0a0f7971fbcf0258bbf03e1c70ad825"
   },
   {
     "id": "software/interoperabilidade",
@@ -5958,7 +5958,7 @@
       "casos"
     ],
     "parent": "software",
-    "sha256": "cbf8501905bcd0546228bfa81b4cfc701d837a5aa37454b766db33c35e521421"
+    "sha256": "46aacedb9e98a2adcddf55835e61b099134ce537ccfe42e4ea58206d3dfdcc90"
   },
   {
     "id": "capitulo/software",
@@ -6095,7 +6095,7 @@
       "casos"
     ],
     "parent": "",
-    "sha256": "0da6bacb0ae1ea62b59e30607cb7f394d966a09a0319535e1ba55c1ec96f7b01"
+    "sha256": "e5368e2e4b4611aa0bef52a213dd97f76d02bb8d8cf5bfc4da266bd1e18a86e0"
   },
   {
     "id": "internet/marco",
@@ -6165,7 +6165,7 @@
       "casos"
     ],
     "parent": "internet",
-    "sha256": "187f4b2cf0de58815945708a952cfec993aab4be9ebcd5f6567a1150060cc4d6"
+    "sha256": "9811b7b3343d48b7180d5ae25b81907ad42b3be6ca6a24b2d83cdad06d72e6a5"
   },
   {
     "id": "internet/acesso",
@@ -6259,7 +6259,7 @@
       "casos"
     ],
     "parent": "internet",
-    "sha256": "79e20981d79e8b409495374327d4b6a834b0498b8c31172375982db8e1936e71"
+    "sha256": "31f4a69f98278230985f56821e7e1ad77d4075371d7768addaa7b01a247c7ee8"
   },
   {
     "id": "internet/infancia",
@@ -6335,7 +6335,7 @@
       "casos"
     ],
     "parent": "internet",
-    "sha256": "bc6a2b227af81bc7aaa46f1241b1f666b6d58c01b79b5df2bbe0ffe117bfb0ab"
+    "sha256": "2f1eccc6fa12f1607ffc66f34ca66504e307746c4455d4981ce5a6e1502a3950"
   },
   {
     "id": "internet/integracoes",
@@ -6423,7 +6423,7 @@
       "casos"
     ],
     "parent": "internet",
-    "sha256": "bf7553404249ff290497a13a2e35421385bf5f8a4e5936cfd456598b3ee3505f"
+    "sha256": "f84d28b977da5698d29560342102a8d7625c83136d1c4b5760c281e4b12cc4dc"
   },
   {
     "id": "internet/registros",
@@ -6517,7 +6517,7 @@
       "casos"
     ],
     "parent": "internet",
-    "sha256": "97f487c203279d21d5956df50943e813e88ee486d8a5002ad57ec0b6fc6e7f4f"
+    "sha256": "f39df6a3d5f02ac59347fcd07b73bf79f94161f4682b70e3559b3439bfbe78bc"
   },
   {
     "id": "internet/decretos-marco",
@@ -6593,7 +6593,7 @@
       "casos"
     ],
     "parent": "internet",
-    "sha256": "6b61e7eaab2d062f837bac738b948d03f36f4d8fb0760c4780b5dddef63d86b6"
+    "sha256": "5ac4fd5f676774ecf8f75bc1503aacbcb9c461d320efdd277f926f0353f66868"
   },
   {
     "id": "internet/prazo-lai",
@@ -6687,7 +6687,7 @@
       "casos"
     ],
     "parent": "internet",
-    "sha256": "9cf7b202b4da6edc315ce3057b79c165a6fdf5ee99098ffc0bc43bb6dbdea55d"
+    "sha256": "70a196f62bed5b8cc1078fd3a5a374ba628fe15ce4ad9256370acf3ea4a121f3"
   },
   {
     "id": "capitulo/internet",
@@ -6967,7 +6967,7 @@
       "casos"
     ],
     "parent": "",
-    "sha256": "37bc523de6b7ab8a153188f8dbc38f277c81c7eef3b7722511c49ca2de7c9afd"
+    "sha256": "c2d642dbb50b34539737df74fa2995848a524381a88d7e2fb116be5023407968"
   },
   {
     "id": "procedimentos/preparar",
@@ -7103,7 +7103,7 @@
       "casos"
     ],
     "parent": "procedimentos",
-    "sha256": "739ce1133c0a59513ea81eaa407f3d2064d98753646636ebd81ac4211a22fd02"
+    "sha256": "8ca1f8aba49f521ef824f9b1c9d843a4110723bc2b8a9c1c81ebdc93f7ee34d6"
   },
   {
     "id": "procedimentos/custos",
@@ -7173,7 +7173,7 @@
       "casos"
     ],
     "parent": "procedimentos",
-    "sha256": "cd9b6486ed25f13b1cc4adf488dcb0ac9fbf9592bdb66108349db41cf4339e1b"
+    "sha256": "cba1d02927ca4dc50e5c70290bbc87ba8df1f7e84f91103043078ebb44b703d4"
   },
   {
     "id": "procedimentos/acompanhar",
@@ -7297,7 +7297,7 @@
       "casos"
     ],
     "parent": "procedimentos",
-    "sha256": "cc24c455b0f5e0dde7a7df3df8acdf6ca44af971838a754805cff7396db540ad"
+    "sha256": "862cbf17ce608dbe35cf5d2b3dc880c2f091035709469a62d86b05125940e3eb"
   },
   {
     "id": "procedimentos/defesa",
@@ -7403,7 +7403,7 @@
       "casos"
     ],
     "parent": "procedimentos",
-    "sha256": "cec8712d131a3b24a23563f9630a1bf123befb2e3710135068b5f361ea645bd2"
+    "sha256": "c712f04c779fc82fb0b9e1c08d7fdf8a961d1b480e6b511d8e91a27cc9bc382d"
   },
   {
     "id": "procedimentos/consumo-online",
@@ -7503,7 +7503,7 @@
       "casos"
     ],
     "parent": "procedimentos",
-    "sha256": "ef9ba9bf3e725bcb8246dd72b3d1ba6497a402e02fbc8bbad24dbd65c84e4c47"
+    "sha256": "4aab29f05c63511d527c0f196a69ebdaa8174622ed98a230ede9f882985896b3"
   },
   {
     "id": "procedimentos/contratos-tecnologia",
@@ -7609,7 +7609,7 @@
       "casos"
     ],
     "parent": "procedimentos",
-    "sha256": "41ccb1a03850a1c3495e89ed41c5b1a5ab000ba1cc64ea75c34ace507b0712ee"
+    "sha256": "7900774f720b339f74e9f5bf952d4c3b6c8db9cd9a9c5858684fbfc873f12df2"
   },
   {
     "id": "procedimentos/antes-de-publicar",
@@ -7715,7 +7715,7 @@
       "casos"
     ],
     "parent": "procedimentos",
-    "sha256": "450bac143820ecb4b4d2629a28de98f59ab6b8b380c0ee9746307ec9fccf6a1b"
+    "sha256": "a104110722728a346f80be992f047e99c0b1f0c5bf2cfefc7f2e782d78660973"
   },
   {
     "id": "capitulo/procedimentos",
@@ -8067,7 +8067,7 @@
       "casos"
     ],
     "parent": "",
-    "sha256": "7dbbff5c7c1bb4980b7430928b05fad8106591aa3da9544a9e1d25bab2e9e40c"
+    "sha256": "f8594d112c0f09e59f1ebb9a0ea8718e92122ed61b55463a84b7a06421f55832"
   },
   {
     "id": "responsabilidade/tipos",
@@ -8155,7 +8155,7 @@
       "violacao"
     ],
     "parent": "responsabilidade",
-    "sha256": "f3c76b0595ec02a2a0fb8ec41e54c2f7670f28aea24290c65ec95438b57f1b40"
+    "sha256": "33da2bd2caf50b95d06a2a89d13844b1b3a89a93412c857f1b35750824e73789"
   },
   {
     "id": "responsabilidade/lgpd",
@@ -8213,7 +8213,7 @@
       "violacao"
     ],
     "parent": "responsabilidade",
-    "sha256": "7353e02f6be040cb5a76c63429e9a58e29195f651d02ba8c64eb22a93a74a302"
+    "sha256": "66db765752f49f157c71eb29904a781c15b7293a0843d44ed1831abd4c9353e0"
   },
   {
     "id": "responsabilidade/autor",
@@ -8289,7 +8289,7 @@
       "violacao"
     ],
     "parent": "responsabilidade",
-    "sha256": "6c4d841f8a810f1119f62f867051daa410b77c383659b85a315478d51213419d"
+    "sha256": "0aeeb6d34198c02874a30f2813ec39070aab89f2c20c99933fb54ccd5a482e28"
   },
   {
     "id": "responsabilidade/industrial",
@@ -8353,7 +8353,7 @@
       "violacao"
     ],
     "parent": "responsabilidade",
-    "sha256": "e5dcf18e3bcbe3978305c11f1a0d0b6a934a33a2c6b539bbca9e599f461e87e5"
+    "sha256": "f9b4834f7ccb8fcbc1c6a6689234377b61be56cf2c9cae3baf2707c093807197"
   },
   {
     "id": "responsabilidade/dano-civil",
@@ -8465,7 +8465,7 @@
       "violacao"
     ],
     "parent": "responsabilidade",
-    "sha256": "285c974460fb3404a80d4f44fda46d86554a57e91bb4c12b9de1af427097be26"
+    "sha256": "3b86a0445984a7610d3636a43479ef91fae3439d5a14c9efefa9984855b989f4"
   },
   {
     "id": "responsabilidade/pena-multa",
@@ -8553,7 +8553,7 @@
       "violacao"
     ],
     "parent": "responsabilidade",
-    "sha256": "65ce33fb72a0b51e945fc426e7b0de476bf5f3dca86b721cfff53d310b537390"
+    "sha256": "c0ae1cdb49cf0e59f59762034ee860cddfa52fc9f1d0d0609c947ae13799b08c"
   },
   {
     "id": "capitulo/responsabilidade",
@@ -8755,7 +8755,7 @@
       "violacao"
     ],
     "parent": "",
-    "sha256": "cbed735f3078a5b17588f747508b5ad2c94f38ff89573f398f45662f9f582aed"
+    "sha256": "b75286004e600c93e486a03b441f8f193fbb0b75947e826866b5aabb7e7e16ed"
   },
   {
     "id": "legislacao/lgpd",
@@ -8950,7 +8950,7 @@
       "violacao"
     ],
     "parent": "",
-    "sha256": "61b7dd78addd3105593801dda279a07c44e93c750750144aec6cb5862cf7ce00"
+    "sha256": "80b7afb76713e56baafd28018d36220ca771eab52d48df23ee1f89ac9cbe32ff"
   },
   {
     "id": "legislacao/autor",
@@ -9049,7 +9049,7 @@
       "violacao"
     ],
     "parent": "",
-    "sha256": "30a505d523b04dea53d72bbb6ba8fb3cb17bdf1400c4ed98a3e7f85ddc384e8c"
+    "sha256": "4720b319c5eb68dbd102ddbc28b7e57151e814f77c33393de2562623e21d716e"
   },
   {
     "id": "legislacao/pi",
@@ -9130,7 +9130,7 @@
       "violacao"
     ],
     "parent": "",
-    "sha256": "f7bceec8929880d2025af7dad6aefabc04bc50eff16064e562b2a4a28fb861e3"
+    "sha256": "b891fac5e2a5d9cc9d5e6b1900ef3e632011e446cbf4c258665cbbb3be155e83"
   },
   {
     "id": "legislacao/soft",
@@ -9191,7 +9191,7 @@
       "violacao"
     ],
     "parent": "",
-    "sha256": "526d5156b6e846ded7ed3918df5aa3de4116b52a73de72c24961994c7fab651b"
+    "sha256": "4676c0b886105e64a0ccaf63c0ab71f21e573291e5abe44f8648d753248ba58b"
   },
   {
     "id": "legislacao/mci",
@@ -9249,7 +9249,7 @@
       "mapa-dados"
     ],
     "parent": "",
-    "sha256": "9b1c373d9898a01284faf2786296aef1cf8d3672b14cb17ddef0ab32ba2d3cc5"
+    "sha256": "246938f55eb8c13b6cb7fe1db0c923243346a62202fbc358d8231bc060a65431"
   },
   {
     "id": "legislacao/lai",
@@ -9302,7 +9302,7 @@
       "multas"
     ],
     "parent": "",
-    "sha256": "6802ab994f96d57e3bb43533f63639257b2123166e7f8f2c7f4040aa988fb48f"
+    "sha256": "eccf2cd51e9c4bf1411ea8177c8bdccc4634810ac9ca6cc0f1664576f40b09ec"
   },
   {
     "id": "legislacao/hd",
@@ -9348,7 +9348,7 @@
       "mapa-dados"
     ],
     "parent": "",
-    "sha256": "fba6eb6f7b63cbc401c215bb7b8eea26fc16ace9269bdd2e3e1d9ed2d3d66540"
+    "sha256": "e45073ae790f476a67fcc6e4d56ff9d54ec5401035b6e57af33f18a1edf9486c"
   },
   {
     "id": "legislacao/eca",
@@ -9478,7 +9478,7 @@
       "mapa-dados"
     ],
     "parent": "",
-    "sha256": "c30c3cfcf8223972f6a875c2c5fec82092fd8eda0267754b7d538c65cdf4cb5f"
+    "sha256": "d8ab30ccb3fb8f72d115eef597eddab22d5201103df57075fb30f0cb63cb2aa2"
   },
   {
     "id": "legislacao/ecad",
@@ -9579,7 +9579,7 @@
       "multas"
     ],
     "parent": "",
-    "sha256": "1a95705d5dc6dadf4f94d58b5640411295faaf67912b12826077e9d51d707adf"
+    "sha256": "b94a1690973db31326fdf2e8d459698f3b9a7345d69604596480612415497587"
   },
   {
     "id": "legislacao/cp",
@@ -9633,7 +9633,7 @@
       "violacao"
     ],
     "parent": "",
-    "sha256": "77217cea51975bb304f1f4fbc6a7d3d7df5f15060cbec3c0bbde7bbfbdc592ac"
+    "sha256": "fb56d6603b6b9c23692f3b5c04eb55a65c83e0357e8d07245c69d527f77ab4a0"
   },
   {
     "id": "legislacao/cc",
@@ -9685,7 +9685,7 @@
       "violacao"
     ],
     "parent": "",
-    "sha256": "82342cbd3041e1a30c23f07bd98a1dfdf7d770bd5a78d36e8c4da2b3f3954f1e"
+    "sha256": "2889e4f973d387bc92256b27a0220a9c338e5121b576f1e31fa4e78d6d5e2b17"
   },
   {
     "id": "legislacao/dosi",
@@ -9715,7 +9715,7 @@
       "violacao"
     ],
     "parent": "",
-    "sha256": "2431324d6830250de28d8b265fa682154203a9fac6f6f119eb8c169be85f25f3"
+    "sha256": "4d6f69c3310565da59c26d932e9f4242e7777b9e1717d481641f531b9d509d34"
   },
   {
     "id": "legislacao/ling",
@@ -9761,7 +9761,7 @@
       "mapa-dados"
     ],
     "parent": "",
-    "sha256": "e19718b1af9ceec5fedb39843100aaed5d309b2b4c228aab345eece732669a59"
+    "sha256": "d4d6495b2c223d38a75f2900c64277fa3836befcddbef9b1a88f9c50acb5d48b"
   },
   {
     "id": "legislacao/ec115",
@@ -9796,7 +9796,7 @@
       "multas"
     ],
     "parent": "",
-    "sha256": "f60d8cbc702b85272f343cca96e612a01b6afd7eb0eff9c266fdf01a46b91edf"
+    "sha256": "2bd74da88abc7c9b88b737e67bef87ebf013fb1e44badc8578991677e3d3ddd3"
   },
   {
     "id": "legislacao/anpd_rcis",
@@ -9825,7 +9825,7 @@
       "multas"
     ],
     "parent": "",
-    "sha256": "56c5363444f3e8d2696cca641b588191e9078f8f41fa9dab10c9cecbe03612ce"
+    "sha256": "4dde66f01b63da18aeb9a9bc152954d49e4cf192aee5b0d8deb88c03531cf43b"
   },
   {
     "id": "legislacao/anpd_menores",
@@ -9854,7 +9854,7 @@
       "multas"
     ],
     "parent": "",
-    "sha256": "fc9eacc6f454f9353c1be31a07bbab21629a695c981ea09fdb541b668c02e589"
+    "sha256": "63a9069509fb7cab0b97b6e3ea97ce812012d427187c012d56e1d75a4d94f26f"
   },
   {
     "id": "legislacao/anpd_rtid",
@@ -9883,7 +9883,7 @@
       "multas"
     ],
     "parent": "",
-    "sha256": "b1085eacf226f0e0e5c3274f261331d205293aaff6a1ff6a37629d328796d340"
+    "sha256": "564e1c8ed76a79eb81775481ce1a4da99ac20e84767455c6572d4190e0394cf0"
   },
   {
     "id": "legislacao/pat_stf",
@@ -9912,7 +9912,7 @@
       "prazos"
     ],
     "parent": "",
-    "sha256": "9fa0e8643f4d93ffd659e19737baa6cbd89af96fd0b484770ad931991c5b09c4"
+    "sha256": "0be52f1015fc94675678a1f8d302cf4c660ea1e3d3ac1c1953b3a230ff1fe9ea"
   },
   {
     "id": "legislacao/eca_decreto",
@@ -9940,7 +9940,7 @@
       "mapa-dados"
     ],
     "parent": "",
-    "sha256": "7c7c91ba1611ef1191a7af351f10db73f3e63bb64282a23e0b6678a41fb7c126"
+    "sha256": "01953288f467f2b800ec32fa35c431a9e080a7d4c1305543fc165f4b1b60f4a3"
   },
   {
     "id": "legislacao/mci_stf",
@@ -9968,7 +9968,7 @@
       "mapa-dados"
     ],
     "parent": "",
-    "sha256": "0cc986111be8cd7845556a174deda7fd327b1f1ef687aee9e8ae4a01d01e490b"
+    "sha256": "5e193d7f2fc6098d780f2747803b8d43f69ed15c244da21785645857fc603b36"
   },
   {
     "id": "legislacao/anpd_porte",
@@ -9997,7 +9997,7 @@
       "multas"
     ],
     "parent": "",
-    "sha256": "542c7705c5a730ea33eb52c946139cfd9197bae2db683179cdd6c4c239b26052"
+    "sha256": "0c4acc2e26dd89aa435a18ae95352f40b4e7853febb025b7c4672a065cf5635e"
   },
   {
     "id": "legislacao/anpd_encarregado",
@@ -10026,7 +10026,7 @@
       "multas"
     ],
     "parent": "",
-    "sha256": "ae1c9c63a5c5baf470333cd8845bbae0580d94434e4e9c557bc6767cbb592af3"
+    "sha256": "12d0be6c8138ccfc1187ec51288280be6c8d4f83cbc31081d2f3aa50d26309d2"
   },
   {
     "id": "legislacao/anpd_ue",
@@ -10055,7 +10055,7 @@
       "multas"
     ],
     "parent": "",
-    "sha256": "14ab7884b07d642160d50b4d592b446e69563f45d2bee925c2a2bb2ecc6be6e7"
+    "sha256": "8a3cf014eaa4b08c4f3a601f420325bc1f5cd2285a6adc70a9ee9e92f8e1680d"
   },
   {
     "id": "legislacao/cdc",
@@ -10107,7 +10107,7 @@
       "custos"
     ],
     "parent": "",
-    "sha256": "1f7b03c0bf7a8164a5b70ca65b04e91d87ab490923dd924039ec12d78c1342a4"
+    "sha256": "61b4df4bfa2fd0116ff0568b16b2ef5cd5c16f07ae0d40f685aab66416c94aac"
   },
   {
     "id": "legislacao/loja",
@@ -10135,7 +10135,7 @@
       "custos"
     ],
     "parent": "",
-    "sha256": "8fcc7f7908039e8e6e91284966adf16ce14b9b82c1e38e74e0ee822b46e1f6e0"
+    "sha256": "d5d28f8ddd90fd94e09536861d8dd24d9781817a92fc953ee2e30e30275a617a"
   },
   {
     "id": "legislacao/mci_decreto",
@@ -10163,7 +10163,7 @@
       "mapa-dados"
     ],
     "parent": "",
-    "sha256": "d297ff32184601f11c652941dfc4d4a7c70c15773ad8ce76d294027be2601270"
+    "sha256": "dac1d2d20623e3548103aa5087799d76a737806f6f6836e85531fb6a67cc9cae"
   },
   {
     "id": "legislacao/mci_mulher",
@@ -10191,7 +10191,7 @@
       "mapa-dados"
     ],
     "parent": "",
-    "sha256": "fb63748e4915826caebd77b033e7d410d8b86e78ae09ebb93bc3c978d73248af"
+    "sha256": "34833bae3df9e438dd163633c3fb9aec69a8cab33ff9af1e76ed4bb6fe140e48"
   },
   {
     "id": "legislacao/lgpd_camara",
@@ -10218,7 +10218,7 @@
       "violacao"
     ],
     "parent": "",
-    "sha256": "66d833fde2f5e6c5ddffcefe042f24e5b9a9e0b725fa05578a5c75b43547f96e"
+    "sha256": "7530695143b6e6e25e3b3d187990c67ed927be620c83ce522babdba591a90a06"
   },
   {
     "id": "legislacao/lgpd_15352",
@@ -10265,7 +10265,7 @@
       "multas"
     ],
     "parent": "",
-    "sha256": "eaab6e38b2dcd3c27c78fec16d55ada40dd696b8d387e19417dd872b3d96dfbd"
+    "sha256": "bfd1daaf80051664cc224838acd67147fd0f4a3ec76211853e3c4815ab023a4a"
   },
   {
     "id": "legislacao/anpd_dosi_mj",
@@ -10289,7 +10289,7 @@
       "violacao"
     ],
     "parent": "",
-    "sha256": "1dc32c6894b3ad0b37cf7136bb63c3c5ce0636bfdc681610a9ceaf2f6750b287"
+    "sha256": "259eaece888e46509c2046674d0ccf86cdfcd4636d338ac28e2fcf3ca02a29b6"
   },
   {
     "id": "legislacao/mci_stf_tema533",
@@ -10317,7 +10317,7 @@
       "mapa-dados"
     ],
     "parent": "",
-    "sha256": "4f374db5b94746700791d9ee53532a4adc5738feeebfa5e11712c836e037b1cd"
+    "sha256": "041b25b4d32c8d4289dcc209b86b3daaf0ad78c80dc85d31736605aa44386498"
   },
   {
     "id": "legislacao/eca_des_age",
@@ -10345,7 +10345,7 @@
       "mapa-dados"
     ],
     "parent": "",
-    "sha256": "0b2346815d69274900d0ff227cee2264c2a2952715b0ab42230725b180fe6499"
+    "sha256": "d3bcd72de6fd5ef17fd7f4f5a07c52567fbbedc0ed52423c6e8605bdc5c4c75e"
   },
   {
     "id": "legislacao/of_ecad_24",
@@ -10368,7 +10368,7 @@
       "multas"
     ],
     "parent": "",
-    "sha256": "bfd3375fd447d4b52379eb382c0d0c45eaf419cc6a1d9b6518d918a5a118cd6f"
+    "sha256": "66b3bbad2c849b71d083d7a8a3301fe18708b402abd8666f7807f7bd770a4e19"
   },
   {
     "id": "legislacao/of_eca_24",
@@ -10390,7 +10390,7 @@
       "mapa-dados"
     ],
     "parent": "",
-    "sha256": "20602c916474e4350a70a1c9396e957741533244c265f91fec237124211d18dc"
+    "sha256": "f1a551cf10a59f1e8c20ea48b0f28c209daeb1c8437693180f74ba5a21a27538"
   },
   {
     "id": "legislacao/of_mci_24",
@@ -10412,7 +10412,7 @@
       "mapa-dados"
     ],
     "parent": "",
-    "sha256": "30fdd60346718cdb202832b2ae4dbd3d96fdbe0149f5b89d2bab69e0d1d64068"
+    "sha256": "ca7bf4b4ebbcb1ac5211c74a5419890368e8a8995d418b7bd2365648842879a6"
   },
   {
     "id": "legislacao/of_lai_24",
@@ -10435,7 +10435,7 @@
       "multas"
     ],
     "parent": "",
-    "sha256": "332635cc07f76aec136ea11499f39408457d66e293316b3446435552d2c5b8e5"
+    "sha256": "242f9fc5c164f12d4c31a8e493551d7798e10cd082add9e2546623be876b9cf7"
   },
   {
     "id": "legislacao/of_hd_24",
@@ -10457,7 +10457,7 @@
       "mapa-dados"
     ],
     "parent": "",
-    "sha256": "de9e6e36f23cf82d5a417bf47f255a454dbafb552ea6ebfc5d8dbafb0118cef9"
+    "sha256": "c9894eabd9f1ea18a9ef2f65f0d69994507118ca1107620a2d2b9a7aa82a7ece"
   },
   {
     "id": "legislacao/of_ec115_24",
@@ -10480,7 +10480,7 @@
       "multas"
     ],
     "parent": "",
-    "sha256": "704f648722934ef09c4b884bfe8abedae9fcc0fab307c229391082d27ec057af"
+    "sha256": "ae8b0b014af6f1c04fcedd66bb07d5760d8ed863785bdfd412b3d04310d6dc9b"
   },
   {
     "id": "legislacao/of_loja_24",
@@ -10502,7 +10502,7 @@
       "custos"
     ],
     "parent": "",
-    "sha256": "1f5050791f163b964cddb7762166674c511dac1c588dec19f0c20e8fdb0304ff"
+    "sha256": "499620b56685cebc28001e0c1c0374416dae5e6cb3c1b8642cd689ad2ea334d2"
   },
   {
     "id": "ferramentas/casos",
@@ -10516,7 +10516,7 @@
       "casos"
     ],
     "parent": "",
-    "sha256": "c662f92ae9c0778fb11f7a18affa60a1e9aecb07b2f866de1d4b7e4e6bb26072"
+    "sha256": "9c5ab536dd1dd87d138ee12ed121d39e6c7aca753cd19a31976c85c21317b198"
   },
   {
     "id": "ferramentas/comparar",
@@ -10530,7 +10530,7 @@
       "comparar"
     ],
     "parent": "",
-    "sha256": "5676ab681dece7ebd1e1754eba6e609bf531d42589cca6547f4fc3988d4e17c6"
+    "sha256": "9becb0b6cc63fa6de91e649dae4c0c72f80f6ca4e6be2a97c12bf14e98702432"
   },
   {
     "id": "ferramentas/multas",
@@ -10544,7 +10544,7 @@
       "multas"
     ],
     "parent": "",
-    "sha256": "369f1736e2b6ee3555e441df61a87104cb9e2abe3d94ef295fa70858c8c0492e"
+    "sha256": "469e82f7d90c5640ea882e2ade1796afb916a4502d7986862e24c99d5e3789ba"
   },
   {
     "id": "ferramentas/prazos",
@@ -10558,7 +10558,7 @@
       "prazos"
     ],
     "parent": "",
-    "sha256": "bf6a357f30627e5ca72ec7baa20c251bb9efcf3d580d420e4ee34925d06d0574"
+    "sha256": "cbcf944186bfddd92c8651ad0f6bdd2bdf21777493465f41da6b786bcf7635e1"
   },
   {
     "id": "ferramentas/custos",
@@ -10572,7 +10572,7 @@
       "custos"
     ],
     "parent": "",
-    "sha256": "79adc71085045f2c6a72057a65420b57cbbdb2cfa84cd794599e6c4d36829e6e"
+    "sha256": "b04d82b20578411c5b67b0e62976c07ec53c434fc754cb7fb492ec9b26e036f5"
   },
   {
     "id": "ferramentas/violacao",
@@ -10586,7 +10586,7 @@
       "violacao"
     ],
     "parent": "",
-    "sha256": "3f14fdf31077df47866198ddde75b5b8c51f7ad1f62641480ed6f82f639f4a8a"
+    "sha256": "1ae38f6fa5af935f49779932ba97ccddde993c2f28af16fc238369f2f245a2f3"
   },
   {
     "id": "ferramentas/acervo",
@@ -10600,7 +10600,7 @@
       "acervo"
     ],
     "parent": "",
-    "sha256": "809f5c1f28cd446a8b11eeab329de13d58fc8b9d689d6a318841b04e5cbb4c04"
+    "sha256": "03ca9d3be291defb4cd5368a5ded7001a8251b69ce25544c26186328c302f186"
   },
   {
     "id": "ferramentas/mapa-dados",
@@ -10614,6 +10614,6 @@
       "mapa-dados"
     ],
     "parent": "",
-    "sha256": "80b4dbc3aedbf9be70572171dfa6a87551b12ea3407f9877aee838b62fc2232d"
+    "sha256": "aa220860664dafa7ddf2f5e4b3e3316593202f8be3e23c0a93762f279cef9014"
   }
 ]

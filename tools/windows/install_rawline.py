@@ -111,7 +111,7 @@ def install(root=ROOT):
     css='/* Rawline - upstream OFL, local; snapshot '+provenance+' */\n'
     css+='\n'.join('@font-face{font-family:Rawline;font-style:normal;font-weight:%d;font-display:swap;src:url("fonts/rawline-%d.woff2") format("woff2")}'%(w,w) for w in WEIGHTS)+'\n'
     pending=assets/'rawline.tmp.css'
-    try: pending.write_text(css,encoding='utf8');os.replace(pending,assets/'rawline.css')
+    try: pending.write_text(css,encoding='utf8',newline='\n');os.replace(pending,assets/'rawline.css')
     finally: pending.unlink(missing_ok=True)
 
 if __name__=='__main__':

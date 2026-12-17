@@ -1,4 +1,4 @@
-2.6-00a851f83d9b108c
+2.6-9a1f11613055cde0
 assets/LICENSE-bootstrap-icons.txt
 assets/LICENSE-tailwindcss.txt
 assets/actions.js
